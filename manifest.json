@@ -1,16 +1,14 @@
 {
-  "runAt": "2026-11-30T03:33:08.851Z",
+  "runAt": "2026-12-02T04:41:51.030Z",
   "sources": {
     "btk": {
       "status": "ok",
-      "listed": 37,
+      "listed": 36,
       "eligible": 36,
       "stored": 0,
       "unchanged": 36,
       "failed": 0,
-      "skipped": [
-        "bcp962026.dat — invest — number is reused within a season"
-      ],
+      "skipped": [],
       "files": {
         "btk/2026/bal012026.dat": "unchanged (304)",
         "btk/2026/bal022026.dat": "unchanged (304)",
