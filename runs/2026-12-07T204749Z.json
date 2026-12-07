@@ -1,0 +1,238 @@
+{
+  "at": "2026-12-07T20:47:47.384Z",
+  "url": "https://landfall.getgravitate.app/",
+  "throttled": true,
+  "crash": null,
+  "results": [
+    {
+      "arm": "cold-nosw",
+      "swControlled": false,
+      "mapCreated": true,
+      "mapCreatedAtMs": 2625,
+      "styleLoaded": true,
+      "mapLoadedAtMs": 7009,
+      "styleLoadedNow": false,
+      "storms": 1,
+      "ttfbMs": 205,
+      "fcpMs": 488,
+      "lcpMs": 488,
+      "dclMs": 2883,
+      "loadMs": 3868,
+      "bootMarks": {
+        "create": 2625.399999999994,
+        "load": 7009.399999999994,
+        "fullLoad": 7010.5
+      },
+      "longTaskCount": 24,
+      "blockedMs": 26926,
+      "blockedLoadMs": 2792,
+      "blockedLoadTaskCount": 6,
+      "blockedAfterMs": 24134,
+      "blockedWindowMs": 5000,
+      "colorNullsMainThread": 0,
+      "workerConsoleWatched": false,
+      "colorSamples": [],
+      "ourModules": 214,
+      "ourWaves": 14,
+      "staircaseMs": 2006,
+      "firstModuleAtMs": 243,
+      "lastModuleAtMs": 2249,
+      "vendorCount": 3,
+      "vendorKB": 403,
+      "apiCount": 13,
+      "apiKB": 138,
+      "totalRequests": 235,
+      "transferKB": 2318,
+      "firstApiAtMs": 2850,
+      "data": {
+        "depth": 5,
+        "chain": [
+          {
+            "url": "/api/nws/flood",
+            "startMs": 2850
+          },
+          {
+            "url": "/api/nhc/genesis?part=areas",
+            "startMs": 5242
+          },
+          {
+            "url": "/api/tcgp/storms",
+            "startMs": 8241
+          },
+          {
+            "url": "/api/tcgp/adeck?storm=sh052027&carq=1",
+            "startMs": 10671
+          },
+          {
+            "url": "/api/gdacs/geometry?url=https%3A%2F%2Fwww.gdacs.org%2Fgdacsapi%2Fapi%2Fpolygons",
+            "startMs": 12031
+          }
+        ]
+      },
+      "radarTiles": 0
+    },
+    {
+      "arm": "warm-sw",
+      "swControlled": true,
+      "mapCreated": true,
+      "mapCreatedAtMs": 878,
+      "styleLoaded": true,
+      "mapLoadedAtMs": 3772,
+      "styleLoadedNow": true,
+      "storms": 1,
+      "ttfbMs": 15,
+      "fcpMs": 316,
+      "lcpMs": 316,
+      "dclMs": 1096,
+      "loadMs": 1102,
+      "bootMarks": {
+        "create": 878.3999999999942,
+        "load": 3771.899999999994,
+        "fullLoad": 3774.1999999999825
+      },
+      "longTaskCount": 29,
+      "blockedMs": 27332,
+      "blockedLoadMs": 4162,
+      "blockedLoadTaskCount": 10,
+      "blockedAfterMs": 23170,
+      "blockedWindowMs": 5000,
+      "colorNullsMainThread": 0,
+      "workerConsoleWatched": false,
+      "colorSamples": [],
+      "ourModules": 214,
+      "ourWaves": 4,
+      "staircaseMs": 643,
+      "firstModuleAtMs": 196,
+      "lastModuleAtMs": 839,
+      "vendorCount": 3,
+      "vendorKB": 0,
+      "apiCount": 13,
+      "apiKB": 138,
+      "totalRequests": 235,
+      "transferKB": 138,
+      "firstApiAtMs": 1031,
+      "data": {
+        "depth": 5,
+        "chain": [
+          {
+            "url": "/api/nws/flood",
+            "startMs": 1031
+          },
+          {
+            "url": "/api/nhc/genesis?part=areas",
+            "startMs": 2557
+          },
+          {
+            "url": "/api/tcgp/storms",
+            "startMs": 6283
+          },
+          {
+            "url": "/api/tcgp/adeck?storm=sh052027&carq=1",
+            "startMs": 8678
+          },
+          {
+            "url": "/api/gdacs/geometry?url=https%3A%2F%2Fwww.gdacs.org%2Fgdacsapi%2Fapi%2Fpolygons",
+            "startMs": 10016
+          }
+        ]
+      },
+      "radarTiles": 0
+    }
+  ],
+  "radar": {
+    "arm": "radar",
+    "swControlled": true,
+    "mapCreated": true,
+    "mapCreatedAtMs": 2863,
+    "styleLoaded": true,
+    "mapLoadedAtMs": 7286,
+    "styleLoadedNow": false,
+    "storms": 1,
+    "ttfbMs": 102,
+    "fcpMs": 740,
+    "lcpMs": 740,
+    "dclMs": 3114,
+    "loadMs": 4073,
+    "bootMarks": {
+      "create": 2863.399999999994,
+      "load": 7285.700000000012,
+      "fullLoad": 7286.100000000006
+    },
+    "longTaskCount": 25,
+    "blockedMs": 25134,
+    "blockedLoadMs": 2783,
+    "blockedLoadTaskCount": 6,
+    "blockedAfterMs": 22351,
+    "blockedWindowMs": 5000,
+    "colorNullsMainThread": 0,
+    "workerConsoleWatched": false,
+    "colorSamples": [],
+    "ourModules": 214,
+    "ourWaves": 16,
+    "staircaseMs": 2316,
+    "firstModuleAtMs": 188,
+    "lastModuleAtMs": 2504,
+    "vendorCount": 3,
+    "vendorKB": 403,
+    "apiCount": 15,
+    "apiKB": 141,
+    "totalRequests": 237,
+    "transferKB": 2320,
+    "firstApiAtMs": 3097,
+    "data": {
+      "depth": 6,
+      "chain": [
+        {
+          "url": "/api/nws/flood",
+          "startMs": 3097
+        },
+        {
+          "url": "/api/imagery/radar-frames",
+          "startMs": 3453
+        },
+        {
+          "url": "/api/nhc/genesis?part=areas",
+          "startMs": 5482
+        },
+        {
+          "url": "/api/tcgp/storms",
+          "startMs": 8524
+        },
+        {
+          "url": "/api/tcgp/adeck?storm=sh052027&carq=1",
+          "startMs": 10943
+        },
+        {
+          "url": "/api/imagery/radar-coverage?lat=-5.52&lon=82.87&z=5&px=512",
+          "startMs": 12274
+        }
+      ]
+    },
+    "radarTiles": 2,
+    "radarOnLoad": 2,
+    "radarOnPan": 0,
+    "frames": {
+      "frames": 3,
+      "medianMs": 1116.6,
+      "p95Ms": 1199.9,
+      "worstMs": 1199.9,
+      "droppedPct": 67,
+      "approxFps": 1
+    }
+  },
+  "budget": {
+    "ok": true,
+    "notes": [
+      "ok   ourModules: 214 <= 240",
+      "ok   ourWaves: 4 <= 8",
+      "ok   staircaseMs: 643 <= 3000",
+      "ok   dataSerialDepth: 5 <= 6",
+      "--   blockedLoadMs: 4162 (no budget yet — reporting only)",
+      "--   mapLoadedAtMs: 3772 (no budget yet — reporting only)",
+      "--   blockedMs: 27332 (no budget yet — reporting only)",
+      "ok   transferKB: 138 <= 900",
+      "ok   colorNullsMainThread: 0 <= 0",
+      "ok   radarTilesOnPan: 0 <= 120"
+    ]
+  }
+}
