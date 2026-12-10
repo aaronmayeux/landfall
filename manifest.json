@@ -1,11 +1,11 @@
 {
-  "runAt": "2026-12-09T17:00:31.383Z",
+  "runAt": "2026-12-10T06:58:12.892Z",
   "sources": {
     "btk": {
       "status": "ok",
-      "listed": 36,
-      "eligible": 36,
-      "stored": 0,
+      "listed": 37,
+      "eligible": 37,
+      "stored": 1,
       "unchanged": 36,
       "failed": 0,
       "skipped": [],
@@ -19,6 +19,7 @@
         "btk/2026/bal072026.dat": "unchanged (304)",
         "btk/2026/bal082026.dat": "unchanged (304)",
         "btk/2026/bal092026.dat": "unchanged (304)",
+        "btk/2023/bal102023.dat": "stored 20988 bytes",
         "btk/2026/bal102026.dat": "unchanged (304)",
         "btk/2026/bcp012026.dat": "unchanged (304)",
         "btk/2026/bcp022026.dat": "unchanged (304)",

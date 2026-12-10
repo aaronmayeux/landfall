@@ -214,5 +214,11 @@
     "lastModified": "Thu, 12 Nov 2026 14:32:32 GMT",
     "bytes": 9143,
     "sha256": "2d70130d3b576b09173d03d9d17296ddab14b7499e14ec49fce093bd62dbc76d"
+  },
+  "btk/2023/bal102023.dat": {
+    "etag": "\"51fc-66234251e0dcd\"",
+    "lastModified": "Wed, 09 Dec 2026 14:19:20 GMT",
+    "bytes": 20988,
+    "sha256": "1ff8d02550a3357b45f31a541831c642a8c482a8b91b8ebc7d88e86b6ef1cb74"
   }
 }
