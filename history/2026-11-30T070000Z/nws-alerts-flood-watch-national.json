@@ -1,0 +1,829 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a5903bd1c826b84097bf9d4649d965561534246.002.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a5903bd1c826b84097bf9d4649d965561534246.002.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.3a5903bd1c826b84097bf9d4649d965561534246.002.1",
+                "areaDesc": "Death Valley National Park; Western Mojave Desert; Eastern Mojave Desert, Including the Mojave National Preserve; Morongo Basin; Owens Valley South",
+                "geocode": {
+                    "SAME": [
+                        "006027",
+                        "006071"
+                    ],
+                    "UGC": [
+                        "CAZ522",
+                        "CAZ523",
+                        "CAZ524",
+                        "CAZ525",
+                        "CAZ581"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CAZ522",
+                    "https://api.weather.gov/zones/forecast/CAZ523",
+                    "https://api.weather.gov/zones/forecast/CAZ524",
+                    "https://api.weather.gov/zones/forecast/CAZ525",
+                    "https://api.weather.gov/zones/forecast/CAZ581"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dfecd72b14c9a15dd9a1b205567780c54fc0e568.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.dfecd72b14c9a15dd9a1b205567780c54fc0e568.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-29T11:23:00-08:00"
+                    }
+                ],
+                "sent": "2026-11-29T23:52:00-08:00",
+                "effective": "2026-11-29T23:52:00-08:00",
+                "onset": "2026-12-01T01:00:00-08:00",
+                "expires": "2026-11-30T15:00:00-08:00",
+                "ends": "2026-12-02T04:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Las Vegas NV",
+                "headline": "Flood Watch issued November 29 at 11:52PM PST until December 2 at 4:00AM PST by NWS Las Vegas NV",
+                "description": "* WHAT...A prolonged period of moderate-to-heavy rainfall may lead to\nflooding of low lying and flood-prone areas. Rainfall rates of an\ninch or more per hour may also result in flash flooding.\n\n* WHERE...A portion of southeast California, including the following\nareas, Death Valley National Park, Eastern Mojave Desert, Morongo\nBasin, Owens Valley South and Western Mojave Desert.\n\n* WHEN...From late Monday night through late Tuesday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers and\nother low-lying and flood-prone locations. Low-water crossings may\nbe flooded. Washes and flash flood-prone areas may see rapid water\nrises with potential inundation of and damage to roads.\n\n* ADDITIONAL DETAILS...\n- A powerful storm system will transport substantial moisture into\nthe California Deserts, resulting in a prolonged period of\nmoderate-to-heavy rainfall. Widespread rain totals of a half inch\nto over an inch and a half are expected, with locally higher\namounts. Given the flood-prone nature of the region, several\noccurrences of flash flooding across the area are likely.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood or\nFlash Flood Warnings.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFAVEF"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS65 KVEF 300752"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT FROM LATE MONDAY NIGHT THROUGH LATE TUESDAY NIGHT"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KVEF.FA.A.0008.261201T0900Z-261202T1200Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-02T04:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a5903bd1c826b84097bf9d4649d965561534246.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a5903bd1c826b84097bf9d4649d965561534246.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.3a5903bd1c826b84097bf9d4649d965561534246.001.1",
+                "areaDesc": "Western Clark and Southern Nye County",
+                "geocode": {
+                    "SAME": [
+                        "032003",
+                        "032023"
+                    ],
+                    "UGC": [
+                        "NVZ017"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/NVZ017"
+                ],
+                "references": [],
+                "sent": "2026-11-29T23:52:00-08:00",
+                "effective": "2026-11-29T23:52:00-08:00",
+                "onset": "2026-12-01T01:00:00-08:00",
+                "expires": "2026-11-30T15:00:00-08:00",
+                "ends": "2026-12-02T04:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Las Vegas NV",
+                "headline": "Flood Watch issued November 29 at 11:52PM PST until December 2 at 4:00AM PST by NWS Las Vegas NV",
+                "description": "* WHAT...A prolonged period of moderate-to-heavy rainfall may lead to\nflooding of low lying and flood-prone areas. Rainfall rates of an\ninch or more per hour may also result in flash flooding.\n\n* WHERE...A portion of southern Nevada, including the following area,\nWestern Clark and Southern Nye County.\n\n* WHEN...From late Monday night through late Tuesday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers and\nother low-lying and flood-prone locations. Low-water crossings may\nbe flooded. Washes and flash flood-prone areas may see rapid water\nrises with potential inundation of and damage to roads.\n\n* ADDITIONAL DETAILS...\n- A powerful storm system will transport substantial moisture into\nthe southwestern Nevada Deserts, resulting in a prolonged period\nof moderate-to-heavy rainfall. Widespread rain totals of a half\ninch to over an inch and a half are expected, with locally higher\namounts. Given the flood-prone nature of the region, several\noccurrences of flash flooding across the area are likely.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood or\nFlash Flood Warnings.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFAVEF"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS65 KVEF 300752"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH IN EFFECT FROM LATE MONDAY NIGHT THROUGH LATE TUESDAY NIGHT"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXA.KVEF.FA.A.0008.261201T0900Z-261202T1200Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-02T04:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.81da782c55656d9551c609feee72884b41ba230b.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.81da782c55656d9551c609feee72884b41ba230b.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.81da782c55656d9551c609feee72884b41ba230b.001.1",
+                "areaDesc": "Mason, WA",
+                "geocode": {
+                    "SAME": [
+                        "053045"
+                    ],
+                    "UGC": [
+                        "WAC045"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/WAC045"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.58062dd13868ef85ba78660805caa019822ea88a.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.58062dd13868ef85ba78660805caa019822ea88a.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-29T09:29:00-08:00"
+                    }
+                ],
+                "sent": "2026-11-29T21:40:00-08:00",
+                "effective": "2026-11-29T21:40:00-08:00",
+                "onset": "2026-11-29T22:00:00-08:00",
+                "expires": "2026-11-30T10:45:00-08:00",
+                "ends": "2026-12-01T16:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Seattle WA",
+                "headline": "Flood Watch issued November 29 at 9:40PM PST until December 1 at 4:00PM PST by NWS Seattle WA",
+                "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of northwest Washington, including the following\ncounty, Mason.\n\n* WHEN...Through Tuesday afternoon.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\n\n* ADDITIONAL DETAILS...\n- Periods of rainfall will persist tonight through Monday night. An\nadditional one to three inches of rain is expected over the\nsouthern slopes of the Olympic Mountains leading to higher flows\non the Skokomish River.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFASEW"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS66 KSEW 300540"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT THROUGH TUESDAY AFTERNOON"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KSEW.FA.A.0013.261130T0600Z-261202T0000Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-01T16:00:00-08:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.2848554c420284123ad0a5c23cae094d3f0d4b8f.001.1,2026-11-28T21:00:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.5833035018693fcfdc2d00b6bf33faeff10d9676.001.1,2026-11-28T08:45:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea68e6ff5595e78eeb53b5d02330e2adfbf44ce2.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea68e6ff5595e78eeb53b5d02330e2adfbf44ce2.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.ea68e6ff5595e78eeb53b5d02330e2adfbf44ce2.001.1",
+                "areaDesc": "San Bernardino and Riverside County Valleys-The Inland Empire; San Bernardino County Mountains; Riverside County Mountains; Santa Ana Mountains and Foothills; Apple and Lucerne Valleys; San Gorgonio Pass Near Banning; Orange County Coastal; Orange County Inland",
+                "geocode": {
+                    "SAME": [
+                        "006065",
+                        "006071",
+                        "006059",
+                        "006073"
+                    ],
+                    "UGC": [
+                        "CAZ048",
+                        "CAZ055",
+                        "CAZ056",
+                        "CAZ057",
+                        "CAZ060",
+                        "CAZ065",
+                        "CAZ552",
+                        "CAZ554"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CAZ048",
+                    "https://api.weather.gov/zones/forecast/CAZ055",
+                    "https://api.weather.gov/zones/forecast/CAZ056",
+                    "https://api.weather.gov/zones/forecast/CAZ057",
+                    "https://api.weather.gov/zones/forecast/CAZ060",
+                    "https://api.weather.gov/zones/forecast/CAZ065",
+                    "https://api.weather.gov/zones/forecast/CAZ552",
+                    "https://api.weather.gov/zones/forecast/CAZ554"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.16287d61269f975f17b676c7abeb6a2eb725b4cc.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.16287d61269f975f17b676c7abeb6a2eb725b4cc.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-29T12:01:00-08:00"
+                    }
+                ],
+                "sent": "2026-11-29T21:35:00-08:00",
+                "effective": "2026-11-29T21:35:00-08:00",
+                "onset": "2026-12-01T01:00:00-08:00",
+                "expires": "2026-11-30T06:15:00-08:00",
+                "ends": "2026-12-01T22:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Diego CA",
+                "headline": "Flood Watch issued November 29 at 9:35PM PST until December 1 at 10:00PM PST by NWS San Diego CA",
+                "description": "* WHAT...A period of moderate to heavy rainfall may lead to\nconsiderable flooding in low-lying and flood-prone areas.\n\n* WHERE...A portion of Southwest California, including the following\nareas, Apple and Lucerne Valleys, Orange County Coastal Areas,\nOrange County Inland Areas, Riverside County Mountains, San\nBernardino County Mountains, San Bernardino and Riverside County\nValleys-The Inland Empire, San Gorgonio Pass near Banning and Santa\nAna Mountains and Foothills.\n\n* WHEN...From late Monday night through Tuesday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nFlooding may occur in poor drainage and urban areas. Extensive\nstreet flooding and flooding of creeks and rivers are possible.\n\nSignificant threat for rockslides and mudslides in steeper terrain.\nPotential for dangerous debris flows in and around recent burn scars.\n\n* ADDITIONAL DETAILS...\n- Rain rates near 0.50-1.00 inches per hour, locally higher in\nthunderstorms. Some of these rain bands with the storm may train\nover the same areas at times, where large amounts of rain will\noccur in a short period of time, leading to quick rises rivers\nand streams and other flood impacts.\n\nRain totals will range from 1 to 3 inches for lower elevations\nwith 4 to 8 inches across the mountain areas, highest across the\nSan Bernardino County coastal mountain slopes.\n- https://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFASGX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS66 KSGX 300535"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT FROM LATE MONDAY NIGHT THROUGH TUESDAY EVENING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KSGX.FA.A.0002.261201T0900Z-261202T0600Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-01T22:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea68e6ff5595e78eeb53b5d02330e2adfbf44ce2.002.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea68e6ff5595e78eeb53b5d02330e2adfbf44ce2.002.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.ea68e6ff5595e78eeb53b5d02330e2adfbf44ce2.002.1",
+                "areaDesc": "San Diego County Coastal Areas; San Diego County Inland Valleys; San Diego County Mountains; Coachella Valley; San Diego County Deserts",
+                "geocode": {
+                    "SAME": [
+                        "006073",
+                        "006065"
+                    ],
+                    "UGC": [
+                        "CAZ043",
+                        "CAZ050",
+                        "CAZ058",
+                        "CAZ061",
+                        "CAZ062"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CAZ043",
+                    "https://api.weather.gov/zones/forecast/CAZ050",
+                    "https://api.weather.gov/zones/forecast/CAZ058",
+                    "https://api.weather.gov/zones/forecast/CAZ061",
+                    "https://api.weather.gov/zones/forecast/CAZ062"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.16287d61269f975f17b676c7abeb6a2eb725b4cc.002.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.16287d61269f975f17b676c7abeb6a2eb725b4cc.002.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-29T12:01:00-08:00"
+                    }
+                ],
+                "sent": "2026-11-29T21:35:00-08:00",
+                "effective": "2026-11-29T21:35:00-08:00",
+                "onset": "2026-12-01T08:00:00-08:00",
+                "expires": "2026-11-30T06:15:00-08:00",
+                "ends": "2026-12-02T04:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Diego CA",
+                "headline": "Flood Watch issued November 29 at 9:35PM PST until December 2 at 4:00AM PST by NWS San Diego CA",
+                "description": "* WHAT...A period of moderate to heavy rainfall may lead to flooding\nin low-lying and flood-prone areas.\n\n* WHERE...A portion of Southwest California, including the following\nareas, Coachella Valley, San Diego County Coastal Areas, San Diego\nCounty Deserts, San Diego County Mountains and San Diego County\nValleys.\n\n* WHEN...From Tuesday morning through late Tuesday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nFlooding may occur in poor drainage and urban areas. Extensive\nstreet flooding and flooding of creeks and rivers are possible.\n\n\n* ADDITIONAL DETAILS...\n- Rain rates near 0.50-1.00 inch per hour, locally higher in\nthunderstorms. Some of these rain bands with the storm may train\nover the same areas at times, where large amounts of rain will\noccur in a short period of time, leading to quick rises rivers\nand streams and other flood impacts.\n\nRain totals will range up to 1 inch in the lower deserts with 1\nto 3 inches expected from the coast to the mountains in San Diego\nCounty.\n- https://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFASGX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS66 KSGX 300535"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT FROM TUESDAY MORNING THROUGH LATE TUESDAY NIGHT"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KSGX.FA.A.0002.261201T1600Z-261202T1200Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-02T04:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d6aff412458d565cd4ca6f8765e6c33ef90f070.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d6aff412458d565cd4ca6f8765e6c33ef90f070.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.1d6aff412458d565cd4ca6f8765e6c33ef90f070.001.1",
+                "areaDesc": "Kern River Valley; Piute Walker Basin; Indian Wells Valley; Mojave Desert Slopes; Mojave Desert",
+                "geocode": {
+                    "SAME": [
+                        "006029",
+                        "006107"
+                    ],
+                    "UGC": [
+                        "CAZ332",
+                        "CAZ333",
+                        "CAZ337",
+                        "CAZ338",
+                        "CAZ339"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CAZ332",
+                    "https://api.weather.gov/zones/forecast/CAZ333",
+                    "https://api.weather.gov/zones/forecast/CAZ337",
+                    "https://api.weather.gov/zones/forecast/CAZ338",
+                    "https://api.weather.gov/zones/forecast/CAZ339"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2f53792073e5ae7f7107a30f697cab42219aa843.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.2f53792073e5ae7f7107a30f697cab42219aa843.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-29T12:19:00-08:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8a1b86c267efb608b06341b6aa433a66e1d6a08e.002.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.8a1b86c267efb608b06341b6aa433a66e1d6a08e.002.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-29T12:27:00-08:00"
+                    }
+                ],
+                "sent": "2026-11-29T20:51:00-08:00",
+                "effective": "2026-11-29T20:51:00-08:00",
+                "onset": "2026-12-01T01:00:00-08:00",
+                "expires": "2026-11-30T05:00:00-08:00",
+                "ends": "2026-12-02T04:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Hanford CA",
+                "headline": "Flood Watch issued November 29 at 8:51PM PST until December 2 at 4:00AM PST by NWS Hanford CA",
+                "description": "* WHAT...Flooding caused by excessive rainfall is possible. Rain may\nbe heavy at times such that vulnerable areas, like the Borel burn\nscar, can produce flash floods or debris flow. The Mojave Desert\ncan allow for high water and washed out because of the intense\nrainfall expected.\n\n* WHERE...A portion of central California, including the following\nareas, Indian Wells Valley, Kern River Valley, Mojave Desert,\nMojave Desert Slopes and Piute Walker Basin.\n\n* WHEN...From late Monday night through late Tuesday night.\n\n* IMPACTS...Excessive runoff may result in flooding of creeks,\nstreams, and other low-lying and flood-prone locations. Low-water\ncrossings may be flooded. Storm drains and ditches may become\nclogged with debris. Dry stream beds will quickly be overcome with\nwater leading to travel impacts.\n\n* ADDITIONAL DETAILS...\n- Flooding caused by excessive rainfall. A strong storm will\nstrengthen off of the Southern California coast and move inland\non Tuesday and Tuesday night. This system is strong enough to\nalso produce thunderstorms, which will add to the flash flood\nrisk.\n- Borel Burn scar, California highways 14, 58, and State Route 395.\nThe cities of Randsburg, Ridgecrest, Tehachapi.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFAHNX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS66 KHNX 300451"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT FROM LATE MONDAY NIGHT THROUGH LATE TUESDAY NIGHT"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KHNX.FA.A.0004.261201T0900Z-261202T1200Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-02T04:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d6aff412458d565cd4ca6f8765e6c33ef90f070.002.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d6aff412458d565cd4ca6f8765e6c33ef90f070.002.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.1d6aff412458d565cd4ca6f8765e6c33ef90f070.002.1",
+                "areaDesc": "Buena Vista; Bakersfield; South End San Joaquin Valley; Tehachapi; Grapevine; Frazier Mountain Communities",
+                "geocode": {
+                    "SAME": [
+                        "006029"
+                    ],
+                    "UGC": [
+                        "CAZ313",
+                        "CAZ314",
+                        "CAZ316",
+                        "CAZ334",
+                        "CAZ335",
+                        "CAZ336"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CAZ313",
+                    "https://api.weather.gov/zones/forecast/CAZ314",
+                    "https://api.weather.gov/zones/forecast/CAZ316",
+                    "https://api.weather.gov/zones/forecast/CAZ334",
+                    "https://api.weather.gov/zones/forecast/CAZ335",
+                    "https://api.weather.gov/zones/forecast/CAZ336"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8a1b86c267efb608b06341b6aa433a66e1d6a08e.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.8a1b86c267efb608b06341b6aa433a66e1d6a08e.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-11-29T12:27:00-08:00"
+                    }
+                ],
+                "sent": "2026-11-29T20:51:00-08:00",
+                "effective": "2026-11-29T20:51:00-08:00",
+                "onset": "2026-12-01T01:00:00-08:00",
+                "expires": "2026-11-30T05:00:00-08:00",
+                "ends": "2026-12-01T19:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Hanford CA",
+                "headline": "Flood Watch issued November 29 at 8:51PM PST until December 1 at 7:00PM PST by NWS Hanford CA",
+                "description": "* WHAT...Flooding caused by excessive rainfall is possible. Rain may\nbe heavy at times such that vulnerable areas, like urbanized areas,\ncan produce flash floods or debris flow.\n\n* WHERE...A portion of central California, including the following\nareas, Bakersfield, Buena Vista, Frazier Mountain Communities,\nGrapevine, South End San Joaquin Valley and Tehachapi.\n\n* WHEN...From late Monday night through Tuesday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of creeks,\nstreams, and other low-lying and flood-prone locations. Flooding\nmay occur in poor drainage and urban areas. Storm drains and\nditches may become clogged with debris. Extensive street flooding\nand flooding of creeks are possible.\n\n* ADDITIONAL DETAILS...\n- Flooding caused by excessive rainfall. A strong storm will\nstrengthen off of the Southern California coast and move inland\non Tuesday and Tuesday night. This system is strong enough to\nalso produce thunderstorms, which will add to the flash flood\nrisk.\n- California Highway 99, 58, 178, Interstate 5. The towns of\nFrazier Park, Pine Mountain Club, Bakersfield, Tehachapi.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFAHNX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS66 KHNX 300451"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT FROM LATE MONDAY NIGHT THROUGH TUESDAY EVENING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KHNX.FA.A.0004.261201T0900Z-261202T0300Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-01T19:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7d856d64c1d57ef98980a59d33395769b7688b6a.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7d856d64c1d57ef98980a59d33395769b7688b6a.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.7d856d64c1d57ef98980a59d33395769b7688b6a.001.1",
+                "areaDesc": "Cuyama Valley; Catalina and Santa Barbara Islands; Santa Clarita Valley; Santa Barbara County Central Coast Beaches; Santa Barbara County Inland Central Coast; Santa Ynez Valley; Santa Barbara County Southwestern Coast; Santa Barbara County Southeastern Coast; Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; Ventura County Beaches; Ventura County Inland Coast; Lake Casitas; Ojai Valley; Central Ventura County Valleys; Malibu Coast; Los Angeles County Beaches; Palos Verdes Hills; Los Angeles County Inland Coast including Downtown Los Angeles; Western Santa Monica Mountains Recreational Area; Eastern Santa Monica Mountains Recreational Area; Calabasas and Agoura Hills; Western San Fernando Valley; Eastern San Fernando Valley; Southeastern Ventura County Valleys; Santa Susana Mountains; Southern Ventura County Mountains; Northern Ventura County Mountains; Interstate 5 Corridor; Western San Gabriel Mountains and Highway 14 Corridor; Eastern San Gabriel Mountains; Western Antelope Valley Foothills; Eastern Antelope Valley Foothills; Antelope Valley; Los Angeles County San Gabriel Valley; San Miguel and Santa Rosa Islands; Santa Cruz and Anacapa Islands",
+                "geocode": {
+                    "SAME": [
+                        "006083",
+                        "006037",
+                        "006111"
+                    ],
+                    "UGC": [
+                        "CAZ038",
+                        "CAZ087",
+                        "CAZ088",
+                        "CAZ346",
+                        "CAZ347",
+                        "CAZ348",
+                        "CAZ349",
+                        "CAZ350",
+                        "CAZ351",
+                        "CAZ352",
+                        "CAZ353",
+                        "CAZ354",
+                        "CAZ355",
+                        "CAZ356",
+                        "CAZ357",
+                        "CAZ358",
+                        "CAZ362",
+                        "CAZ366",
+                        "CAZ367",
+                        "CAZ368",
+                        "CAZ369",
+                        "CAZ370",
+                        "CAZ371",
+                        "CAZ372",
+                        "CAZ373",
+                        "CAZ374",
+                        "CAZ375",
+                        "CAZ376",
+                        "CAZ377",
+                        "CAZ378",
+                        "CAZ379",
+                        "CAZ380",
+                        "CAZ381",
+                        "CAZ382",
+                        "CAZ383",
+                        "CAZ548",
+                        "CAZ549",
+                        "CAZ550"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CAZ038",
+                    "https://api.weather.gov/zones/forecast/CAZ087",
+                    "https://api.weather.gov/zones/forecast/CAZ088",
+                    "https://api.weather.gov/zones/forecast/CAZ346",
+                    "https://api.weather.gov/zones/forecast/CAZ347",
+                    "https://api.weather.gov/zones/forecast/CAZ348",
+                    "https://api.weather.gov/zones/forecast/CAZ349",
+                    "https://api.weather.gov/zones/forecast/CAZ350",
+                    "https://api.weather.gov/zones/forecast/CAZ351",
+                    "https://api.weather.gov/zones/forecast/CAZ352",
+                    "https://api.weather.gov/zones/forecast/CAZ353",
+                    "https://api.weather.gov/zones/forecast/CAZ354",
+                    "https://api.weather.gov/zones/forecast/CAZ355",
+                    "https://api.weather.gov/zones/forecast/CAZ356",
+                    "https://api.weather.gov/zones/forecast/CAZ357",
+                    "https://api.weather.gov/zones/forecast/CAZ358",
+                    "https://api.weather.gov/zones/forecast/CAZ362",
+                    "https://api.weather.gov/zones/forecast/CAZ366",
+                    "https://api.weather.gov/zones/forecast/CAZ367",
+                    "https://api.weather.gov/zones/forecast/CAZ368",
+                    "https://api.weather.gov/zones/forecast/CAZ369",
+                    "https://api.weather.gov/zones/forecast/CAZ370",
+                    "https://api.weather.gov/zones/forecast/CAZ371",
+                    "https://api.weather.gov/zones/forecast/CAZ372",
+                    "https://api.weather.gov/zones/forecast/CAZ373",
+                    "https://api.weather.gov/zones/forecast/CAZ374",
+                    "https://api.weather.gov/zones/forecast/CAZ375",
+                    "https://api.weather.gov/zones/forecast/CAZ376",
+                    "https://api.weather.gov/zones/forecast/CAZ377",
+                    "https://api.weather.gov/zones/forecast/CAZ378",
+                    "https://api.weather.gov/zones/forecast/CAZ379",
+                    "https://api.weather.gov/zones/forecast/CAZ380",
+                    "https://api.weather.gov/zones/forecast/CAZ381",
+                    "https://api.weather.gov/zones/forecast/CAZ382",
+                    "https://api.weather.gov/zones/forecast/CAZ383",
+                    "https://api.weather.gov/zones/forecast/CAZ548",
+                    "https://api.weather.gov/zones/forecast/CAZ549",
+                    "https://api.weather.gov/zones/forecast/CAZ550"
+                ],
+                "references": [],
+                "sent": "2026-11-29T10:56:00-08:00",
+                "effective": "2026-11-29T10:56:00-08:00",
+                "onset": "2026-12-01T01:00:00-08:00",
+                "expires": "2026-11-30T14:00:00-08:00",
+                "ends": "2026-12-01T22:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Los Angeles/Oxnard CA",
+                "headline": "Flood Watch issued November 29 at 10:56AM PST until December 1 at 10:00PM PST by NWS Los Angeles/Oxnard CA",
+                "description": "* WHAT...LIFE THREATENING FLOODING caused by excessive rainfall is\npossible.\n\n* WHERE...A portion of southwest California, including Los Angeles,\nVentura, and Santa Barbara counties as well as the Channel Islands\nand Catalina Island.\n\n* WHEN...From late Monday night through Tuesday evening.\n\n* IMPACTS...Excessive rainfall may result in significant and LIFE\nTHREATENING flooding of roads and other low-lying areas. In\naddition, there will be the risk for flooding of creeks and small\nstreams, as well as rapid rises in rivers, causing swift water\nrescues. There is also a significant threat of rockslides and\nmudslides, especially in the mountains and canyon roadways. For\nrecent burn areas, there is the potential for dangerous debris\nflows in and around recent burn scars.\n\n* ADDITIONAL DETAILS...\n- Rain rates of 0.50 to 1.00 inch per hour will be likely, with\nlocal rates up to 1.50 inch per hour near thunderstorms and\ncoastal slopes. Due to the convective nature of this system there\nwill also be the risk for intense sub-hourly rain rates that\ncould contribute to the dangerous flash flooding and debris\nflows, especially in recent burn scar areas. Storm totals in the\nWatch Area are expected to range between 2.0 and 4.0 inches,\nexcept for 4.0 to 8.0 inches across south and southwest facing\nfoothills and coastal slopes.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings and have multiple ways to receive alerts. Those living in\nareas prone to flooding or near recent burn scars should be prepared\nto take action should flooding develop. People are urged to check the\nlatest road conditions as this significant storm will likely bring\nnumerous road closures and travel delays.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFALOX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS66 KLOX 291856"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH IN EFFECT FROM LATE MONDAY NIGHT THROUGH TUESDAY EVENING FOR LOS ANGELES, VENTURA, AND SANTA BARBARA COUNTIES DUE TO THE POTENTIAL FOR DANGEROUS AND LIFE THREATENING FLOODING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KLOX.FA.A.0005.261201T0900Z-261202T0600Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-01T22:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current Flood Watch events",
+    "updated": "2026-11-30T07:52:50+00:00"
+}

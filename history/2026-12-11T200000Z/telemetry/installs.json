@@ -1,0 +1,44 @@
+[
+  {
+    "platform": "ios",
+    "sessions": 2080,
+    "installed_sessions": 363,
+    "people": 571,
+    "installed_people": 26
+  },
+  {
+    "platform": "android",
+    "sessions": 1297,
+    "installed_sessions": 785,
+    "people": 164,
+    "installed_people": 22
+  },
+  {
+    "platform": "windows",
+    "sessions": 502,
+    "installed_sessions": 164,
+    "people": 191,
+    "installed_people": 5
+  },
+  {
+    "platform": "macos",
+    "sessions": 306,
+    "installed_sessions": 33,
+    "people": 53,
+    "installed_people": 1
+  },
+  {
+    "platform": "linux",
+    "sessions": 265,
+    "installed_sessions": 1,
+    "people": 133,
+    "installed_people": 1
+  },
+  {
+    "platform": "other",
+    "sessions": 1,
+    "installed_sessions": 0,
+    "people": 1,
+    "installed_people": 0
+  }
+]

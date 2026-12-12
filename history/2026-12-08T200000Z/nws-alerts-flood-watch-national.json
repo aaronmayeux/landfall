@@ -1,0 +1,101 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bff74b6163fbdbde8c557b175eef40366a1d477e.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bff74b6163fbdbde8c557b175eef40366a1d477e.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.bff74b6163fbdbde8c557b175eef40366a1d477e.001.1",
+                "areaDesc": "Mason, WA",
+                "geocode": {
+                    "SAME": [
+                        "053045"
+                    ],
+                    "UGC": [
+                        "WAC045"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/WAC045"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.138cf6fe58230dd1e6e6ed8aad958517c17aa402.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.138cf6fe58230dd1e6e6ed8aad958517c17aa402.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-07T13:08:00-08:00"
+                    }
+                ],
+                "sent": "2026-12-08T03:40:00-08:00",
+                "effective": "2026-12-08T03:40:00-08:00",
+                "onset": "2026-12-09T04:00:00-08:00",
+                "expires": "2026-12-08T16:45:00-08:00",
+                "ends": "2026-12-12T16:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Seattle WA",
+                "headline": "Flood Watch issued December 8 at 3:40AM PST until December 12 at 4:00PM PST by NWS Seattle WA",
+                "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of northwest Washington, including the following\ncounty, Mason.\n\n* WHEN...From late tonight through Saturday afternoon.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\n\n* ADDITIONAL DETAILS...\n- Periods of heavy rain will persist through the week, continuing\nthrough Friday morning. A total of three to six inches of rain is\nexpected over the southern slopes of the Olympic Mountains during\nthis period. This will result in higher flows on the Skokomish\nRiver.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFASEW"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS66 KSEW 081140"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT FROM LATE TONIGHT THROUGH SATURDAY AFTERNOON"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KSEW.FA.A.0014.261209T1200Z-261213T0000Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-12T16:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current Flood Watch events",
+    "updated": "2026-12-08T20:13:39+00:00"
+}
