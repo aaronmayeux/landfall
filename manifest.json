@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-16T19:57:45.931Z",
+  "runAt": "2026-12-17T01:28:06.302Z",
   "sources": {
     "btk": {
       "status": "ok",
@@ -54,8 +54,8 @@
       "storms": 2,
       "linesAdded": 1,
       "files": {
-        "jtwc/2027/sh0527.jsonl": "+1",
-        "jtwc/2027/sh0727.jsonl": "already held"
+        "jtwc/2027/sh0527.jsonl": "already held",
+        "jtwc/2027/sh0727.jsonl": "+1"
       },
       "faults": []
     }
