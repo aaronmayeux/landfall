@@ -1,0 +1,68 @@
+[
+  {
+    "platform": "other",
+    "clean_sessions": 1,
+    "avg_blocked_ms": 16978,
+    "worst_blocked_ms": 16978,
+    "worst_single_event_ms": 0,
+    "avg_longtask_count": 30,
+    "avg_veil_lift_ms": 4197,
+    "avg_storms_ms": 4728,
+    "avg_lcp_ms": 2280
+  },
+  {
+    "platform": "linux",
+    "clean_sessions": 257,
+    "avg_blocked_ms": 11881,
+    "worst_blocked_ms": 183686,
+    "worst_single_event_ms": 9912,
+    "avg_longtask_count": 17,
+    "avg_veil_lift_ms": 2336,
+    "avg_storms_ms": 4318,
+    "avg_lcp_ms": 1621
+  },
+  {
+    "platform": "windows",
+    "clean_sessions": 406,
+    "avg_blocked_ms": 4081,
+    "worst_blocked_ms": 141856,
+    "worst_single_event_ms": 4368,
+    "avg_longtask_count": 22,
+    "avg_veil_lift_ms": 2445,
+    "avg_storms_ms": 3113,
+    "avg_lcp_ms": 1292
+  },
+  {
+    "platform": "macos",
+    "clean_sessions": 234,
+    "avg_blocked_ms": 1370,
+    "worst_blocked_ms": 56514,
+    "worst_single_event_ms": 8288,
+    "avg_longtask_count": 9,
+    "avg_veil_lift_ms": 832,
+    "avg_storms_ms": 1149,
+    "avg_lcp_ms": 555
+  },
+  {
+    "platform": "android",
+    "clean_sessions": 1224,
+    "avg_blocked_ms": 1220,
+    "worst_blocked_ms": 27263,
+    "worst_single_event_ms": 2072,
+    "avg_longtask_count": 11,
+    "avg_veil_lift_ms": 1597,
+    "avg_storms_ms": 2035,
+    "avg_lcp_ms": 1015
+  },
+  {
+    "platform": "ios",
+    "clean_sessions": 1883,
+    "avg_blocked_ms": 6,
+    "worst_blocked_ms": 6281,
+    "worst_single_event_ms": 18152,
+    "avg_longtask_count": 0,
+    "avg_veil_lift_ms": 1428,
+    "avg_storms_ms": 1970,
+    "avg_lcp_ms": 2188
+  }
+]

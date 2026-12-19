@@ -1,0 +1,1524 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2dd1e0138fa095c85c3906f78e60fe068ed7316d.002.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -86.49,
+                            35.36
+                        ],
+                        [
+                            -86.34,
+                            35.92
+                        ],
+                        [
+                            -85.78,
+                            35.92
+                        ],
+                        [
+                            -85.79,
+                            35.72
+                        ],
+                        [
+                            -85.9,
+                            35.53
+                        ],
+                        [
+                            -86.11,
+                            35.45
+                        ],
+                        [
+                            -86.24,
+                            35.45
+                        ],
+                        [
+                            -86.49,
+                            35.36
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2dd1e0138fa095c85c3906f78e60fe068ed7316d.002.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.2dd1e0138fa095c85c3906f78e60fe068ed7316d.002.1",
+                "areaDesc": "Bedford, TN; Cannon, TN; Coffee, TN; De Kalb, TN; Rutherford, TN; Warren, TN",
+                "geocode": {
+                    "SAME": [
+                        "047003",
+                        "047015",
+                        "047031",
+                        "047041",
+                        "047149",
+                        "047177"
+                    ],
+                    "UGC": [
+                        "TNC003",
+                        "TNC015",
+                        "TNC031",
+                        "TNC041",
+                        "TNC149",
+                        "TNC177"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/TNC003",
+                    "https://api.weather.gov/zones/county/TNC015",
+                    "https://api.weather.gov/zones/county/TNC031",
+                    "https://api.weather.gov/zones/county/TNC041",
+                    "https://api.weather.gov/zones/county/TNC149",
+                    "https://api.weather.gov/zones/county/TNC177"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2ee3e661a5e986c0c7d367194812cc9f02b52f53.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.2ee3e661a5e986c0c7d367194812cc9f02b52f53.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-06T16:06:00-06:00"
+                    }
+                ],
+                "sent": "2026-12-06T17:04:00-06:00",
+                "effective": "2026-12-06T17:04:00-06:00",
+                "onset": "2026-12-06T17:04:00-06:00",
+                "expires": "2026-12-06T18:30:00-06:00",
+                "ends": "2026-12-06T18:30:00-06:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Nashville TN",
+                "headline": "Flash Flood Warning issued December 6 at 5:04PM CST until December 6 at 6:30PM CST by NWS Nashville TN",
+                "description": "At 504 PM CST, Creeks and streams across the warned area remain\nelevated, but with little additional rainfall expected the rest of\nthis afternoon and evening, water levels will begin to subside if\nthey have not already.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\nSome locations that will experience flash flooding include...\nShelbyville, Manchester, Woodbury, Morrison, Wartrace, Bell Buckle,\nCentertown, Normandy, Bradyville, Beechgrove, Readyville,\nSummitville and Fosterville.\n\nThis includes Interstate 24 between mile markers 84 and 112.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFSOHX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS74 KOHX 062304"
+                    ],
+                    "NWSheadline": [
+                        "FLASH FLOOD WARNING REMAINS IN EFFECT UNTIL 630 PM CST THIS EVENING FOR EASTERN BEDFORD, CANNON, NORTHERN COFFEE, SOUTH CENTRAL DE KALB, SOUTHEASTERN RUTHERFORD AND WESTERN WARREN COUNTIES"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KOHX.FF.W.0080.000000T0000Z-261207T0030Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-06T18:30:00-06:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.8c4d9dc63a916c6a45adc4b4221b9b9185bcc460.001.1,2026-12-06T13:01:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.7efb8bcbce9a03f0694c69119c7094f327f36c6c.001.1,2026-12-06T10:36:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFS"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.297dac588b53a14f11afe7eb6c8d6783ae7d6606.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -86.12,
+                            34.4
+                        ],
+                        [
+                            -85.87,
+                            34.8
+                        ],
+                        [
+                            -85.63,
+                            34.82
+                        ],
+                        [
+                            -85.58,
+                            34.86
+                        ],
+                        [
+                            -85.51,
+                            34.52
+                        ],
+                        [
+                            -85.58,
+                            34.48
+                        ],
+                        [
+                            -85.58,
+                            34.44
+                        ],
+                        [
+                            -85.63,
+                            34.4
+                        ],
+                        [
+                            -85.63,
+                            34.38
+                        ],
+                        [
+                            -85.66,
+                            34.36
+                        ],
+                        [
+                            -85.77,
+                            34.26
+                        ],
+                        [
+                            -85.81,
+                            34.26
+                        ],
+                        [
+                            -85.81,
+                            34.24
+                        ],
+                        [
+                            -85.84,
+                            34.24
+                        ],
+                        [
+                            -85.84,
+                            34.2
+                        ],
+                        [
+                            -86.11,
+                            34.2
+                        ],
+                        [
+                            -86.12,
+                            34.4
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.297dac588b53a14f11afe7eb6c8d6783ae7d6606.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.297dac588b53a14f11afe7eb6c8d6783ae7d6606.001.1",
+                "areaDesc": "DeKalb, AL; Jackson, AL",
+                "geocode": {
+                    "SAME": [
+                        "001049",
+                        "001071"
+                    ],
+                    "UGC": [
+                        "ALC049",
+                        "ALC071"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/ALC049",
+                    "https://api.weather.gov/zones/county/ALC071"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ff203160212f5cae6d7347d6a97f0bee61643f00.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.ff203160212f5cae6d7347d6a97f0bee61643f00.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-06T15:59:00-06:00"
+                    }
+                ],
+                "sent": "2026-12-06T17:00:00-06:00",
+                "effective": "2026-12-06T17:00:00-06:00",
+                "onset": "2026-12-06T17:00:00-06:00",
+                "expires": "2026-12-06T19:45:00-06:00",
+                "ends": "2026-12-06T19:45:00-06:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Huntsville AL",
+                "headline": "Flash Flood Warning issued December 6 at 5:00PM CST until December 6 at 7:45PM CST by NWS Huntsville AL",
+                "description": "FFWHUN\n\nThe National Weather Service in Huntsville has extended the\n\n* Flash Flood Warning for...\nDeKalb County in northeastern Alabama...\nSoutheastern Jackson County in northeastern Alabama...\n\n* Until 745 PM CST.\n\n* At 500 PM CST, Emergency Management earlier reported numerous\nstreets in Fort Payne covered by floodwaters, due mainly to terrain\nin the area causing additional runoff in the lower elevations.\nThough the worst of the flooding has subsided, there is still\nrunoff ongoing from the terrain and this will lead to a slow\nreceding of water through 745 PM CST. As such, EMA officials asked\nthat the Flash Flood Warning be extended just a little longer to\nallow for additional floodwaters receding. At the ending time of\nthis warning, this will be transitioned to an Areal Flood Warning\nfor any lingering flooding ongoing at that time for part of the\novernight hours.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Emergency management reported.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nFort Payne, Rainsville, Henagar, Crossville, Sylvania, Fyffe,\nPowell, Geraldine, Section, Ider, Pisgah, Valley Head,\nHammondville, Mentone, Dutton, Pine Ridge, Lakeview, Guest, Peeks\nCorner and Collbran.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWHUN"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS54 KHUN 062300"
+                    ],
+                    "flashFloodDetection": [
+                        "OBSERVED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KHUN.FF.W.0041.000000T0000Z-261207T0145Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-06T19:45:00-06:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b929ff20891789f771ec0c24b58472822c881a1c.001.1,2026-12-06T13:10:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.faecc1f0fb2e28e4b7dec3cd7f3873e22a31851d.002.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -87.47,
+                            35
+                        ],
+                        [
+                            -87.4,
+                            35.18
+                        ],
+                        [
+                            -87.11,
+                            35.3
+                        ],
+                        [
+                            -87,
+                            35.58
+                        ],
+                        [
+                            -86.39,
+                            35.59
+                        ],
+                        [
+                            -86.47,
+                            35.34
+                        ],
+                        [
+                            -86.49,
+                            35.36
+                        ],
+                        [
+                            -86.53,
+                            35.35
+                        ],
+                        [
+                            -86.59,
+                            35.37
+                        ],
+                        [
+                            -86.6,
+                            35.33
+                        ],
+                        [
+                            -86.68,
+                            35.31
+                        ],
+                        [
+                            -86.75,
+                            35.25
+                        ],
+                        [
+                            -86.83,
+                            35.26
+                        ],
+                        [
+                            -86.84,
+                            34.99
+                        ],
+                        [
+                            -87.47,
+                            35
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.faecc1f0fb2e28e4b7dec3cd7f3873e22a31851d.002.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.faecc1f0fb2e28e4b7dec3cd7f3873e22a31851d.002.1",
+                "areaDesc": "Bedford, TN; Giles, TN; Lawrence, TN; Marshall, TN; Maury, TN",
+                "geocode": {
+                    "SAME": [
+                        "047003",
+                        "047055",
+                        "047099",
+                        "047117",
+                        "047119"
+                    ],
+                    "UGC": [
+                        "TNC003",
+                        "TNC055",
+                        "TNC099",
+                        "TNC117",
+                        "TNC119"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/TNC003",
+                    "https://api.weather.gov/zones/county/TNC055",
+                    "https://api.weather.gov/zones/county/TNC099",
+                    "https://api.weather.gov/zones/county/TNC117",
+                    "https://api.weather.gov/zones/county/TNC119"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.725ea74505ae0e0d771b8892ef0cc01070283553.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.725ea74505ae0e0d771b8892ef0cc01070283553.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-06T16:06:00-06:00"
+                    }
+                ],
+                "sent": "2026-12-06T17:00:00-06:00",
+                "effective": "2026-12-06T17:00:00-06:00",
+                "onset": "2026-12-06T17:00:00-06:00",
+                "expires": "2026-12-06T18:30:00-06:00",
+                "ends": "2026-12-06T18:30:00-06:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Nashville TN",
+                "headline": "Flash Flood Warning issued December 6 at 5:00PM CST until December 6 at 6:30PM CST by NWS Nashville TN",
+                "description": "At 500 PM CST, Creeks and streams across the warned area remain\nelevated, but with little additional rainfall expected the rest of\nthis afternoon and evening, water levels will begin to subside if\nthey have not already.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\nSome locations that will experience flash flooding include...\nShelbyville, Lewisburg, Pulaski, Loretto, Ardmore, Cornersville,\nElkton, Minor Hill, Lynnville, Frankewing, Culleoka, Goodspring,\nBelfast, Prospect, Farmington and Leoma.\n\nThis includes Interstate 65 between mile markers 1 and 41.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFSOHX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS74 KOHX 062300"
+                    ],
+                    "NWSheadline": [
+                        "FLASH FLOOD WARNING REMAINS IN EFFECT UNTIL 630 PM CST THIS EVENING FOR SOUTHWESTERN BEDFORD, GILES, SOUTHEASTERN LAWRENCE, MARSHALL AND SOUTHEASTERN MAURY COUNTIES"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KOHX.FF.W.0081.000000T0000Z-261207T0030Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-06T18:30:00-06:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.0873039a704d1c0a9d166d633b7da121e58d1c72.001.1,2026-12-06T13:02:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.aefba2ca4cc4c6ae4f62286c2240ec64d6ad889d.001.1,2026-12-06T11:29:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFS"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.677cb812caa879e5d239fe52e100bbd32e580504.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -86.42,
+                            35.32
+                        ],
+                        [
+                            -86.28,
+                            35.41
+                        ],
+                        [
+                            -86.25,
+                            35.41
+                        ],
+                        [
+                            -86.28,
+                            35.39
+                        ],
+                        [
+                            -86.26,
+                            35.33
+                        ],
+                        [
+                            -86.03,
+                            35.34
+                        ],
+                        [
+                            -85.91,
+                            35.29
+                        ],
+                        [
+                            -85.87,
+                            35.22
+                        ],
+                        [
+                            -85.86,
+                            34.99
+                        ],
+                        [
+                            -85.6,
+                            34.98
+                        ],
+                        [
+                            -85.58,
+                            34.86
+                        ],
+                        [
+                            -85.63,
+                            34.82
+                        ],
+                        [
+                            -86.36,
+                            34.77
+                        ],
+                        [
+                            -86.41,
+                            35.21
+                        ],
+                        [
+                            -86.83,
+                            35.19
+                        ],
+                        [
+                            -86.83,
+                            35.26
+                        ],
+                        [
+                            -86.75,
+                            35.25
+                        ],
+                        [
+                            -86.6,
+                            35.33
+                        ],
+                        [
+                            -86.58,
+                            35.37
+                        ],
+                        [
+                            -86.42,
+                            35.32
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.677cb812caa879e5d239fe52e100bbd32e580504.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.677cb812caa879e5d239fe52e100bbd32e580504.001.1",
+                "areaDesc": "Jackson, AL; Madison, AL; Franklin, TN; Lincoln, TN; Moore, TN",
+                "geocode": {
+                    "SAME": [
+                        "001071",
+                        "001089",
+                        "047051",
+                        "047103",
+                        "047127"
+                    ],
+                    "UGC": [
+                        "ALC071",
+                        "ALC089",
+                        "TNC051",
+                        "TNC103",
+                        "TNC127"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/ALC071",
+                    "https://api.weather.gov/zones/county/ALC089",
+                    "https://api.weather.gov/zones/county/TNC051",
+                    "https://api.weather.gov/zones/county/TNC103",
+                    "https://api.weather.gov/zones/county/TNC127"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a238bf77a56e149a48bc491b3a1f72e8493301d.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.3a238bf77a56e149a48bc491b3a1f72e8493301d.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-06T14:42:00-06:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1abff0926f29277e44dd5c189de6a0de4ec5d877.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.1abff0926f29277e44dd5c189de6a0de4ec5d877.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-06T13:48:00-06:00"
+                    }
+                ],
+                "sent": "2026-12-06T15:45:00-06:00",
+                "effective": "2026-12-06T15:45:00-06:00",
+                "onset": "2026-12-06T15:45:00-06:00",
+                "expires": "2026-12-06T18:00:00-06:00",
+                "ends": "2026-12-06T18:00:00-06:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Huntsville AL",
+                "headline": "Flash Flood Warning issued December 6 at 3:45PM CST until December 6 at 6:00PM CST by NWS Huntsville AL",
+                "description": "FFWHUN\n\nThe National Weather Service in Huntsville has extended the\n\n* Flash Flood Warning for...\nNortheastern Madison County in north central Alabama...\nNorthern Jackson County in northeastern Alabama...\nFranklin TN County in middle Tennessee...\nCentral Lincoln County in middle Tennessee...\nMoore County in middle Tennessee...\n\n* Until 600 PM CST.\n\n* At 345 PM CST, Emergency Management requested that we extend the\nFlash Flood Warning for another couple of hours due to lingering\nflooding and rainfall still not out of the counties just yet. This\nshould give the floodwaters time to recede.\n\nEMA reported several roadways underwater across portions of Northern\nNorthern Lincoln, Moore, and much of Franklin County, Tennessee. The\nmost recent report was from Franklin County EMA: Beans Creek Road\nbetween Collins Lane and Buncombe Road. Water was flowing over the\nbridge in the bend in the roadway there. Across the rest of the area,\nthere are several other roads in low-lying areas experiencing the\nsame level of flooding. NEVER DRIVE ACROSS FLOODED ROADS!\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nWinchester, Bridgeport, Lynchburg, Decherd, Estill Springs,\nStevenson, Cowan, Huntland, Skyline, Tims Ford Lake, Sewanee,\nAnderson, Hytop, Belvidere, Maxwell, Beans Creek, Jericho,\nFrancisco, Lexie Crossroads and Estillfork.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWHUN"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS54 KHUN 062145"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KHUN.FF.W.0039.000000T0000Z-261207T0000Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-06T18:00:00-06:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.899f016cc4186963552acebcbfa134a12f91cfb4.001.1,2026-12-06T11:03:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.84d08835946bef60d545527312eb72d9a1682d47.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -84.62,
+                            34.86
+                        ],
+                        [
+                            -84.62,
+                            34.99
+                        ],
+                        [
+                            -84.14,
+                            34.99
+                        ],
+                        [
+                            -84.18,
+                            34.95
+                        ],
+                        [
+                            -84.16,
+                            34.93
+                        ],
+                        [
+                            -84.13,
+                            34.91
+                        ],
+                        [
+                            -84.11,
+                            34.88
+                        ],
+                        [
+                            -84.15,
+                            34.84
+                        ],
+                        [
+                            -84.14,
+                            34.81
+                        ],
+                        [
+                            -84.12,
+                            34.8
+                        ],
+                        [
+                            -84.09,
+                            34.8
+                        ],
+                        [
+                            -84.09,
+                            34.73
+                        ],
+                        [
+                            -84.1,
+                            34.73
+                        ],
+                        [
+                            -84.13,
+                            34.7
+                        ],
+                        [
+                            -84.65,
+                            34.63
+                        ],
+                        [
+                            -84.66,
+                            34.73
+                        ],
+                        [
+                            -84.64,
+                            34.76
+                        ],
+                        [
+                            -84.64,
+                            34.78
+                        ],
+                        [
+                            -84.61,
+                            34.79
+                        ],
+                        [
+                            -84.58,
+                            34.82
+                        ],
+                        [
+                            -84.62,
+                            34.86
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.84d08835946bef60d545527312eb72d9a1682d47.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.84d08835946bef60d545527312eb72d9a1682d47.001.1",
+                "areaDesc": "Fannin, GA; Gilmer, GA",
+                "geocode": {
+                    "SAME": [
+                        "013111",
+                        "013123"
+                    ],
+                    "UGC": [
+                        "GAC111",
+                        "GAC123"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC111",
+                    "https://api.weather.gov/zones/county/GAC123"
+                ],
+                "references": [],
+                "sent": "2026-12-06T16:41:00-05:00",
+                "effective": "2026-12-06T16:41:00-05:00",
+                "onset": "2026-12-06T16:41:00-05:00",
+                "expires": "2026-12-06T22:45:00-05:00",
+                "ends": "2026-12-06T22:45:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Peachtree City GA",
+                "headline": "Flash Flood Warning issued December 6 at 4:41PM EST until December 6 at 10:45PM EST by NWS Peachtree City GA",
+                "description": "FFWFFC\n\nThe National Weather Service in Peachtree City has issued a\n\n* Flash Flood Warning for...\nFannin County in north central Georgia...\nGilmer County in north central Georgia...\n\n* Until 1045 PM EST Sunday.\n\n* At 441 PM EST, Doppler radar and automated rain gauges indicated\nthunderstorms producing heavy rain across the warned area. Between\n1 and 3 inches of rain have fallen. Additional rainfall amounts of\n2 to 3 inches are possible in the warned area. Flash flooding is\nongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nEllijay, Blue Ridge, East Ellijay, Morganton, Cherry Log, Higdon,\nColwell, Epworth, Mineral Bluff, Pisgah, Jones Mill, Dial,\nMountaintown, Loving, Hurst, Hemp, Margret, Cohutta Wilderness and\nTails Creek.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWFFC"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KFFC 062141"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR AND GAUGE INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KFFC.FF.W.0087.261206T2141Z-261207T0345Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-06T22:45:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.553d735af63534bd7e74e771f24479cd38a18843.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -84.81,
+                            34.99
+                        ],
+                        [
+                            -84.73,
+                            35.16
+                        ],
+                        [
+                            -84.72,
+                            35.25
+                        ],
+                        [
+                            -84.46,
+                            35.45
+                        ],
+                        [
+                            -84.33,
+                            35.67
+                        ],
+                        [
+                            -83.95,
+                            35.48
+                        ],
+                        [
+                            -84.02,
+                            35.41
+                        ],
+                        [
+                            -84.01,
+                            35.37
+                        ],
+                        [
+                            -84.04,
+                            35.35
+                        ],
+                        [
+                            -84,
+                            35.23
+                        ],
+                        [
+                            -83.96,
+                            35.22
+                        ],
+                        [
+                            -83.84,
+                            35.26
+                        ],
+                        [
+                            -83.71,
+                            35.26
+                        ],
+                        [
+                            -83.69,
+                            35.23
+                        ],
+                        [
+                            -83.73,
+                            35.2
+                        ],
+                        [
+                            -83.72,
+                            35.2
+                        ],
+                        [
+                            -83.74,
+                            35.16
+                        ],
+                        [
+                            -83.66,
+                            35.16
+                        ],
+                        [
+                            -83.52,
+                            35
+                        ],
+                        [
+                            -83.48,
+                            34.99
+                        ],
+                        [
+                            -84.81,
+                            34.99
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.553d735af63534bd7e74e771f24479cd38a18843.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.553d735af63534bd7e74e771f24479cd38a18843.001.1",
+                "areaDesc": "Cherokee, NC; Clay, NC; Bradley, TN; McMinn, TN; Monroe, TN; Polk, TN",
+                "geocode": {
+                    "SAME": [
+                        "037039",
+                        "037043",
+                        "047011",
+                        "047107",
+                        "047123",
+                        "047139"
+                    ],
+                    "UGC": [
+                        "NCC039",
+                        "NCC043",
+                        "TNC011",
+                        "TNC107",
+                        "TNC123",
+                        "TNC139"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/NCC039",
+                    "https://api.weather.gov/zones/county/NCC043",
+                    "https://api.weather.gov/zones/county/TNC011",
+                    "https://api.weather.gov/zones/county/TNC107",
+                    "https://api.weather.gov/zones/county/TNC123",
+                    "https://api.weather.gov/zones/county/TNC139"
+                ],
+                "references": [],
+                "sent": "2026-12-06T16:23:00-05:00",
+                "effective": "2026-12-06T16:23:00-05:00",
+                "onset": "2026-12-06T16:23:00-05:00",
+                "expires": "2026-12-06T19:30:00-05:00",
+                "ends": "2026-12-06T19:30:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Morristown TN",
+                "headline": "Flash Flood Warning issued December 6 at 4:23PM EST until December 6 at 7:30PM EST by NWS Morristown TN",
+                "description": "FFWMRX\n\nThe National Weather Service in Morristown has issued a\n\n* Flash Flood Warning for...\nCherokee County in southwestern North Carolina...\nClay County in southwestern North Carolina...\nSoutheastern Bradley County in east Tennessee...\nSoutheastern McMinn County in east Tennessee...\nMonroe County in east Tennessee...\nPolk County in east Tennessee...\n\n* Until 730 PM EST.\n\n* At 423 PM EST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 1 and 1.5 inches of rain\nhave fallen. Additional rainfall amounts of 1 to 2 inches are\npossible in the warned area. Flash flooding is ongoing or expected\nto begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nMadisonville, Andrews, Murphy, Benton, Ducktown, Hayesville,\nEtowah, Englewood, Vonore and Tellico Plains.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWMRX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS54 KMRX 062123"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KMRX.FF.W.0088.261206T2123Z-261207T0030Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-06T19:30:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2cbcdb0c0b28525bfe954632e65beebdcf18a59a.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -87.01,
+                            35.58
+                        ],
+                        [
+                            -86.85,
+                            36.04
+                        ],
+                        [
+                            -86.67,
+                            36.16
+                        ],
+                        [
+                            -86.6,
+                            36.25
+                        ],
+                        [
+                            -86.42,
+                            36.36
+                        ],
+                        [
+                            -86.27,
+                            36.46
+                        ],
+                        [
+                            -86.22,
+                            36.58
+                        ],
+                        [
+                            -85.93,
+                            36.58
+                        ],
+                        [
+                            -86.48,
+                            35.59
+                        ],
+                        [
+                            -87.01,
+                            35.58
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2cbcdb0c0b28525bfe954632e65beebdcf18a59a.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.2cbcdb0c0b28525bfe954632e65beebdcf18a59a.001.1",
+                "areaDesc": "Bedford, TN; Davidson, TN; Macon, TN; Marshall, TN; Maury, TN; Rutherford, TN; Smith, TN; Sumner, TN; Trousdale, TN; Williamson, TN; Wilson, TN",
+                "geocode": {
+                    "SAME": [
+                        "047003",
+                        "047037",
+                        "047111",
+                        "047117",
+                        "047119",
+                        "047149",
+                        "047159",
+                        "047165",
+                        "047169",
+                        "047187",
+                        "047189"
+                    ],
+                    "UGC": [
+                        "TNC003",
+                        "TNC037",
+                        "TNC111",
+                        "TNC117",
+                        "TNC119",
+                        "TNC149",
+                        "TNC159",
+                        "TNC165",
+                        "TNC169",
+                        "TNC187",
+                        "TNC189"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/TNC003",
+                    "https://api.weather.gov/zones/county/TNC037",
+                    "https://api.weather.gov/zones/county/TNC111",
+                    "https://api.weather.gov/zones/county/TNC117",
+                    "https://api.weather.gov/zones/county/TNC119",
+                    "https://api.weather.gov/zones/county/TNC149",
+                    "https://api.weather.gov/zones/county/TNC159",
+                    "https://api.weather.gov/zones/county/TNC165",
+                    "https://api.weather.gov/zones/county/TNC169",
+                    "https://api.weather.gov/zones/county/TNC187",
+                    "https://api.weather.gov/zones/county/TNC189"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6074600fd907d3e8031ad756070cb0767ce16422.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.6074600fd907d3e8031ad756070cb0767ce16422.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-06T13:20:00-06:00"
+                    }
+                ],
+                "sent": "2026-12-06T15:22:00-06:00",
+                "effective": "2026-12-06T15:22:00-06:00",
+                "onset": "2026-12-06T15:22:00-06:00",
+                "expires": "2026-12-06T17:45:00-06:00",
+                "ends": "2026-12-06T17:45:00-06:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Nashville TN",
+                "headline": "Flash Flood Warning issued December 6 at 3:22PM CST until December 6 at 5:45PM CST by NWS Nashville TN",
+                "description": "FFWOHX\n\nThe National Weather Service in Nashville has extended the\n\n* Flash Flood Warning for...\nNorthwestern Bedford County in Middle Tennessee...\nSoutheastern Davidson County in Middle Tennessee...\nSouthwestern Macon County in Middle Tennessee...\nNortheastern Marshall County in Middle Tennessee...\nNortheastern Maury County in Middle Tennessee...\nRutherford County in Middle Tennessee...\nNorthwestern Smith County in Middle Tennessee...\nSoutheastern Sumner County in Middle Tennessee...\nTrousdale County in Middle Tennessee...\nEastern Williamson County in Middle Tennessee...\nWilson County in Middle Tennessee...\n\n* Until 545 PM CST.\n\n* At 322 PM CST, Creeks and streams across the warned area remain\nelevated, but with little additional rainfall expected the rest of\nthis afternoon and evening, water levels will begin to subside if\nthey have not already.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nMurfreesboro, Franklin, Lebanon, Lafayette, Hartsville, Smyrna,\nBrentwood, La Vergne, Spring Hill, Mount Juliet, Nolensville,\nForest Hills, Oak Hill, Westmoreland, Thompson's Station, Rural\nHill and Walterhill.\n\nThis includes the following highways...\nInterstate 40 between mile markers 216 and 246. Interstate 840\nbetween mile markers 27 and 76. Interstate 24 between mile markers 53\nand 83. Interstate 65 between mile markers 42 and 78.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWOHX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS54 KOHX 062122"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KOHX.FF.W.0082.000000T0000Z-261206T2345Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-06T17:45:00-06:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.6b014c4fcb542460db8422733c876890d500c270.001.1,2026-12-06T11:41:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.685b73eb17ba05a2d3ab37ee4a4807e7074d994a.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -84.72,
+                            34.62
+                        ],
+                        [
+                            -85.06,
+                            34.62
+                        ],
+                        [
+                            -85.06,
+                            34.59
+                        ],
+                        [
+                            -85.11,
+                            34.59
+                        ],
+                        [
+                            -85.18,
+                            34.44
+                        ],
+                        [
+                            -85.33,
+                            34.37
+                        ],
+                        [
+                            -85.39,
+                            34.29
+                        ],
+                        [
+                            -85.46,
+                            34.29
+                        ],
+                        [
+                            -85.6,
+                            34.98
+                        ],
+                        [
+                            -84.62,
+                            34.99
+                        ],
+                        [
+                            -84.62,
+                            34.86
+                        ],
+                        [
+                            -84.58,
+                            34.82
+                        ],
+                        [
+                            -84.64,
+                            34.78
+                        ],
+                        [
+                            -84.66,
+                            34.73
+                        ],
+                        [
+                            -84.65,
+                            34.58
+                        ],
+                        [
+                            -84.73,
+                            34.61
+                        ],
+                        [
+                            -84.72,
+                            34.62
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.685b73eb17ba05a2d3ab37ee4a4807e7074d994a.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.685b73eb17ba05a2d3ab37ee4a4807e7074d994a.001.1",
+                "areaDesc": "Catoosa, GA; Chattooga, GA; Dade, GA; Murray, GA; Walker, GA; Whitfield, GA",
+                "geocode": {
+                    "SAME": [
+                        "013047",
+                        "013055",
+                        "013083",
+                        "013213",
+                        "013295",
+                        "013313"
+                    ],
+                    "UGC": [
+                        "GAC047",
+                        "GAC055",
+                        "GAC083",
+                        "GAC213",
+                        "GAC295",
+                        "GAC313"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC047",
+                    "https://api.weather.gov/zones/county/GAC055",
+                    "https://api.weather.gov/zones/county/GAC083",
+                    "https://api.weather.gov/zones/county/GAC213",
+                    "https://api.weather.gov/zones/county/GAC295",
+                    "https://api.weather.gov/zones/county/GAC313"
+                ],
+                "references": [],
+                "sent": "2026-12-06T15:44:00-05:00",
+                "effective": "2026-12-06T15:44:00-05:00",
+                "onset": "2026-12-06T15:44:00-05:00",
+                "expires": "2026-12-06T21:45:00-05:00",
+                "ends": "2026-12-06T21:45:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Peachtree City GA",
+                "headline": "Flash Flood Warning issued December 6 at 3:44PM EST until December 6 at 9:45PM EST by NWS Peachtree City GA",
+                "description": "FFWFFC\n\nThe National Weather Service in Peachtree City has issued a\n\n* Flash Flood Warning for...\nCatoosa County in northwestern Georgia...\nChattooga County in northwestern Georgia...\nDade County in northwestern Georgia...\nMurray County in northwestern Georgia...\nWalker County in northwestern Georgia...\nWhitfield County in northwestern Georgia...\n\n* Until 945 PM EST Sunday.\n\n* At 344 PM EST, Doppler radar and automated rain gauges indicated\nthunderstorms producing heavy rain across the warned area. Between\n1 and 3 inches of rain have fallen. Additional rainfall amounts of\n2 to 3 inches are possible in the warned area. Flash flooding is\nongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nDalton, Lafayette, Summerville, Chatsworth, Ringgold, Trenton, Fort\nOglethorpe, Rossville, Chickamauga, Trion, Varnell, Lookout\nMountain, Eton, Tunnel Hill, Cohutta, La Fayette, Chattanooga\nValley, Lyerly, Menlo and Wood Station.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWFFC"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KFFC 062044"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR AND GAUGE INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KFFC.FF.W.0086.261206T2044Z-261207T0245Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-06T21:45:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b43d648d321b74f11627f5e73e4b9e04624d9dcb.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -84.02,
+                            35.51
+                        ],
+                        [
+                            -84.33,
+                            35.67
+                        ],
+                        [
+                            -84.27,
+                            35.76
+                        ],
+                        [
+                            -83.96,
+                            35.9
+                        ],
+                        [
+                            -83.88,
+                            36.17
+                        ],
+                        [
+                            -83.47,
+                            36.21
+                        ],
+                        [
+                            -83.48,
+                            35.73
+                        ],
+                        [
+                            -83.73,
+                            35.64
+                        ],
+                        [
+                            -83.93,
+                            35.59
+                        ],
+                        [
+                            -84.02,
+                            35.51
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b43d648d321b74f11627f5e73e4b9e04624d9dcb.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.b43d648d321b74f11627f5e73e4b9e04624d9dcb.001.1",
+                "areaDesc": "Blount, TN; Grainger, TN; Jefferson, TN; Knox, TN; Loudon, TN; Monroe, TN; Sevier, TN; Union, TN",
+                "geocode": {
+                    "SAME": [
+                        "047009",
+                        "047057",
+                        "047089",
+                        "047093",
+                        "047105",
+                        "047123",
+                        "047155",
+                        "047173"
+                    ],
+                    "UGC": [
+                        "TNC009",
+                        "TNC057",
+                        "TNC089",
+                        "TNC093",
+                        "TNC105",
+                        "TNC123",
+                        "TNC155",
+                        "TNC173"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/TNC009",
+                    "https://api.weather.gov/zones/county/TNC057",
+                    "https://api.weather.gov/zones/county/TNC089",
+                    "https://api.weather.gov/zones/county/TNC093",
+                    "https://api.weather.gov/zones/county/TNC105",
+                    "https://api.weather.gov/zones/county/TNC123",
+                    "https://api.weather.gov/zones/county/TNC155",
+                    "https://api.weather.gov/zones/county/TNC173"
+                ],
+                "references": [],
+                "sent": "2026-12-06T15:40:00-05:00",
+                "effective": "2026-12-06T15:40:00-05:00",
+                "onset": "2026-12-06T15:40:00-05:00",
+                "expires": "2026-12-06T18:45:00-05:00",
+                "ends": "2026-12-06T18:45:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Morristown TN",
+                "headline": "Flash Flood Warning issued December 6 at 3:40PM EST until December 6 at 6:45PM EST by NWS Morristown TN",
+                "description": "FFWMRX\n\nThe National Weather Service in Morristown has issued a\n\n* Flash Flood Warning for...\nBlount County in east Tennessee...\nSouthwestern Grainger County in east Tennessee...\nWestern Jefferson County in east Tennessee...\nEastern Knox County in east Tennessee...\nSoutheastern Loudon County in east Tennessee...\nNortheastern Monroe County in east Tennessee...\nWestern Sevier County in east Tennessee...\nSouth Central Union County in east Tennessee...\n\n* Until 645 PM EST.\n\n* At 340 PM EST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 0.5 and 1.5 inches of\nrain have fallen. Additional rainfall amounts of 1 to 2 inches are\npossible in the warned area. Flash flooding is ongoing or expected\nto begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nKnoxville, Maryville, Sevierville, Alcoa, Jefferson City,\nGatlinburg, Pigeon Forge, Louisville and Plainview.\n\nThis includes Interstate 40 in Tennessee between mile markers 387 and\n415.\n\nThis includes the following streams and drainages...\nLittle Pigeon River, Pistol Creek, Dry Fork, Clear Creek, Harrison\nBranch, Frost Branch, McClure Branch, Third Creek, Hodge Branch,\nBuffalo Creek, Little Mountain Branch, Bird Creek, Happy Creek,\nWilliamson Branch, Mile Branch, Laurel Lick Branch, Tater Branch,\nSugar Camp Branch, Maple Branch, Cove Creek, Kellum Creek, Meigs\nCreek, Fourmile Creek, Beaver Creek, Patterson Branch, Floyd Creek,\nStock Creek, Holston River, Strong Creek, First Creek, Big Spring\nBranch, Oldham Creek, Lackey Creek, North Fork Crooked Creek,\nRussell Branch, Cloyd Creek, Love Creek, Tuckahoe Creek, Roddy\nBranch, Whites Creek, Fighting Creek, Little Tennessee River,\nUnderwood Branch, Sixmile Creek, Bogle Spring Branch, Crooked\nCreek, Millstone Creek, Smith Branch, Ninemile Creek, East Third\nCreek, Bridge Creek, Gallagher Creek, Hesse Creek, West Prong\nLittle Pigeon River, Limestone Creek, Rutherford Branch, Malty\nBranch, Shop Creek, Roseberry Creek, Richland Creek, Middle Branch,\nGann Branch, Sycamore Branch, Little Baker Creek, Brickey Branch,\nLea Creek, Cedar Creek, East Fork Little Pigeon River, Mulberry\nCreek, Bullrun Creek, Little Ninemile Creek, West Prong Little\nRiver, Mill Branch, Boyds Creek, Abrams Creek, Indian Branch,\nLittle Flat Creek, Little Branch, Murphy Creek, Fall Branch, Brown\nCreek, Swanpond Creek, South Prong Walden Creek, Griffitts Branch,\nSpringfield Branch, Bell Branch, Crowder Branch, Buckberry Branch,\nKnob Creek, Lone Branch, Pitner Creek, West Fork Gists Creek, Twin\nCreek, Gists Creek, Brier Branch, Cliff Branch, Norton Creek,\nTennessee River, Gap Creek, Ellejoy Creek, Flat Creek, Reagan\nBranch, Centenary Creek, Lyon Creek, Cochran Creek, Dumplin Creek,\nDunlap Branch, Manifold Branch, Bat Creek, Nails Creek, Scott Gap\nBranch, French Broad River, Middle Creek, Peppermint Branch, Brice\nBranch, Carr Creek, Laurel Branch, Little River, Woods Creek,\nBuffalo Wallow Branch, Hines Creek, Thompson Creek, Bethel Branch,\nSinking Creek, Clear Fork, Caney Creek, Rudd Branch, Sand Branch,\nBaker Creek, Cane Creek, Walden Creek, Dyer Branch and Mill Creek.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWMRX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS54 KMRX 062040"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KMRX.FF.W.0087.261206T2040Z-261206T2345Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-06T18:45:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current Flash Flood Warning events",
+    "updated": "2026-12-06T23:14:01+00:00"
+}
