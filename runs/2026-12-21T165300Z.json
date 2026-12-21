@@ -1,0 +1,202 @@
+{
+  "at": "2026-12-21T16:52:57.937Z",
+  "url": "https://landfall.getgravitate.app/",
+  "throttled": true,
+  "crash": null,
+  "results": [
+    {
+      "arm": "cold-nosw",
+      "swControlled": false,
+      "mapCreated": true,
+      "mapCreatedAtMs": 2701,
+      "styleLoaded": true,
+      "mapLoadedAtMs": 6929,
+      "styleLoadedNow": true,
+      "storms": 0,
+      "ttfbMs": 296,
+      "fcpMs": 592,
+      "lcpMs": 592,
+      "dclMs": 2938,
+      "loadMs": 3886,
+      "bootMarks": {
+        "create": 2700.9000000000233,
+        "load": 6928.5,
+        "fullLoad": 6929.799999999988
+      },
+      "longTaskCount": 24,
+      "blockedMs": 25206,
+      "blockedLoadMs": 2665,
+      "blockedLoadTaskCount": 6,
+      "blockedAfterMs": 22541,
+      "blockedWindowMs": 5000,
+      "colorNullsMainThread": 0,
+      "workerConsoleWatched": false,
+      "colorSamples": [],
+      "ourModules": 214,
+      "ourWaves": 14,
+      "staircaseMs": 2001,
+      "firstModuleAtMs": 331,
+      "lastModuleAtMs": 2332,
+      "vendorCount": 3,
+      "vendorKB": 403,
+      "apiCount": 8,
+      "apiKB": 17,
+      "totalRequests": 229,
+      "transferKB": 2195,
+      "firstApiAtMs": 2908,
+      "data": {
+        "depth": 2,
+        "chain": [
+          {
+            "url": "/api/nws/flood",
+            "startMs": 2908
+          },
+          {
+            "url": "/api/nhc/genesis?part=areas",
+            "startMs": 5211
+          }
+        ]
+      },
+      "radarTiles": 0
+    },
+    {
+      "arm": "warm-sw",
+      "swControlled": true,
+      "mapCreated": true,
+      "mapCreatedAtMs": 1617,
+      "styleLoaded": true,
+      "mapLoadedAtMs": 4375,
+      "styleLoadedNow": true,
+      "storms": 0,
+      "ttfbMs": 22,
+      "fcpMs": 1112,
+      "lcpMs": 1112,
+      "dclMs": 1803,
+      "loadMs": 1808,
+      "bootMarks": {
+        "create": 1616.5,
+        "load": 4375.199999999953,
+        "fullLoad": 5571.699999999953
+      },
+      "longTaskCount": 26,
+      "blockedMs": 22471,
+      "blockedLoadMs": 3966,
+      "blockedLoadTaskCount": 10,
+      "blockedAfterMs": 18505,
+      "blockedWindowMs": 5000,
+      "colorNullsMainThread": 0,
+      "workerConsoleWatched": false,
+      "colorSamples": [],
+      "ourModules": 214,
+      "ourWaves": 4,
+      "staircaseMs": 580,
+      "firstModuleAtMs": 1001,
+      "lastModuleAtMs": 1580,
+      "vendorCount": 3,
+      "vendorKB": 0,
+      "apiCount": 8,
+      "apiKB": 17,
+      "totalRequests": 229,
+      "transferKB": 17,
+      "firstApiAtMs": 1796,
+      "data": {
+        "depth": 2,
+        "chain": [
+          {
+            "url": "/api/nws/flood",
+            "startMs": 1796
+          },
+          {
+            "url": "/api/nhc/genesis?part=areas",
+            "startMs": 3228
+          }
+        ]
+      },
+      "radarTiles": 0
+    }
+  ],
+  "radar": {
+    "arm": "radar",
+    "swControlled": true,
+    "mapCreated": true,
+    "mapCreatedAtMs": 2572,
+    "styleLoaded": true,
+    "mapLoadedAtMs": 6851,
+    "styleLoadedNow": true,
+    "storms": 0,
+    "ttfbMs": 140,
+    "fcpMs": 444,
+    "lcpMs": 444,
+    "dclMs": 2823,
+    "loadMs": 3741,
+    "bootMarks": {
+      "create": 2572.0999999999767,
+      "load": 6850.699999999953,
+      "fullLoad": 6852.400000000023
+    },
+    "longTaskCount": 24,
+    "blockedMs": 23229,
+    "blockedLoadMs": 2692,
+    "blockedLoadTaskCount": 6,
+    "blockedAfterMs": 20537,
+    "blockedWindowMs": 5000,
+    "colorNullsMainThread": 0,
+    "workerConsoleWatched": false,
+    "colorSamples": [],
+    "ourModules": 214,
+    "ourWaves": 12,
+    "staircaseMs": 2015,
+    "firstModuleAtMs": 176,
+    "lastModuleAtMs": 2191,
+    "vendorCount": 3,
+    "vendorKB": 403,
+    "apiCount": 9,
+    "apiKB": 17,
+    "totalRequests": 230,
+    "transferKB": 2196,
+    "firstApiAtMs": 2790,
+    "data": {
+      "depth": 3,
+      "chain": [
+        {
+          "url": "/api/nws/flood",
+          "startMs": 2790
+        },
+        {
+          "url": "/api/imagery/radar-frames",
+          "startMs": 3140
+        },
+        {
+          "url": "/api/nhc/genesis?part=areas",
+          "startMs": 5120
+        }
+      ]
+    },
+    "radarTiles": 1,
+    "radarOnLoad": 1,
+    "radarOnPan": 0,
+    "frames": {
+      "frames": 3,
+      "medianMs": 1083.2,
+      "p95Ms": 1100,
+      "worstMs": 1100,
+      "droppedPct": 67,
+      "approxFps": 1
+    }
+  },
+  "budget": {
+    "ok": true,
+    "notes": [
+      "ok   ourModules: 214 <= 240",
+      "ok   ourWaves: 4 <= 8",
+      "ok   staircaseMs: 580 <= 3000",
+      "ok   dataSerialDepth: 2 <= 6",
+      "--   blockedLoadMs: 3966 (no budget yet — reporting only)",
+      "--   mapLoadedAtMs: 4375 (no budget yet — reporting only)",
+      "--   blockedMs: 22471 (no budget yet — reporting only)",
+      "ok   transferKB: 17 <= 900",
+      "ok   colorNullsMainThread: 0 <= 0",
+      "ok   radarTilesOnPan: 0 <= 120"
+    ]
+  }
+}
