@@ -1,0 +1,242 @@
+{
+  "at": "2026-12-24T14:51:10.336Z",
+  "url": "https://landfall.getgravitate.app/",
+  "throttled": true,
+  "crash": null,
+  "results": [
+    {
+      "arm": "cold-nosw",
+      "swControlled": false,
+      "mapCreated": true,
+      "mapCreatedAtMs": 2765,
+      "styleLoaded": true,
+      "mapLoadedAtMs": 6853,
+      "styleLoadedNow": true,
+      "storms": 1,
+      "ttfbMs": 204,
+      "fcpMs": 488,
+      "lcpMs": 488,
+      "dclMs": 3000,
+      "loadMs": 4054,
+      "bootMarks": {
+        "create": 2764.7999999999956,
+        "load": 6853,
+        "fullLoad": 6855.0999999999985
+      },
+      "longTaskCount": 29,
+      "blockedMs": 26277,
+      "blockedLoadMs": 2841,
+      "blockedLoadTaskCount": 6,
+      "blockedAfterMs": 23436,
+      "blockedWindowMs": 5000,
+      "colorNullsMainThread": 0,
+      "workerConsoleWatched": false,
+      "colorSamples": [],
+      "ourModules": 214,
+      "ourWaves": 16,
+      "staircaseMs": 2000,
+      "firstModuleAtMs": 241,
+      "lastModuleAtMs": 2241,
+      "vendorCount": 3,
+      "vendorKB": 403,
+      "apiCount": 14,
+      "apiKB": 146,
+      "totalRequests": 236,
+      "transferKB": 2325,
+      "firstApiAtMs": 2969,
+      "data": {
+        "depth": 5,
+        "chain": [
+          {
+            "url": "/api/nws/flood",
+            "startMs": 2969
+          },
+          {
+            "url": "/api/nws/zone?ids=ALZ065%2CALZ066%2CALZ067%2CALZ068%2CALZ069%2CCTZ001%2CC",
+            "startMs": 5320
+          },
+          {
+            "url": "/api/tcgp/storms",
+            "startMs": 6822
+          },
+          {
+            "url": "/api/tcgp/adeck?storm=sh082027&carq=1",
+            "startMs": 7862
+          },
+          {
+            "url": "/api/gdacs/geometry?url=https%3A%2F%2Fwww.gdacs.org%2Fgdacsapi%2Fapi%2Fpolygons",
+            "startMs": 8875
+          }
+        ]
+      },
+      "radarTiles": 0
+    },
+    {
+      "arm": "warm-sw",
+      "swControlled": true,
+      "mapCreated": true,
+      "mapCreatedAtMs": 728,
+      "styleLoaded": true,
+      "mapLoadedAtMs": 3217,
+      "styleLoadedNow": true,
+      "storms": 1,
+      "ttfbMs": 19,
+      "fcpMs": 240,
+      "lcpMs": 240,
+      "dclMs": 880,
+      "loadMs": 885,
+      "bootMarks": {
+        "create": 728.4000000000087,
+        "load": 3216.5,
+        "fullLoad": 4268.400000000009
+      },
+      "longTaskCount": 33,
+      "blockedMs": 26806,
+      "blockedLoadMs": 4412,
+      "blockedLoadTaskCount": 10,
+      "blockedAfterMs": 22394,
+      "blockedWindowMs": 5000,
+      "colorNullsMainThread": 0,
+      "workerConsoleWatched": false,
+      "colorSamples": [],
+      "ourModules": 214,
+      "ourWaves": 3,
+      "staircaseMs": 547,
+      "firstModuleAtMs": 142,
+      "lastModuleAtMs": 689,
+      "vendorCount": 3,
+      "vendorKB": 0,
+      "apiCount": 14,
+      "apiKB": 146,
+      "totalRequests": 236,
+      "transferKB": 146,
+      "firstApiAtMs": 874,
+      "data": {
+        "depth": 5,
+        "chain": [
+          {
+            "url": "/api/nws/flood",
+            "startMs": 874
+          },
+          {
+            "url": "/api/nws/zone?ids=ALZ065%2CALZ066%2CALZ067%2CALZ068%2CALZ069%2CCTZ001%2CC",
+            "startMs": 2155
+          },
+          {
+            "url": "/api/tcgp/storms",
+            "startMs": 5208
+          },
+          {
+            "url": "/api/tcgp/adeck?storm=sh082027&carq=1",
+            "startMs": 7028
+          },
+          {
+            "url": "/api/gdacs/geometry?url=https%3A%2F%2Fwww.gdacs.org%2Fgdacsapi%2Fapi%2Fpolygons",
+            "startMs": 7083
+          }
+        ]
+      },
+      "radarTiles": 0
+    }
+  ],
+  "radar": {
+    "arm": "radar",
+    "swControlled": true,
+    "mapCreated": true,
+    "mapCreatedAtMs": 2951,
+    "styleLoaded": true,
+    "mapLoadedAtMs": 9460,
+    "styleLoadedNow": true,
+    "storms": 1,
+    "ttfbMs": 80,
+    "fcpMs": 856,
+    "lcpMs": 856,
+    "dclMs": 3183,
+    "loadMs": 4004,
+    "bootMarks": {
+      "create": 2951.3000000000175,
+      "load": 9459.899999999994,
+      "fullLoad": 9460.100000000006
+    },
+    "longTaskCount": 31,
+    "blockedMs": 25189,
+    "blockedLoadMs": 2390,
+    "blockedLoadTaskCount": 6,
+    "blockedAfterMs": 22799,
+    "blockedWindowMs": 5000,
+    "colorNullsMainThread": 0,
+    "workerConsoleWatched": false,
+    "colorSamples": [],
+    "ourModules": 214,
+    "ourWaves": 14,
+    "staircaseMs": 2439,
+    "firstModuleAtMs": 152,
+    "lastModuleAtMs": 2591,
+    "vendorCount": 3,
+    "vendorKB": 403,
+    "apiCount": 16,
+    "apiKB": 149,
+    "totalRequests": 238,
+    "transferKB": 2328,
+    "firstApiAtMs": 3167,
+    "data": {
+      "depth": 7,
+      "chain": [
+        {
+          "url": "/api/nws/flood",
+          "startMs": 3167
+        },
+        {
+          "url": "/api/imagery/radar-frames",
+          "startMs": 3459
+        },
+        {
+          "url": "/api/jtwc/storms",
+          "startMs": 4709
+        },
+        {
+          "url": "/api/nhc/genesis?part=areas",
+          "startMs": 5187
+        },
+        {
+          "url": "/api/tcgp/storms",
+          "startMs": 6512
+        },
+        {
+          "url": "/api/tcgp/adeck?storm=sh082027&carq=1",
+          "startMs": 9427
+        },
+        {
+          "url": "/api/imagery/radar-coverage?lat=-14.60&lon=-149.00&z=5&px=512",
+          "startMs": 10496
+        }
+      ]
+    },
+    "radarTiles": 2,
+    "radarOnLoad": 2,
+    "radarOnPan": 0,
+    "frames": {
+      "frames": 4,
+      "medianMs": 950,
+      "p95Ms": 999.9,
+      "worstMs": 999.9,
+      "droppedPct": 75,
+      "approxFps": 1
+    }
+  },
+  "budget": {
+    "ok": true,
+    "notes": [
+      "ok   ourModules: 214 <= 240",
+      "ok   ourWaves: 3 <= 8",
+      "ok   staircaseMs: 547 <= 3000",
+      "ok   dataSerialDepth: 5 <= 6",
+      "--   blockedLoadMs: 4412 (no budget yet — reporting only)",
+      "--   mapLoadedAtMs: 3217 (no budget yet — reporting only)",
+      "--   blockedMs: 26806 (no budget yet — reporting only)",
+      "ok   transferKB: 146 <= 900",
+      "ok   colorNullsMainThread: 0 <= 0",
+      "ok   radarTilesOnPan: 0 <= 120"
+    ]
+  }
+}
