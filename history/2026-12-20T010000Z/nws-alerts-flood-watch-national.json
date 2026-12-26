@@ -1,0 +1,285 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70fc85ae10a50da8ec154cba57a1637eff533397.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -123.98,
+                            44.89
+                        ],
+                        [
+                            -123.9,
+                            44.89
+                        ],
+                        [
+                            -123.93,
+                            44.85
+                        ],
+                        [
+                            -123.9,
+                            44.81
+                        ],
+                        [
+                            -123.89,
+                            44.8
+                        ],
+                        [
+                            -123.89,
+                            44.75
+                        ],
+                        [
+                            -123.79,
+                            44.75
+                        ],
+                        [
+                            -123.79,
+                            44.71
+                        ],
+                        [
+                            -123.95,
+                            44.71
+                        ],
+                        [
+                            -123.95,
+                            44.78
+                        ],
+                        [
+                            -124.02,
+                            44.8
+                        ],
+                        [
+                            -123.98,
+                            44.89
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70fc85ae10a50da8ec154cba57a1637eff533397.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.70fc85ae10a50da8ec154cba57a1637eff533397.001.1",
+                "areaDesc": "Central Coast of Oregon; Central Oregon Coast Range Lowlands",
+                "geocode": {
+                    "SAME": [
+                        "041041",
+                        "041039",
+                        "041003",
+                        "041053"
+                    ],
+                    "UGC": [
+                        "ORZ103",
+                        "ORZ105"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/ORZ103",
+                    "https://api.weather.gov/zones/forecast/ORZ105"
+                ],
+                "references": [],
+                "sent": "2026-12-19T16:08:00-08:00",
+                "effective": "2026-12-19T16:08:00-08:00",
+                "onset": "2026-12-20T14:39:00-08:00",
+                "expires": "2026-12-20T12:00:00-08:00",
+                "ends": null,
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Portland OR",
+                "headline": "Flood Watch issued December 19 at 4:08PM PST by NWS Portland OR",
+                "description": "...The National Weather Service in Portland has issued a Flood Watch\nfor the following rivers in Oregon...\n\nSiletz River at Siletz affecting Central Oregon Coast Range\nLowlands and Central Coast of Oregon zones.\n\nJohnson Creek at Sycamore affecting Inner Portland Metro zone.\n\n* WHAT...Flooding is possible.\n\n* WHERE...Siletz River at Siletz.\n\n* WHEN...From Sunday afternoon until further notice.\n\n* IMPACTS...At 16.0 feet, expect minor lowland flooding and minor\nflooding of some structures and roads along the Siletz River.\nFlooding may be exacerbated during high tide.\n\n* ADDITIONAL DETAILS...\n- At 3:30 PM PST Saturday the stage was 8.9 feet.\n- Forecast...Flood stage may be reached early tomorrow afternoon.\n- Flood stage is 16.0 feet.\n- http://www.weather.gov/safety/flood",
+                "instruction": "If you are in the watch area, remain alert to possible flooding.\n\nResidents and those with interests near the river should monitor\nrising water levels and be prepared for possible Flood Warnings.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Sunday afternoon at noon PST.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFAPQR"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS66 KPQR 200008"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH IN EFFECT FROM SUNDAY AFTERNOON UNTIL FURTHER NOTICE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KPQR.FL.A.0006.261220T2239Z-000000T0000Z/"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FLA"
+                    ],
+                    "NationalWeatherService": [
+                        "FLA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70fc85ae10a50da8ec154cba57a1637eff533397.002.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -122.62,
+                            45.46
+                        ],
+                        [
+                            -122.62,
+                            45.47
+                        ],
+                        [
+                            -122.59,
+                            45.46
+                        ],
+                        [
+                            -122.56,
+                            45.48
+                        ],
+                        [
+                            -122.51,
+                            45.48
+                        ],
+                        [
+                            -122.48,
+                            45.49
+                        ],
+                        [
+                            -122.45,
+                            45.49
+                        ],
+                        [
+                            -122.45,
+                            45.48
+                        ],
+                        [
+                            -122.48,
+                            45.48
+                        ],
+                        [
+                            -122.51,
+                            45.47
+                        ],
+                        [
+                            -122.56,
+                            45.47
+                        ],
+                        [
+                            -122.59,
+                            45.45
+                        ],
+                        [
+                            -122.62,
+                            45.46
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70fc85ae10a50da8ec154cba57a1637eff533397.002.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.70fc85ae10a50da8ec154cba57a1637eff533397.002.1",
+                "areaDesc": "Inner Portland Metro",
+                "geocode": {
+                    "SAME": [
+                        "041051",
+                        "041005"
+                    ],
+                    "UGC": [
+                        "ORZ111"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/ORZ111"
+                ],
+                "references": [],
+                "sent": "2026-12-19T16:08:00-08:00",
+                "effective": "2026-12-19T16:08:00-08:00",
+                "onset": "2026-12-20T14:39:00-08:00",
+                "expires": "2026-12-20T12:00:00-08:00",
+                "ends": null,
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Portland OR",
+                "headline": "Flood Watch issued December 19 at 4:08PM PST by NWS Portland OR",
+                "description": "...The National Weather Service in Portland has issued a Flood Watch\nfor the following rivers in Oregon...\n\nSiletz River at Siletz affecting Central Oregon Coast Range\nLowlands and Central Coast of Oregon zones.\n\nJohnson Creek at Sycamore affecting Inner Portland Metro zone.\n\n* WHAT...Flooding is possible.\n\n* WHERE...Johnson Creek at Sycamore.\n\n* WHEN...From Sunday afternoon until further notice.\n\n* IMPACTS...At 11.0 feet, minor flooding begins along Johnson Creek\nbetween SE 92nd Street to SE 122nd Street and between Johnson Creek\nand SE Harold Street.\n\n* ADDITIONAL DETAILS...\n- At 3:30 PM PST Saturday the stage was 6.7 feet.\n- Forecast...Flood stage may be reached tomorrow afternoon.\n- Flood stage is 11.0 feet.\n- http://www.weather.gov/safety/flood",
+                "instruction": "If you are in the watch area, remain alert to possible flooding.\n\nResidents and those with interests near the river should monitor\nrising water levels and be prepared for possible Flood Warnings.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Sunday afternoon at noon PST.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFAPQR"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS66 KPQR 200008"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH IN EFFECT FROM SUNDAY AFTERNOON UNTIL FURTHER NOTICE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KPQR.FL.A.0005.261220T2239Z-000000T0000Z/"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FLA"
+                    ],
+                    "NationalWeatherService": [
+                        "FLA"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current Flood Watch events",
+    "updated": "2026-12-20T01:43:45+00:00"
+}

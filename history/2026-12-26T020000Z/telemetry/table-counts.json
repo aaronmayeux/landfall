@@ -1,0 +1,14 @@
+[
+  {
+    "table_name": "events",
+    "rows": 112
+  },
+  {
+    "table_name": "sessions",
+    "rows": 4481
+  },
+  {
+    "table_name": "source_rollup",
+    "rows": 15587
+  }
+]

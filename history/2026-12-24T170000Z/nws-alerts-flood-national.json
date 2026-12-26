@@ -1,0 +1,1224 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.82921c96edba804d690db311a5292eb7e61e9257.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -72.31,
+                            41.44
+                        ],
+                        [
+                            -72.32,
+                            41.53
+                        ],
+                        [
+                            -72.43,
+                            41.52
+                        ],
+                        [
+                            -72.46,
+                            41.58
+                        ],
+                        [
+                            -72.33,
+                            41.61
+                        ],
+                        [
+                            -72.27,
+                            41.69
+                        ],
+                        [
+                            -71.95,
+                            41.63
+                        ],
+                        [
+                            -71.79,
+                            41.64
+                        ],
+                        [
+                            -71.8,
+                            41.42
+                        ],
+                        [
+                            -71.84,
+                            41.41
+                        ],
+                        [
+                            -71.87,
+                            41.32
+                        ],
+                        [
+                            -71.9,
+                            41.33
+                        ],
+                        [
+                            -71.88,
+                            41.31
+                        ],
+                        [
+                            -72.34,
+                            41.28
+                        ],
+                        [
+                            -72.38,
+                            41.38
+                        ],
+                        [
+                            -72.43,
+                            41.4
+                        ],
+                        [
+                            -72.43,
+                            41.42
+                        ],
+                        [
+                            -72.31,
+                            41.44
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.82921c96edba804d690db311a5292eb7e61e9257.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.82921c96edba804d690db311a5292eb7e61e9257.001.1",
+                "areaDesc": "New London, CT",
+                "geocode": {
+                    "SAME": [
+                        "009011"
+                    ],
+                    "UGC": [
+                        "CTC011"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CTC011"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c2a4cee0b6faa7331d695b1d63d6cb4182f8294e.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.c2a4cee0b6faa7331d695b1d63d6cb4182f8294e.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-24T09:32:00-05:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.778ebc9249384f63d9eb9443d9c271c9c16b96a5.002.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.778ebc9249384f63d9eb9443d9c271c9c16b96a5.002.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-24T12:24:00-05:00"
+                    }
+                ],
+                "sent": "2026-12-24T12:26:00-05:00",
+                "effective": "2026-12-24T12:26:00-05:00",
+                "onset": "2026-12-24T12:26:00-05:00",
+                "expires": "2026-12-24T14:30:00-05:00",
+                "ends": "2026-12-24T14:30:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Upton NY",
+                "headline": "Flash Flood Warning issued December 24 at 12:26PM EST until December 24 at 2:30PM EST by NWS Upton NY",
+                "description": "FFWOKX\n\nThe National Weather Service in Upton has extended the\n\n* Flash Flood Warning for...\nNew London County in southern Connecticut...\n\n* Until 230 PM EST.\n\n* At 1226 PM EST, Doppler radar and automated rain gauges indicated\nheavy rain falling across the warned area. Between 0.5 and 1.5\ninches of rain have fallen. The expected rainfall rate is 0.25 to\n0.5 inches in 1 hour. Additional rainfall amounts of 1 to 1 1/2\ninches are possible in the warned area through 230pm. Flash\nflooding is ongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nJewett City, Norwich, New London, Colchester, East Hampton, Groton,\nOld Saybrook, Salem, Chester, Mystic, Waterford, East Lyme,\nLedyard, Griswold and East Haddam.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWOKX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS51 KOKX 241726"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR AND GAUGE INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KOKX.FF.W.0064.000000T0000Z-261224T1930Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-24T14:30:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.322e26a49ac73dac37103e18a2db6820c78304d1.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -77.18,
+                            34.82
+                        ],
+                        [
+                            -76.93,
+                            34.97
+                        ],
+                        [
+                            -76.74,
+                            34.91
+                        ],
+                        [
+                            -76.98,
+                            34.75
+                        ],
+                        [
+                            -77.03,
+                            34.81
+                        ],
+                        [
+                            -77.17,
+                            34.79
+                        ],
+                        [
+                            -77.18,
+                            34.8
+                        ],
+                        [
+                            -77.18,
+                            34.82
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.322e26a49ac73dac37103e18a2db6820c78304d1.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.322e26a49ac73dac37103e18a2db6820c78304d1.001.1",
+                "areaDesc": "Carteret, NC; Craven, NC; Jones, NC",
+                "geocode": {
+                    "SAME": [
+                        "037031",
+                        "037049",
+                        "037103"
+                    ],
+                    "UGC": [
+                        "NCC031",
+                        "NCC049",
+                        "NCC103"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/NCC031",
+                    "https://api.weather.gov/zones/county/NCC049",
+                    "https://api.weather.gov/zones/county/NCC103"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b438ad45d9aec011fd1bd3beffb9eea2f0b7de91.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.b438ad45d9aec011fd1bd3beffb9eea2f0b7de91.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-24T09:22:00-05:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.40e9f5dbe80d955fda41fc0ec127cfba257a49ee.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.40e9f5dbe80d955fda41fc0ec127cfba257a49ee.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-24T08:13:00-05:00"
+                    }
+                ],
+                "sent": "2026-12-24T11:58:00-05:00",
+                "effective": "2026-12-24T11:58:00-05:00",
+                "onset": "2026-12-24T11:58:00-05:00",
+                "expires": "2026-12-24T14:15:00-05:00",
+                "ends": "2026-12-24T14:15:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Newport/Morehead City NC",
+                "headline": "Flash Flood Warning issued December 24 at 11:58AM EST until December 24 at 2:15PM EST by NWS Newport/Morehead City NC",
+                "description": "FFWMHX\n\nThe National Weather Service in Newport/Morehead City has extended\nthe\n\n* Flash Flood Warning for...\nWest Central Carteret County in eastern North Carolina...\nSoutheastern Craven County in eastern North Carolina...\nSoutheastern Jones County in eastern North Carolina...\n\n* Until 215 PM EST.\n\n* At 1158 AM EST, the public reported flooding in Havelock. Between 3\nand 6 inches of rain have fallen. The expected rainfall rate is 1\nto 2 inches in 1 hour. Additional rainfall amounts of 2 to 4 inches\nare possible in the warned area. Flash flooding is already\noccurring.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Public reported.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nHavelock.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWMHX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KMHX 241658"
+                    ],
+                    "flashFloodDetection": [
+                        "OBSERVED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KMHX.FF.W.0010.000000T0000Z-261224T1915Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-24T14:15:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d3409fdcc1a241aba03c4a79ad75b08777c18e4d.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -77.61,
+                            34.56
+                        ],
+                        [
+                            -77.44,
+                            34.66
+                        ],
+                        [
+                            -77.16,
+                            34.79
+                        ],
+                        [
+                            -77.03,
+                            34.8
+                        ],
+                        [
+                            -76.97,
+                            34.73
+                        ],
+                        [
+                            -76.97,
+                            34.65
+                        ],
+                        [
+                            -77.19,
+                            34.58
+                        ],
+                        [
+                            -77.47,
+                            34.43
+                        ],
+                        [
+                            -77.5,
+                            34.42
+                        ],
+                        [
+                            -77.54,
+                            34.46
+                        ],
+                        [
+                            -77.57,
+                            34.47
+                        ],
+                        [
+                            -77.61,
+                            34.56
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d3409fdcc1a241aba03c4a79ad75b08777c18e4d.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.d3409fdcc1a241aba03c4a79ad75b08777c18e4d.001.1",
+                "areaDesc": "Carteret, NC; Onslow, NC",
+                "geocode": {
+                    "SAME": [
+                        "037031",
+                        "037133"
+                    ],
+                    "UGC": [
+                        "NCC031",
+                        "NCC133"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/NCC031",
+                    "https://api.weather.gov/zones/county/NCC133"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bef49ba8c16470f7a0dc94ff3ace644445f22171.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.bef49ba8c16470f7a0dc94ff3ace644445f22171.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-24T09:51:00-05:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a7e5fa06798ca90ffc1289abbb244258e0d5f9b1.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.a7e5fa06798ca90ffc1289abbb244258e0d5f9b1.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-24T11:02:00-05:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6d9dd49f582341925a38d809929a293140f4efe4.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.6d9dd49f582341925a38d809929a293140f4efe4.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-24T10:27:00-05:00"
+                    }
+                ],
+                "sent": "2026-12-24T11:54:00-05:00",
+                "effective": "2026-12-24T11:54:00-05:00",
+                "onset": "2026-12-24T11:54:00-05:00",
+                "expires": "2026-12-24T14:00:00-05:00",
+                "ends": "2026-12-24T14:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Newport/Morehead City NC",
+                "headline": "Flash Flood Warning issued December 24 at 11:54AM EST until December 24 at 2:00PM EST by NWS Newport/Morehead City NC",
+                "description": "FFWMHX\n\nThe National Weather Service in Newport/Morehead City has extended\nthe\n\n* Flash Flood Warning for...\nSouthwestern Carteret County in eastern North Carolina...\nSoutheastern Onslow County in eastern North Carolina...\n\n* Until 200 PM EST.\n\n* At 1154 AM EST, the public reported flooding in Sneads Ferry.\nBetween 5 and 8 inches of rain have fallen. The expected rainfall\nrate is 1 to 2 inches in 1 hour. Additional rainfall amounts of 2\nto 4 inches are possible in the warned area. Flash flooding is\nalready occurring.\n\nHAZARD...Life threatening flash flooding. Heavy rain producing\nflash flooding.\n\nSOURCE...Public reported.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nMorehead City, North Topsail Beach, Stella, Swansboro, Hubert, Cape\nCarteret, Silverdale, Dixon, Folkstone, Kuhns, Peletier, Broad\nCreek, Bogue, Hammocks Beach, Onslow Beach, Sneads Ferry, Hammocks\nBeach State Park, Sea View Pier and Bogue Inlet Pier.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWMHX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KMHX 241654"
+                    ],
+                    "flashFloodDetection": [
+                        "OBSERVED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KMHX.FF.W.0009.000000T0000Z-261224T1900Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-24T14:00:00-05:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.5f6f39d04f32ad0deaff781fe6073136cff56716.001.1,2026-12-24T07:49:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.d1129073fcd88e44d187ca3bddb85e6263aaf9e3.001.1,2026-12-24T05:00:00-05:00"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 2:00 PM EST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 2:00 PM EST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3c2082077d8b1deb6463d9f5e937ce15eaa048f3.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -74.36,
+                            40.75
+                        ],
+                        [
+                            -74.33,
+                            40.91
+                        ],
+                        [
+                            -74.27,
+                            40.91
+                        ],
+                        [
+                            -74.3,
+                            41
+                        ],
+                        [
+                            -74.5,
+                            41.03
+                        ],
+                        [
+                            -74.5,
+                            41.09
+                        ],
+                        [
+                            -73.92,
+                            41.49
+                        ],
+                        [
+                            -73.53,
+                            41.53
+                        ],
+                        [
+                            -73.51,
+                            41.67
+                        ],
+                        [
+                            -73.44,
+                            41.49
+                        ],
+                        [
+                            -73.31,
+                            41.47
+                        ],
+                        [
+                            -73.33,
+                            41.49
+                        ],
+                        [
+                            -73.2,
+                            41.51
+                        ],
+                        [
+                            -72.95,
+                            41.3
+                        ],
+                        [
+                            -73.79,
+                            40.92
+                        ],
+                        [
+                            -73.92,
+                            40.92
+                        ],
+                        [
+                            -74.21,
+                            40.59
+                        ],
+                        [
+                            -74.46,
+                            40.6
+                        ],
+                        [
+                            -74.4,
+                            40.66
+                        ],
+                        [
+                            -74.46,
+                            40.67
+                        ],
+                        [
+                            -74.36,
+                            40.75
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3c2082077d8b1deb6463d9f5e937ce15eaa048f3.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.3c2082077d8b1deb6463d9f5e937ce15eaa048f3.001.1",
+                "areaDesc": "Fairfield, CT; New Haven, CT; Bergen, NJ; Essex, NJ; Hudson, NJ; Passaic, NJ; Union, NJ; Orange, NY; Putnam, NY; Rockland, NY; Westchester, NY",
+                "geocode": {
+                    "SAME": [
+                        "009001",
+                        "009009",
+                        "034003",
+                        "034013",
+                        "034017",
+                        "034031",
+                        "034039",
+                        "036071",
+                        "036079",
+                        "036087",
+                        "036119"
+                    ],
+                    "UGC": [
+                        "CTC001",
+                        "CTC009",
+                        "NJC003",
+                        "NJC013",
+                        "NJC017",
+                        "NJC031",
+                        "NJC039",
+                        "NYC071",
+                        "NYC079",
+                        "NYC087",
+                        "NYC119"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CTC001",
+                    "https://api.weather.gov/zones/county/CTC009",
+                    "https://api.weather.gov/zones/county/NJC003",
+                    "https://api.weather.gov/zones/county/NJC013",
+                    "https://api.weather.gov/zones/county/NJC017",
+                    "https://api.weather.gov/zones/county/NJC031",
+                    "https://api.weather.gov/zones/county/NJC039",
+                    "https://api.weather.gov/zones/county/NYC071",
+                    "https://api.weather.gov/zones/county/NYC079",
+                    "https://api.weather.gov/zones/county/NYC087",
+                    "https://api.weather.gov/zones/county/NYC119"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.30d87afde4e9e1e7acaa585730c49a7ee08a8ac3.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.30d87afde4e9e1e7acaa585730c49a7ee08a8ac3.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-24T08:46:00-05:00"
+                    }
+                ],
+                "sent": "2026-12-24T11:41:00-05:00",
+                "effective": "2026-12-24T11:41:00-05:00",
+                "onset": "2026-12-24T11:41:00-05:00",
+                "expires": "2026-12-24T13:45:00-05:00",
+                "ends": "2026-12-24T13:45:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Upton NY",
+                "headline": "Flash Flood Warning issued December 24 at 11:41AM EST until December 24 at 1:45PM EST by NWS Upton NY",
+                "description": "FFWOKX\n\nThe National Weather Service in Upton has extended the\n\n* Flash Flood Warning for...\nFairfield County in southern Connecticut...\nSouthwestern New Haven County in southern Connecticut...\nBergen County in northeastern New Jersey...\nEssex County in northeastern New Jersey...\nHudson County in northeastern New Jersey...\nPassaic County in northeastern New Jersey...\nUnion County in northeastern New Jersey...\nSoutheastern Orange County in southeastern New York...\nPutnam County in southeastern New York...\nRockland County in southeastern New York...\nWestchester County in southeastern New York...\n\n* Until 145 PM EST.\n\n* At 1141 AM EST, Rainfall rates will decrease for the next few\nhours. The considerable flash flood warning will be extended though\n145 pm, as emergency management has reported numerous road closures\ndue to flooding, and continued rises of rivers and streams are\nexpected. Between 2 and 4 inches of rain have fallen. The expected\nrainfall rate is 0.10 to 0.25 inches in 1 hour. Additional rainfall\namounts up to 1 inch are possible in the warned area through 2pm.\nFlash flooding is ongoing.\n\nHAZARD...Life threatening flash flooding. Heavy rain producing\nflash flooding.\n\nSOURCE...Emergency management reported.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will continue to experience flash flooding\ninclude...\nNewark, Yonkers, Paterson, Bridgeport, New Haven, Elizabeth,\nStamford, Norwalk, Danbury, New Rochelle, Passaic, White Plains,\nHighland Falls, Wayne, Milford and Plainfield.",
+                "instruction": "Move to higher ground now! This is a dangerous and life-threatening\nsituation. Do not attempt to travel unless you are fleeing an area\nsubject to flooding or under an evacuation order.\n\nTurn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nExcessive runoff from heavy rainfall will cause flooding of urban\nareas, highways, streets and underpasses as well as other drainage\nareas and low lying spots.\n\nIf you are in a basement, be prepared to move to a higher floor.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWOKX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS51 KOKX 241641"
+                    ],
+                    "flashFloodDetection": [
+                        "OBSERVED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KOKX.FF.W.0063.000000T0000Z-261224T1845Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-24T13:45:00-05:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e55af7015542a76991c16dcfd3524acb53e68941.001.1,2026-12-24T06:52:00-05:00"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 1:45 PM EST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 1:45 PM EST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1461e9af8f34b1bf4f8a48f6d2776f4bfc3e1245.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -77.47,
+                            36.79
+                        ],
+                        [
+                            -77.04,
+                            37.15
+                        ],
+                        [
+                            -76.88,
+                            37.22
+                        ],
+                        [
+                            -76.88,
+                            37.28
+                        ],
+                        [
+                            -76.85,
+                            37.29
+                        ],
+                        [
+                            -76.88,
+                            37.37
+                        ],
+                        [
+                            -76.92,
+                            37.35
+                        ],
+                        [
+                            -76.89,
+                            37.43
+                        ],
+                        [
+                            -76.78,
+                            37.43
+                        ],
+                        [
+                            -76.74,
+                            37.47
+                        ],
+                        [
+                            -76.63,
+                            37.37
+                        ],
+                        [
+                            -76.62,
+                            37.15
+                        ],
+                        [
+                            -76.65,
+                            37.15
+                        ],
+                        [
+                            -76.65,
+                            37.07
+                        ],
+                        [
+                            -76.62,
+                            37.05
+                        ],
+                        [
+                            -77.01,
+                            36.84
+                        ],
+                        [
+                            -77.14,
+                            36.67
+                        ],
+                        [
+                            -77.47,
+                            36.66
+                        ],
+                        [
+                            -77.43,
+                            36.71
+                        ],
+                        [
+                            -77.48,
+                            36.72
+                        ],
+                        [
+                            -77.47,
+                            36.79
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1461e9af8f34b1bf4f8a48f6d2776f4bfc3e1245.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.1461e9af8f34b1bf4f8a48f6d2776f4bfc3e1245.001.1",
+                "areaDesc": "Isle of Wight, VA; James City, VA; Southampton, VA; Surry, VA; Sussex, VA; York, VA; City of Williamsburg, VA",
+                "geocode": {
+                    "SAME": [
+                        "051093",
+                        "051095",
+                        "051175",
+                        "051181",
+                        "051183",
+                        "051199",
+                        "051830"
+                    ],
+                    "UGC": [
+                        "VAC093",
+                        "VAC095",
+                        "VAC175",
+                        "VAC181",
+                        "VAC183",
+                        "VAC199",
+                        "VAC830"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/VAC093",
+                    "https://api.weather.gov/zones/county/VAC095",
+                    "https://api.weather.gov/zones/county/VAC175",
+                    "https://api.weather.gov/zones/county/VAC181",
+                    "https://api.weather.gov/zones/county/VAC183",
+                    "https://api.weather.gov/zones/county/VAC199",
+                    "https://api.weather.gov/zones/county/VAC830"
+                ],
+                "references": [],
+                "sent": "2026-12-24T11:16:00-05:00",
+                "effective": "2026-12-24T11:16:00-05:00",
+                "onset": "2026-12-24T11:16:00-05:00",
+                "expires": "2026-12-24T14:15:00-05:00",
+                "ends": "2026-12-24T14:15:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Wakefield VA",
+                "headline": "Flash Flood Warning issued December 24 at 11:16AM EST until December 24 at 2:15PM EST by NWS Wakefield VA",
+                "description": "FFWAKQ\n\nThe National Weather Service in Wakefield has issued a\n\n* Flash Flood Warning for...\nNorthwestern Isle of Wight County in southeastern Virginia...\nJames City County in southeastern Virginia...\nCentral Southampton County in southeastern Virginia...\nSurry County in southeastern Virginia...\nSussex County in southeastern Virginia...\nSouthwestern York County in southeastern Virginia...\nThe City of Williamsburg in southeastern Virginia...\n\n* Until 215 PM EST.\n\n* At 1116 AM EST, Doppler radar indicated heavy rain across the\nwarned area. Between 1 and 1.5 inches of rain have fallen since 10\nAM. The expected rainfall rate is 1 to 1.5 inches in 30 minutes.\nAdditional rainfall amounts up to 1 inch are possible in the warned\narea. Flash flooding is ongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nWilliamsburg, Waverly, Wakefield, Surry, College Of William And\nMary, Toano, Norge, Queens Lake, Sussex, Ivor, Dendron, Elberon,\nHomeville, Scotland, Jamestown, Kings Point, Carver Gardens, York\nTerrace, Busch Gardens and Grove.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nPlease report flooding by calling 757-899-2415, posting to the NWS\nWakefield Facebook page, or using X @NWSWAKEFIELDVA.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWAKQ"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS51 KAKQ 241616"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KAKQ.FF.W.0107.261224T1616Z-261224T1915Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-24T14:15:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a8be57560870df85abfac1592bda088c7b8c0061.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -72.94,
+                            41.29
+                        ],
+                        [
+                            -73.16,
+                            41.56
+                        ],
+                        [
+                            -72.98,
+                            41.64
+                        ],
+                        [
+                            -72.94,
+                            41.64
+                        ],
+                        [
+                            -72.95,
+                            41.56
+                        ],
+                        [
+                            -72.85,
+                            41.55
+                        ],
+                        [
+                            -72.71,
+                            41.63
+                        ],
+                        [
+                            -72.51,
+                            41.65
+                        ],
+                        [
+                            -72.43,
+                            41.52
+                        ],
+                        [
+                            -72.34,
+                            41.53
+                        ],
+                        [
+                            -72.32,
+                            41.43
+                        ],
+                        [
+                            -72.43,
+                            41.42
+                        ],
+                        [
+                            -72.36,
+                            41.38
+                        ],
+                        [
+                            -72.33,
+                            41.26
+                        ],
+                        [
+                            -72.92,
+                            41.24
+                        ],
+                        [
+                            -72.92,
+                            41.25
+                        ],
+                        [
+                            -73,
+                            41.19
+                        ],
+                        [
+                            -73.12,
+                            41.18
+                        ],
+                        [
+                            -72.94,
+                            41.29
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a8be57560870df85abfac1592bda088c7b8c0061.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.a8be57560870df85abfac1592bda088c7b8c0061.001.1",
+                "areaDesc": "Middlesex, CT; New Haven, CT",
+                "geocode": {
+                    "SAME": [
+                        "009007",
+                        "009009"
+                    ],
+                    "UGC": [
+                        "CTC007",
+                        "CTC009"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CTC007",
+                    "https://api.weather.gov/zones/county/CTC009"
+                ],
+                "references": [],
+                "sent": "2026-12-24T11:04:00-05:00",
+                "effective": "2026-12-24T11:04:00-05:00",
+                "onset": "2026-12-24T11:04:00-05:00",
+                "expires": "2026-12-24T14:00:00-05:00",
+                "ends": "2026-12-24T14:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Upton NY",
+                "headline": "Flash Flood Warning issued December 24 at 11:04AM EST until December 24 at 2:00PM EST by NWS Upton NY",
+                "description": "FFWOKX\n\nThe National Weather Service in Upton has issued a\n\n* Flash Flood Warning for...\nMiddlesex County in southern Connecticut...\nNew Haven County in southern Connecticut...\n\n* Until 200 PM EST.\n\n* At 1104 AM EST, Doppler radar and automated rain gauges indicated\nthunderstorms producing heavy rain across the warned area. Between\n1 and 2.5 inches of rain have fallen. The expected rainfall rate is\n0.5 to 0.75 inches in 1 hour. Additional rainfall amounts of 1 to 3\ninches are possible in the warned area. Rapid rises are expected on\nsmall rivers and streams. Flash flooding is ongoing or expected to\nbegin shortly.\n\nHAZARD...Life threatening flash flooding. Thunderstorms producing\nflash flooding.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nNew Haven, Waterbury, Meriden, Milford, Middletown, Wallingford,\nNaugatuck, Guilford, Wolcott, Clinton, East Hampton, Old Saybrook,\nDurham, Chester and Hamden.",
+                "instruction": "Move to higher ground now! This is a dangerous and life-threatening\nsituation. Do not attempt to travel unless you are fleeing an area\nsubject to flooding or under an evacuation order.\n\nTurn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWOKX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS51 KOKX 241604"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR AND GAUGE INDICATED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KOKX.FF.W.0065.261224T1604Z-261224T1900Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-24T14:00:00-05:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 2:00 PM EST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 2:00 PM EST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ee508a585727e453d8317827028dc4b3efb68a38.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -78.32,
+                            33.95
+                        ],
+                        [
+                            -77.6,
+                            34.54
+                        ],
+                        [
+                            -77.58,
+                            34.48
+                        ],
+                        [
+                            -77.52,
+                            34.44
+                        ],
+                        [
+                            -77.72,
+                            34.29
+                        ],
+                        [
+                            -77.82,
+                            34.17
+                        ],
+                        [
+                            -77.97,
+                            33.84
+                        ],
+                        [
+                            -78.02,
+                            33.86
+                        ],
+                        [
+                            -78.03,
+                            33.89
+                        ],
+                        [
+                            -78.32,
+                            33.95
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ee508a585727e453d8317827028dc4b3efb68a38.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.ee508a585727e453d8317827028dc4b3efb68a38.001.1",
+                "areaDesc": "Brunswick, NC; New Hanover, NC; Pender, NC",
+                "geocode": {
+                    "SAME": [
+                        "037019",
+                        "037129",
+                        "037141"
+                    ],
+                    "UGC": [
+                        "NCC019",
+                        "NCC129",
+                        "NCC141"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/NCC019",
+                    "https://api.weather.gov/zones/county/NCC129",
+                    "https://api.weather.gov/zones/county/NCC141"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1ef1c55a5bef2c5eacfbbc4c94d3105e3cf4f4e0.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.1ef1c55a5bef2c5eacfbbc4c94d3105e3cf4f4e0.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-24T10:19:00-05:00"
+                    }
+                ],
+                "sent": "2026-12-24T10:56:00-05:00",
+                "effective": "2026-12-24T10:56:00-05:00",
+                "onset": "2026-12-24T10:56:00-05:00",
+                "expires": "2026-12-24T13:15:00-05:00",
+                "ends": "2026-12-24T13:15:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Wilmington NC",
+                "headline": "Flash Flood Warning issued December 24 at 10:56AM EST until December 24 at 1:15PM EST by NWS Wilmington NC",
+                "description": "At 1056 AM EST, Emergency management reported heavy rain across the\nwarned area. Between 3 and 7 inches of rain have fallen. Additional\nrainfall amounts of 1 to 3 inches are possible in the warned area.\nFlash flooding is ongoing or expected to begin shortly.\n\nHAZARD...Life threatening flash flooding. Heavy rain producing flash\nflooding.\n\nSOURCE...Emergency management reported.\n\nIMPACT...Life threatening flash flooding of creeks and streams, urban\nareas, highways, streets and underpasses.\n\nSome locations that will experience flash flooding include...\nWilmington, Oak Island, Carolina Beach, Wrightsville Beach, Kure\nBeach, Surf City, Caswell Beach, Bald Head Island, South Masonboro\nIsland, North Masonboro Island, Snows Cut, Johnny Mercer Pier,\nFigure Eight Island, Rich Inlet, Hampstead, Boiling Spring Lakes,\nSt. James, Southport, Topsail Beach and Silver Lake.",
+                "instruction": "Excessive runoff from heavy rainfall will cause dangerous flooding,\nespecially near creeks and streams, drainage ditches, and low-lying\nflood prone areas. Turn around, don't drown if you encounter a\nflooded road. Most flood deaths occur in vehicles. Stay away from\nstorm drains, culverts, creeks, and streams. Water levels can rise\nrapidly and sweep you away.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFSILM"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS72 KILM 241556"
+                    ],
+                    "NWSheadline": [
+                        "FLASH FLOOD WARNING REMAINS IN EFFECT UNTIL 115 PM EST THIS AFTERNOON FOR SOUTHEASTERN BRUNSWICK, NEW HANOVER AND PENDER COUNTIES"
+                    ],
+                    "flashFloodDetection": [
+                        "OBSERVED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KILM.FF.W.0009.000000T0000Z-261224T1815Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-24T13:15:00-05:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 1:15 PM EST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 1:15 PM EST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current Flash Flood Warning events",
+    "updated": "2026-12-24T17:36:02+00:00"
+}
