@@ -1,0 +1,226 @@
+{
+  "at": "2026-12-26T14:10:22.080Z",
+  "url": "https://landfall.getgravitate.app/",
+  "throttled": true,
+  "crash": null,
+  "results": [
+    {
+      "arm": "cold-nosw",
+      "swControlled": false,
+      "mapCreated": true,
+      "mapCreatedAtMs": 2545,
+      "styleLoaded": true,
+      "mapLoadedAtMs": 7255,
+      "styleLoadedNow": true,
+      "storms": 1,
+      "ttfbMs": 151,
+      "fcpMs": 424,
+      "lcpMs": 9908,
+      "dclMs": 2828,
+      "loadMs": 3899,
+      "bootMarks": {
+        "create": 2545.199999999997,
+        "load": 7254.899999999994,
+        "fullLoad": 7260
+      },
+      "longTaskCount": 28,
+      "blockedMs": 25457,
+      "blockedLoadMs": 2694,
+      "blockedLoadTaskCount": 5,
+      "blockedAfterMs": 22763,
+      "blockedWindowMs": 5000,
+      "colorNullsMainThread": 0,
+      "workerConsoleWatched": false,
+      "colorSamples": [],
+      "ourModules": 214,
+      "ourWaves": 8,
+      "staircaseMs": 2018,
+      "firstModuleAtMs": 186,
+      "lastModuleAtMs": 2204,
+      "vendorCount": 3,
+      "vendorKB": 403,
+      "apiCount": 12,
+      "apiKB": 197,
+      "totalRequests": 234,
+      "transferKB": 2376,
+      "firstApiAtMs": 2793,
+      "data": {
+        "depth": 4,
+        "chain": [
+          {
+            "url": "/api/nws/flood",
+            "startMs": 2793
+          },
+          {
+            "url": "/api/nhc/genesis?part=areas",
+            "startMs": 5301
+          },
+          {
+            "url": "/api/tcgp/storms",
+            "startMs": 8639
+          },
+          {
+            "url": "/api/gdacs/geometry?url=https%3A%2F%2Fwww.gdacs.org%2Fgdacsapi%2Fapi%2Fpolygons",
+            "startMs": 9888
+          }
+        ]
+      },
+      "radarTiles": 0
+    },
+    {
+      "arm": "warm-sw",
+      "swControlled": true,
+      "mapCreated": true,
+      "mapCreatedAtMs": 1359,
+      "styleLoaded": true,
+      "mapLoadedAtMs": 12439,
+      "styleLoadedNow": true,
+      "storms": 1,
+      "ttfbMs": 16,
+      "fcpMs": 872,
+      "lcpMs": 8036,
+      "dclMs": 1553,
+      "loadMs": 1558,
+      "bootMarks": {
+        "create": 1358.8999999999942,
+        "load": 12439.100000000006,
+        "fullLoad": 13500.700000000012
+      },
+      "longTaskCount": 34,
+      "blockedMs": 26149,
+      "blockedLoadMs": 4737,
+      "blockedLoadTaskCount": 11,
+      "blockedAfterMs": 21412,
+      "blockedWindowMs": 5000,
+      "colorNullsMainThread": 0,
+      "workerConsoleWatched": false,
+      "colorSamples": [],
+      "ourModules": 214,
+      "ourWaves": 3,
+      "staircaseMs": 644,
+      "firstModuleAtMs": 677,
+      "lastModuleAtMs": 1322,
+      "vendorCount": 3,
+      "vendorKB": 0,
+      "apiCount": 12,
+      "apiKB": 197,
+      "totalRequests": 234,
+      "transferKB": 197,
+      "firstApiAtMs": 1543,
+      "data": {
+        "depth": 4,
+        "chain": [
+          {
+            "url": "/api/nws/flood",
+            "startMs": 1543
+          },
+          {
+            "url": "/api/nws/zone?ids=CTZ001%2CCTZ002%2CCTZ003%2CCTZ004%2CCTZ005%2CCTZ006%2CC",
+            "startMs": 3000
+          },
+          {
+            "url": "/api/tcgp/storms",
+            "startMs": 4984
+          },
+          {
+            "url": "/api/gdacs/geometry?url=https%3A%2F%2Fwww.gdacs.org%2Fgdacsapi%2Fapi%2Fpolygons",
+            "startMs": 7012
+          }
+        ]
+      },
+      "radarTiles": 0
+    }
+  ],
+  "radar": {
+    "arm": "radar",
+    "swControlled": true,
+    "mapCreated": true,
+    "mapCreatedAtMs": 2969,
+    "styleLoaded": true,
+    "mapLoadedAtMs": 8860,
+    "styleLoadedNow": true,
+    "storms": 1,
+    "ttfbMs": 76,
+    "fcpMs": 892,
+    "lcpMs": 10888,
+    "dclMs": 3185,
+    "loadMs": 4004,
+    "bootMarks": {
+      "create": 2969,
+      "load": 8859.700000000012,
+      "fullLoad": 8860.5
+    },
+    "longTaskCount": 32,
+    "blockedMs": 26881,
+    "blockedLoadMs": 2496,
+    "blockedLoadTaskCount": 6,
+    "blockedAfterMs": 24385,
+    "blockedWindowMs": 5000,
+    "colorNullsMainThread": 0,
+    "workerConsoleWatched": false,
+    "colorSamples": [],
+    "ourModules": 214,
+    "ourWaves": 12,
+    "staircaseMs": 2457,
+    "firstModuleAtMs": 160,
+    "lastModuleAtMs": 2616,
+    "vendorCount": 3,
+    "vendorKB": 403,
+    "apiCount": 14,
+    "apiKB": 200,
+    "totalRequests": 236,
+    "transferKB": 2378,
+    "firstApiAtMs": 3172,
+    "data": {
+      "depth": 5,
+      "chain": [
+        {
+          "url": "/api/nws/flood",
+          "startMs": 3172
+        },
+        {
+          "url": "/api/imagery/radar-frames",
+          "startMs": 3459
+        },
+        {
+          "url": "/api/nws/zone?ids=CTZ001%2CCTZ002%2CCTZ003%2CCTZ004%2CCTZ005%2CCTZ006%2CC",
+          "startMs": 4614
+        },
+        {
+          "url": "/api/tcgp/storms",
+          "startMs": 6846
+        },
+        {
+          "url": "/api/imagery/radar-coverage?lat=-15.30&lon=-148.90&z=5&px=512",
+          "startMs": 9849
+        }
+      ]
+    },
+    "radarTiles": 2,
+    "radarOnLoad": 2,
+    "radarOnPan": 0,
+    "frames": {
+      "frames": 4,
+      "medianMs": 966.6,
+      "p95Ms": 983.4,
+      "worstMs": 983.4,
+      "droppedPct": 75,
+      "approxFps": 1
+    }
+  },
+  "budget": {
+    "ok": true,
+    "notes": [
+      "ok   ourModules: 214 <= 240",
+      "ok   ourWaves: 3 <= 8",
+      "ok   staircaseMs: 644 <= 3000",
+      "ok   dataSerialDepth: 4 <= 6",
+      "--   blockedLoadMs: 4737 (no budget yet — reporting only)",
+      "--   mapLoadedAtMs: 12439 (no budget yet — reporting only)",
+      "--   blockedMs: 26149 (no budget yet — reporting only)",
+      "ok   transferKB: 197 <= 900",
+      "ok   colorNullsMainThread: 0 <= 0",
+      "ok   radarTilesOnPan: 0 <= 120"
+    ]
+  }
+}
