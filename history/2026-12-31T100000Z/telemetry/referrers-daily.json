@@ -1,0 +1,50 @@
+[
+  {
+    "day": "2026-12-31",
+    "source": "(direct, same-site, or pre-2026-08-14)",
+    "sessions": 2,
+    "people": 1
+  },
+  {
+    "day": "2026-12-30",
+    "source": "(direct, same-site, or pre-2026-08-14)",
+    "sessions": 1,
+    "people": 1
+  },
+  {
+    "day": "2026-12-29",
+    "source": "(direct, same-site, or pre-2026-08-14)",
+    "sessions": 1,
+    "people": 1
+  },
+  {
+    "day": "2026-12-28",
+    "source": "(direct, same-site, or pre-2026-08-14)",
+    "sessions": 1,
+    "people": 1
+  },
+  {
+    "day": "2026-12-27",
+    "source": "(direct, same-site, or pre-2026-08-14)",
+    "sessions": 1,
+    "people": 1
+  },
+  {
+    "day": "2026-12-26",
+    "source": "(direct, same-site, or pre-2026-08-14)",
+    "sessions": 2,
+    "people": 2
+  },
+  {
+    "day": "2026-12-25",
+    "source": "(direct, same-site, or pre-2026-08-14)",
+    "sessions": 1,
+    "people": 1
+  },
+  {
+    "day": "2026-12-24",
+    "source": "(direct, same-site, or pre-2026-08-14)",
+    "sessions": 1,
+    "people": 1
+  }
+]

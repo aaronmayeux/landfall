@@ -1,0 +1,39 @@
+en Español
+
+000
+ABNT20 KNHC 271558
+TWOAT 
+
+Special Tropical Weather Outlook
+NWS National Hurricane Center Miami FL
+1100 AM EST Sun Dec 27 2026
+
+For the North Atlantic...Caribbean Sea and the Gulf of America:
+
+Special Tropical Weather Outlook issued to discuss the potential for 
+subtropical development over the central Subtropical Atlantic.
+
+Central Subtropical Atlantic (AL95):
+A gale-force non-tropical low pressure system is currently located 
+more than 1000 miles to the northeast of the northern Leeward 
+Islands. This system is gradually losing its frontal structure, but 
+the current shower and thunderstorm activity is limited and not 
+sufficently organized. Environmental conditions appear only 
+marginally conducive for some additional development over the next 
+couple of days before stronger upper-level winds affect the system, 
+ending its chances of development. The next Special Tropical Weather 
+Outlook will be issued by 11 AM EST (1600 UTC) Monday. For 
+additional information on this system including gale warnings, 
+please see High Seas Forecasts issued by the National Weather 
+Service.
+* Formation chance through 48 hours...low...10 percent.
+* Formation chance through 7 days...low...10 percent.
+
+&&
+High Seas Forecasts issued by the National Weather Service
+can be found under AWIPS header NFDHSFAT1, WMO header FZNT01 
+KWBC, and online at ocean.weather.gov/shtml/NFDHSFAT1.php
+
+$$
+Forecaster Papin/Brown
+  

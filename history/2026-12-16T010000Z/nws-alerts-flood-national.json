@@ -1,0 +1,299 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a46087b1bfaf85f00603c0a3ca91787e61100d73.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -75.49,
+                            40.13
+                        ],
+                        [
+                            -75.33,
+                            40.32
+                        ],
+                        [
+                            -75.15,
+                            40.22
+                        ],
+                        [
+                            -75.11,
+                            40.19
+                        ],
+                        [
+                            -75.31,
+                            40.02
+                        ],
+                        [
+                            -75.42,
+                            39.96
+                        ],
+                        [
+                            -75.46,
+                            40
+                        ],
+                        [
+                            -75.55,
+                            40.04
+                        ],
+                        [
+                            -75.49,
+                            40.13
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a46087b1bfaf85f00603c0a3ca91787e61100d73.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.a46087b1bfaf85f00603c0a3ca91787e61100d73.001.1",
+                "areaDesc": "Chester, PA; Delaware, PA; Montgomery, PA",
+                "geocode": {
+                    "SAME": [
+                        "042029",
+                        "042045",
+                        "042091"
+                    ],
+                    "UGC": [
+                        "PAC029",
+                        "PAC045",
+                        "PAC091"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/PAC029",
+                    "https://api.weather.gov/zones/county/PAC045",
+                    "https://api.weather.gov/zones/county/PAC091"
+                ],
+                "references": [],
+                "sent": "2026-12-15T18:44:00-05:00",
+                "effective": "2026-12-15T18:44:00-05:00",
+                "onset": "2026-12-15T18:44:00-05:00",
+                "expires": "2026-12-15T22:45:00-05:00",
+                "ends": "2026-12-15T22:45:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Mount Holly NJ",
+                "headline": "Flash Flood Warning issued December 15 at 6:44PM EST until December 15 at 10:45PM EST by NWS Mount Holly NJ",
+                "description": "FFWPHI\n\nThe National Weather Service in Mount Holly has issued a\n\n* Flash Flood Warning for...\nEast Central Chester County in southeastern Pennsylvania...\nNorth Central Delaware County in southeastern Pennsylvania...\nCentral Montgomery County in southeastern Pennsylvania...\n\n* Until 1045 PM EST.\n\n* At 644 PM EST, Doppler radar and automated rain gauges indicated\nheavy rain falling across the warned area. Between 0.5 and 1 inch\nof rain has fallen. The expected rainfall rate is 0.5 to 1 inch in\n1 hour. Flash flooding is ongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nNorristown, Lansdale, West Norriton, East Norriton, Conshohocken,\nSouderton, Ambler, Hatfield, King Of Prussia, Plymouth Meeting and\nRadnor Township.\n\nPrevious rainfall over the past 24 hours has already saturated the\nground. For locations where heavy rain has not yet arrived in the\nwarned area, expect between 0.5 to 1.0 inches of rainfall. Flash\nflooding is expected to begin shortly.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWPHI"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS51 KPHI 152344"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR AND GAUGE INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KPHI.FF.W.0168.261215T2344Z-261216T0345Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-15T22:45:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d4de5ceb6433dda1c47a8ea8d9b7173be7071583.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -75.61,
+                            39.62
+                        ],
+                        [
+                            -75.78,
+                            39.54
+                        ],
+                        [
+                            -75.79,
+                            39.67
+                        ],
+                        [
+                            -75.79,
+                            39.72
+                        ],
+                        [
+                            -75.77,
+                            39.72
+                        ],
+                        [
+                            -75.75,
+                            39.76
+                        ],
+                        [
+                            -75.69,
+                            39.81
+                        ],
+                        [
+                            -75.66,
+                            39.82
+                        ],
+                        [
+                            -75.64,
+                            39.83
+                        ],
+                        [
+                            -75.62,
+                            39.83
+                        ],
+                        [
+                            -75.58,
+                            39.84
+                        ],
+                        [
+                            -75.52,
+                            39.84
+                        ],
+                        [
+                            -75.46,
+                            39.82
+                        ],
+                        [
+                            -75.44,
+                            39.82
+                        ],
+                        [
+                            -75.42,
+                            39.81
+                        ],
+                        [
+                            -75.48,
+                            39.75
+                        ],
+                        [
+                            -75.54,
+                            39.67
+                        ],
+                        [
+                            -75.61,
+                            39.62
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d4de5ceb6433dda1c47a8ea8d9b7173be7071583.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.d4de5ceb6433dda1c47a8ea8d9b7173be7071583.001.1",
+                "areaDesc": "New Castle, DE",
+                "geocode": {
+                    "SAME": [
+                        "010003"
+                    ],
+                    "UGC": [
+                        "DEC003"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/DEC003"
+                ],
+                "references": [],
+                "sent": "2026-12-15T17:44:00-05:00",
+                "effective": "2026-12-15T17:44:00-05:00",
+                "onset": "2026-12-15T17:44:00-05:00",
+                "expires": "2026-12-15T21:45:00-05:00",
+                "ends": "2026-12-15T21:45:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Mount Holly NJ",
+                "headline": "Flash Flood Warning issued December 15 at 5:44PM EST until December 15 at 9:45PM EST by NWS Mount Holly NJ",
+                "description": "FFWPHI\n\nThe National Weather Service in Mount Holly has issued a\n\n* Flash Flood Warning for...\nNorthern New Castle County in northern Delaware...\n\n* Until 945 PM EST.\n\n* At 544 PM EST, Doppler radar and automated rain gauges indicated\nheavy rain falling across the warned area. Between 0.5 and 1 inch\nof rain has fallen. The expected rainfall rate is 0.5 to 1 inch in\n1 hour. Flash flooding is ongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nWilmington, Newark, Elsmere, New Castle, Newport, Arden, Stanton,\nWilmington Manor, Pike Creek, Greenville, Hockessin and Ashland.\n\nDoppler radar indicated heavy rain just to the southwest of the\nwarned area. Rainfall rates have been around 0.5 to 1.0 inches per\nhour. Previous rainfall over the past 24 hours has already saturated\nthe ground. The heavy rain has not yet arrived in the warned area,\nbut when it does, flash flooding is expected to begin shortly.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWPHI"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS51 KPHI 152244"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR AND GAUGE INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KPHI.FF.W.0167.261215T2244Z-261216T0245Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-15T21:45:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current Flash Flood Warning events",
+    "updated": "2026-12-16T01:00:00+00:00"
+}

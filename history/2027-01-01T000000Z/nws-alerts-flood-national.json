@@ -1,0 +1,159 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3fdad7734029888deddd2760ac31c3b3afb5fd32.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -117.69,
+                            33.75
+                        ],
+                        [
+                            -117.64,
+                            33.76
+                        ],
+                        [
+                            -117.53,
+                            33.62
+                        ],
+                        [
+                            -117.63,
+                            33.43
+                        ],
+                        [
+                            -117.68,
+                            33.46
+                        ],
+                        [
+                            -117.7,
+                            33.46
+                        ],
+                        [
+                            -117.69,
+                            33.45
+                        ],
+                        [
+                            -117.72,
+                            33.46
+                        ],
+                        [
+                            -117.73,
+                            33.48
+                        ],
+                        [
+                            -117.74,
+                            33.49
+                        ],
+                        [
+                            -117.78,
+                            33.54
+                        ],
+                        [
+                            -117.69,
+                            33.75
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3fdad7734029888deddd2760ac31c3b3afb5fd32.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.3fdad7734029888deddd2760ac31c3b3afb5fd32.001.1",
+                "areaDesc": "Orange, CA",
+                "geocode": {
+                    "SAME": [
+                        "006059"
+                    ],
+                    "UGC": [
+                        "CAC059"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC059"
+                ],
+                "references": [],
+                "sent": "2026-12-31T15:18:00-08:00",
+                "effective": "2026-12-31T15:18:00-08:00",
+                "onset": "2026-12-31T15:18:00-08:00",
+                "expires": "2026-12-31T17:15:00-08:00",
+                "ends": "2026-12-31T17:15:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Diego CA",
+                "headline": "Flash Flood Warning issued December 31 at 3:18PM PST until December 31 at 5:15PM PST by NWS San Diego CA",
+                "description": "FFWSGX\n\nThe National Weather Service in San Diego has issued a\n\n* Flash Flood Warning for...\nSoutheastern Orange County in southwestern California...\n\n* Until 515 PM PST.\n\n* At 318 PM PST, Doppler radar indicated heavy rain across the warned\narea. Between 1 and 1.75 inches of rain have fallen. The expected\nrainfall rate is 0.75 to 1.25 inches in 1 hour. Additional rainfall\namounts of 0.75 to 1.25 inches are possible in the warned area.\nFlash flooding is ongoing or expected to begin shortly.\n\nHAZARD...Life threatening flash flooding. Heavy rain producing\nflash flooding.\n\nSOURCE...Radar indicated.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nMission Viejo, San Clemente, Laguna Beach, Dana Point, Laguna\nNiguel, Rancho Santa Margarita, Aliso Viejo, San Juan Capistrano\nand Laguna Woods.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWSGX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KSGX 312318"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KSGX.FF.W.0019.261231T2318Z-270101T0115Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-31T17:15:00-08:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 5:15 PM PST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 5:15 PM PST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current Flash Flood Warning events",
+    "updated": "2027-01-01T00:10:06+00:00"
+}

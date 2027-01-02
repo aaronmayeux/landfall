@@ -1,0 +1,1021 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a0e5ee82140bea376d5c52d46400bd0483ad05d.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -122.4,
+                            37.31
+                        ],
+                        [
+                            -122.08,
+                            37.37
+                        ],
+                        [
+                            -122.02,
+                            37.28
+                        ],
+                        [
+                            -121.84,
+                            37.19
+                        ],
+                        [
+                            -121.68,
+                            37
+                        ],
+                        [
+                            -121.87,
+                            36.94
+                        ],
+                        [
+                            -121.93,
+                            36.98
+                        ],
+                        [
+                            -122,
+                            36.96
+                        ],
+                        [
+                            -122,
+                            36.97
+                        ],
+                        [
+                            -122.05,
+                            36.95
+                        ],
+                        [
+                            -122.13,
+                            36.97
+                        ],
+                        [
+                            -122.22,
+                            37.03
+                        ],
+                        [
+                            -122.28,
+                            37.1
+                        ],
+                        [
+                            -122.34,
+                            37.12
+                        ],
+                        [
+                            -122.34,
+                            37.14
+                        ],
+                        [
+                            -122.36,
+                            37.15
+                        ],
+                        [
+                            -122.42,
+                            37.24
+                        ],
+                        [
+                            -122.4,
+                            37.25
+                        ],
+                        [
+                            -122.4,
+                            37.31
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a0e5ee82140bea376d5c52d46400bd0483ad05d.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.1a0e5ee82140bea376d5c52d46400bd0483ad05d.001.1",
+                "areaDesc": "San Mateo, CA; Santa Clara, CA; Santa Cruz, CA",
+                "geocode": {
+                    "SAME": [
+                        "006081",
+                        "006085",
+                        "006087"
+                    ],
+                    "UGC": [
+                        "CAC081",
+                        "CAC085",
+                        "CAC087"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC081",
+                    "https://api.weather.gov/zones/county/CAC085",
+                    "https://api.weather.gov/zones/county/CAC087"
+                ],
+                "references": [],
+                "sent": "2026-12-29T21:55:00-08:00",
+                "effective": "2026-12-29T21:55:00-08:00",
+                "onset": "2026-12-29T21:55:00-08:00",
+                "expires": "2026-12-30T01:00:00-08:00",
+                "ends": "2026-12-30T01:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Francisco CA",
+                "headline": "Flash Flood Warning issued December 29 at 9:55PM PST until December 30 at 1:00AM PST by NWS San Francisco CA",
+                "description": "FFWMTR\n\nThe National Weather Service in San Francisco has issued a\n\n* Flash Flood Warning for...\nSoutheastern San Mateo County in northern California...\nSouthwestern Santa Clara County in northern California...\nSanta Cruz County in northern California...\n\n* Until 100 AM PST.\n\n* At 955 PM PST, Doppler radar indicated heavy rain across the warned\narea. Flash flooding is ongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nPalo Alto, Santa Cruz, Cupertino, Saratoga, Los Gatos, Los Altos,\nCorralitos, Scotts Valley, Capitola, Live Oak, Los Altos Hills,\nBoulder Creek, Ben Lomond, Felton, Twin Lakes and Soquel.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWMTR"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KMTR 300555"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KMTR.FF.W.0009.261230T0555Z-261230T0900Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-30T01:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6a257191db42f8e7df739107072640df3a43b69b.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -122.2,
+                            37.86
+                        ],
+                        [
+                            -121.57,
+                            37.9
+                        ],
+                        [
+                            -121.58,
+                            37.86
+                        ],
+                        [
+                            -121.55,
+                            37.86
+                        ],
+                        [
+                            -121.54,
+                            37.85
+                        ],
+                        [
+                            -121.56,
+                            37.82
+                        ],
+                        [
+                            -121.56,
+                            37.54
+                        ],
+                        [
+                            -121.5,
+                            37.52
+                        ],
+                        [
+                            -121.5,
+                            37.5
+                        ],
+                        [
+                            -121.47,
+                            37.49
+                        ],
+                        [
+                            -121.47,
+                            37.48
+                        ],
+                        [
+                            -121.48,
+                            37.47
+                        ],
+                        [
+                            -121.89,
+                            37.47
+                        ],
+                        [
+                            -122.2,
+                            37.86
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6a257191db42f8e7df739107072640df3a43b69b.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.6a257191db42f8e7df739107072640df3a43b69b.001.1",
+                "areaDesc": "Alameda, CA; Contra Costa, CA; Santa Clara, CA",
+                "geocode": {
+                    "SAME": [
+                        "006001",
+                        "006013",
+                        "006085"
+                    ],
+                    "UGC": [
+                        "CAC001",
+                        "CAC013",
+                        "CAC085"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC001",
+                    "https://api.weather.gov/zones/county/CAC013",
+                    "https://api.weather.gov/zones/county/CAC085"
+                ],
+                "references": [],
+                "sent": "2026-12-29T21:50:00-08:00",
+                "effective": "2026-12-29T21:50:00-08:00",
+                "onset": "2026-12-29T21:50:00-08:00",
+                "expires": "2026-12-30T00:45:00-08:00",
+                "ends": "2026-12-30T00:45:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Francisco CA",
+                "headline": "Flash Flood Warning issued December 29 at 9:50PM PST until December 30 at 12:45AM PST by NWS San Francisco CA",
+                "description": "FFWMTR\n\nThe National Weather Service in San Francisco has issued a\n\n* Flash Flood Warning for...\nAlameda County in northern California...\nSoutheastern Contra Costa County in northern California...\nNorth Central Santa Clara County in northern California...\n\n* Until 1245 AM PST.\n\n* At 950 PM PST, Doppler radar indicated heavy rain. Flash flooding\nis already occurring in Dublin.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nFremont, Hayward, Livermore, San Ramon, Pleasanton, Union City,\nWalnut Creek, Dublin, Danville, Lafayette, Castro Valley, Orinda,\nMoraga, Sunol, Blackhawk, Blackhawk-Camino Tassajara, Diablo,\nFairview and Byron.\n\nFlash flooding occuring in Dublin along I-580.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWMTR"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KMTR 300550"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KMTR.FF.W.0008.261230T0550Z-261230T0845Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-30T00:45:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.335c18399347e4c4d1b3cbfdcb61a90d9b4a03c8.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -122.64,
+                            38.18
+                        ],
+                        [
+                            -122.57,
+                            38.19
+                        ],
+                        [
+                            -122.49,
+                            38.11
+                        ],
+                        [
+                            -122.5,
+                            38.02
+                        ],
+                        [
+                            -122.45,
+                            37.99
+                        ],
+                        [
+                            -122.51,
+                            37.97
+                        ],
+                        [
+                            -122.48,
+                            37.94
+                        ],
+                        [
+                            -122.53,
+                            37.94
+                        ],
+                        [
+                            -122.54,
+                            37.95
+                        ],
+                        [
+                            -122.54,
+                            37.94
+                        ],
+                        [
+                            -122.45,
+                            37.87
+                        ],
+                        [
+                            -122.49,
+                            37.89
+                        ],
+                        [
+                            -122.5,
+                            37.89
+                        ],
+                        [
+                            -122.5,
+                            37.88
+                        ],
+                        [
+                            -122.52,
+                            37.89
+                        ],
+                        [
+                            -122.48,
+                            37.86
+                        ],
+                        [
+                            -122.47,
+                            37.83
+                        ],
+                        [
+                            -122.53,
+                            37.82
+                        ],
+                        [
+                            -122.68,
+                            37.93
+                        ],
+                        [
+                            -122.73,
+                            37.9
+                        ],
+                        [
+                            -122.64,
+                            38.18
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.335c18399347e4c4d1b3cbfdcb61a90d9b4a03c8.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.335c18399347e4c4d1b3cbfdcb61a90d9b4a03c8.001.1",
+                "areaDesc": "Marin, CA",
+                "geocode": {
+                    "SAME": [
+                        "006041"
+                    ],
+                    "UGC": [
+                        "CAC041"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC041"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4c427331ed7db46d5f396008b3cdeb53a766d58.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.a4c427331ed7db46d5f396008b3cdeb53a766d58.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-29T19:00:00-08:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d27940fa4cf1e3e9364888cc118842ba66c0eee4.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.d27940fa4cf1e3e9364888cc118842ba66c0eee4.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-29T19:55:00-08:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b167cc974017380ff50eda6bda2127f74c9965a5.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.b167cc974017380ff50eda6bda2127f74c9965a5.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-29T20:31:00-08:00"
+                    }
+                ],
+                "sent": "2026-12-29T21:32:00-08:00",
+                "effective": "2026-12-29T21:32:00-08:00",
+                "onset": "2026-12-29T21:32:00-08:00",
+                "expires": "2026-12-30T01:00:00-08:00",
+                "ends": "2026-12-30T01:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Francisco CA",
+                "headline": "Flash Flood Warning issued December 29 at 9:32PM PST until December 30 at 1:00AM PST by NWS San Francisco CA",
+                "description": "FFWMTR\n\nThe National Weather Service in San Francisco has extended the\n\n* Flash Flood Warning for...\nSoutheastern Marin County in northern California...\n\n* Until 100 AM PST.\n\n* At 932 PM PST, Doppler radar indicated heavy rain in Highway 101,\nCorte Madera, and San Anselmo Creek. Flash flooding is already\noccurring.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nSan Rafael, Novato, Mill Valley, San Anselmo, Larkspur, Corte\nMadera, Tiburon, Fairfax, Sausalito, Lucas Valley-Marinwood,\nKentfield, San Geronimo, Stinson Beach, Black Point-Green Point,\nTamalpais-Homestead, Strawberry, Tamalpais-Homestead Valley, Muir\nBeach, Ross and Belvedere.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWMTR"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KMTR 300532"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KMTR.FF.W.0004.000000T0000Z-261230T0900Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-30T01:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7ad38ce8e7b74b1111365a2c665630b006bd46b6.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -122.43,
+                            37.96
+                        ],
+                        [
+                            -122.26,
+                            38.06
+                        ],
+                        [
+                            -121.71,
+                            38
+                        ],
+                        [
+                            -121.68,
+                            38.01
+                        ],
+                        [
+                            -121.73,
+                            38.03
+                        ],
+                        [
+                            -121.58,
+                            38.09
+                        ],
+                        [
+                            -121.56,
+                            38.02
+                        ],
+                        [
+                            -121.58,
+                            37.89
+                        ],
+                        [
+                            -122.19,
+                            37.86
+                        ],
+                        [
+                            -121.88,
+                            37.47
+                        ],
+                        [
+                            -121.92,
+                            37.46
+                        ],
+                        [
+                            -122.11,
+                            37.5
+                        ],
+                        [
+                            -122.16,
+                            37.67
+                        ],
+                        [
+                            -122.25,
+                            37.75
+                        ],
+                        [
+                            -122.21,
+                            37.75
+                        ],
+                        [
+                            -122.22,
+                            37.76
+                        ],
+                        [
+                            -122.21,
+                            37.76
+                        ],
+                        [
+                            -122.33,
+                            37.9
+                        ],
+                        [
+                            -122.32,
+                            37.91
+                        ],
+                        [
+                            -122.43,
+                            37.96
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7ad38ce8e7b74b1111365a2c665630b006bd46b6.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.7ad38ce8e7b74b1111365a2c665630b006bd46b6.001.1",
+                "areaDesc": "Alameda, CA; Contra Costa, CA",
+                "geocode": {
+                    "SAME": [
+                        "006001",
+                        "006013"
+                    ],
+                    "UGC": [
+                        "CAC001",
+                        "CAC013"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC001",
+                    "https://api.weather.gov/zones/county/CAC013"
+                ],
+                "references": [],
+                "sent": "2026-12-29T21:25:00-08:00",
+                "effective": "2026-12-29T21:25:00-08:00",
+                "onset": "2026-12-29T21:25:00-08:00",
+                "expires": "2026-12-30T00:30:00-08:00",
+                "ends": "2026-12-30T00:30:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Francisco CA",
+                "headline": "Flash Flood Warning issued December 29 at 9:25PM PST until December 30 at 12:30AM PST by NWS San Francisco CA",
+                "description": "FFWMTR\n\nThe National Weather Service in San Francisco has issued a\n\n* Flash Flood Warning for...\nWestern Alameda County in northern California...\nContra Costa County in northern California...\n\n* Until 1230 AM PST.\n\n* At 925 PM PST, Doppler radar indicated heavy rain. Flash flooding\nis already occurring in Hayward and Rodeo.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nOakland, Fremont, Hayward, Concord, Berkeley, Richmond, Antioch,\nSan Leandro, Union City, Walnut Creek, Pittsburg, Newark, Martinez,\nOakley, Pleasant Hill and San Pablo.\n\nFlash flooding ongoing along I-880 and in Hayward and Rodeo.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWMTR"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KMTR 300525"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KMTR.FF.W.0007.261230T0525Z-261230T0830Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-30T00:30:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a1ef226988c8b153d163812e5216fe54fe5cdcb6.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -122.8,
+                            38.56
+                        ],
+                        [
+                            -122.73,
+                            38.5
+                        ],
+                        [
+                            -122.78,
+                            38.45
+                        ],
+                        [
+                            -122.71,
+                            38.37
+                        ],
+                        [
+                            -122.69,
+                            38.32
+                        ],
+                        [
+                            -122.7,
+                            38.32
+                        ],
+                        [
+                            -122.78,
+                            38.36
+                        ],
+                        [
+                            -122.81,
+                            38.39
+                        ],
+                        [
+                            -122.82,
+                            38.41
+                        ],
+                        [
+                            -122.85,
+                            38.43
+                        ],
+                        [
+                            -122.87,
+                            38.43
+                        ],
+                        [
+                            -122.92,
+                            38.48
+                        ],
+                        [
+                            -122.93,
+                            38.51
+                        ],
+                        [
+                            -122.9,
+                            38.51
+                        ],
+                        [
+                            -122.88,
+                            38.52
+                        ],
+                        [
+                            -122.87,
+                            38.52
+                        ],
+                        [
+                            -122.87,
+                            38.58
+                        ],
+                        [
+                            -122.84,
+                            38.58
+                        ],
+                        [
+                            -122.8,
+                            38.56
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a1ef226988c8b153d163812e5216fe54fe5cdcb6.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.a1ef226988c8b153d163812e5216fe54fe5cdcb6.001.1",
+                "areaDesc": "Sonoma, CA",
+                "geocode": {
+                    "SAME": [
+                        "006097"
+                    ],
+                    "UGC": [
+                        "CAC097"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC097"
+                ],
+                "references": [],
+                "sent": "2026-12-29T19:45:00-08:00",
+                "effective": "2026-12-29T19:45:00-08:00",
+                "onset": "2026-12-29T19:45:00-08:00",
+                "expires": "2026-12-29T22:45:00-08:00",
+                "ends": "2026-12-29T22:45:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Francisco CA",
+                "headline": "Flash Flood Warning issued December 29 at 7:45PM PST until December 29 at 10:45PM PST by NWS San Francisco CA",
+                "description": "FFWMTR\n\nThe National Weather Service in San Francisco has issued a\n\n* Flash Flood Warning for...\nCentral Sonoma County in northern California...\n\n* Until 1045 PM PST.\n\n* At 745 PM PST, local law enforcement reported heavy rain in Mark\nWest Creek Watershed. Flash flooding is ongoing or expected to\nbegin shortly.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Law enforcement reported.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nSanta Rosa, Rohnert Park, Windsor, Cotati, Larkfield-Wikiup, South\nSanta Rosa Cdp, Forestville and Graton.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWMTR"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KMTR 300345"
+                    ],
+                    "flashFloodDetection": [
+                        "OBSERVED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KMTR.FF.W.0006.261230T0345Z-261230T0645Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-29T22:45:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8b02f5d0028f2b20f1769cdac78ba2f85a4ea1e4.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -123.15,
+                            38.48
+                        ],
+                        [
+                            -122.65,
+                            38.68
+                        ],
+                        [
+                            -122.13,
+                            38.43
+                        ],
+                        [
+                            -122.06,
+                            38.33
+                        ],
+                        [
+                            -122.06,
+                            38.32
+                        ],
+                        [
+                            -122.21,
+                            38.32
+                        ],
+                        [
+                            -122.19,
+                            38.27
+                        ],
+                        [
+                            -122.22,
+                            38.27
+                        ],
+                        [
+                            -122.19,
+                            38.26
+                        ],
+                        [
+                            -122.21,
+                            38.25
+                        ],
+                        [
+                            -122.19,
+                            38.22
+                        ],
+                        [
+                            -122.22,
+                            38.19
+                        ],
+                        [
+                            -122.2,
+                            38.16
+                        ],
+                        [
+                            -122.41,
+                            38.16
+                        ],
+                        [
+                            -122.41,
+                            38.14
+                        ],
+                        [
+                            -122.43,
+                            38.12
+                        ],
+                        [
+                            -122.49,
+                            38.11
+                        ],
+                        [
+                            -122.49,
+                            38.1
+                        ],
+                        [
+                            -122.99,
+                            38.28
+                        ],
+                        [
+                            -123.04,
+                            38.31
+                        ],
+                        [
+                            -123.15,
+                            38.48
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8b02f5d0028f2b20f1769cdac78ba2f85a4ea1e4.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.8b02f5d0028f2b20f1769cdac78ba2f85a4ea1e4.001.1",
+                "areaDesc": "Marin, CA; Napa, CA; Sonoma, CA",
+                "geocode": {
+                    "SAME": [
+                        "006041",
+                        "006055",
+                        "006097"
+                    ],
+                    "UGC": [
+                        "CAC041",
+                        "CAC055",
+                        "CAC097"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC041",
+                    "https://api.weather.gov/zones/county/CAC055",
+                    "https://api.weather.gov/zones/county/CAC097"
+                ],
+                "references": [],
+                "sent": "2026-12-29T19:44:00-08:00",
+                "effective": "2026-12-29T19:44:00-08:00",
+                "onset": "2026-12-29T19:44:00-08:00",
+                "expires": "2026-12-29T22:45:00-08:00",
+                "ends": "2026-12-29T22:45:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Francisco CA",
+                "headline": "Flash Flood Warning issued December 29 at 7:44PM PST until December 29 at 10:45PM PST by NWS San Francisco CA",
+                "description": "FFWMTR\n\nThe National Weather Service in San Francisco has issued a\n\n* Flash Flood Warning for...\nNorthern Marin County in northern California...\nSouthern Napa County in northern California...\nSoutheastern Sonoma County in northern California...\n\n* Until 1045 PM PST.\n\n* At 744 PM PST, local law enforcement reported heavy rain in Santa\nRosa, Austin Creek, Mark West Creek, Windsor Creek. Flash flooding\nis already occurring.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Law enforcement reported.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nSanta Rosa, Napa, Petaluma, Novato, Rohnert Park, Windsor, American\nCanyon, Sonoma, Sebastopol, Cotati, St. Helena, Calistoga, South\nSanta Rosa Cdp, Roseland, Boyes Hot Springs, Larkfield-Wikiup,\nBlack Point-Green Point, Tomales and Forestville.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWMTR"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KMTR 300344"
+                    ],
+                    "flashFloodDetection": [
+                        "OBSERVED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KMTR.FF.W.0005.261230T0344Z-261230T0645Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-29T22:45:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current Flash Flood Warning events",
+    "updated": "2026-12-30T05:56:18+00:00"
+}

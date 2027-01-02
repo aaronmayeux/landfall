@@ -1,0 +1,945 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.103c9b8c8ea6b8b564ef8b94288bfa0ee148c5ee.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.103c9b8c8ea6b8b564ef8b94288bfa0ee148c5ee.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.103c9b8c8ea6b8b564ef8b94288bfa0ee148c5ee.001.1",
+                "areaDesc": "District of Columbia; Northern Baltimore; Cecil; Southern Baltimore; Prince Georges; Anne Arundel; Charles; St. Marys; Calvert; Central and Southeast Montgomery; Central and Southeast Howard; Northwest Harford; Southeast Harford; Fairfax; Arlington/Falls Church/Alexandria; Stafford; Spotsylvania; King George; Central and Southeast Prince William/Manassas/Manassas Park",
+                "geocode": {
+                    "SAME": [
+                        "011001",
+                        "024005",
+                        "024015",
+                        "024510",
+                        "024033",
+                        "024003",
+                        "024017",
+                        "024037",
+                        "024009",
+                        "024031",
+                        "024027",
+                        "024025",
+                        "051059",
+                        "051600",
+                        "051013",
+                        "051510",
+                        "051610",
+                        "051179",
+                        "051177",
+                        "051630",
+                        "051099",
+                        "051153",
+                        "051683",
+                        "051685"
+                    ],
+                    "UGC": [
+                        "DCZ001",
+                        "MDZ006",
+                        "MDZ008",
+                        "MDZ011",
+                        "MDZ013",
+                        "MDZ014",
+                        "MDZ016",
+                        "MDZ017",
+                        "MDZ018",
+                        "MDZ504",
+                        "MDZ506",
+                        "MDZ507",
+                        "MDZ508",
+                        "VAZ053",
+                        "VAZ054",
+                        "VAZ055",
+                        "VAZ056",
+                        "VAZ057",
+                        "VAZ527"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/DCZ001",
+                    "https://api.weather.gov/zones/forecast/MDZ006",
+                    "https://api.weather.gov/zones/forecast/MDZ008",
+                    "https://api.weather.gov/zones/forecast/MDZ011",
+                    "https://api.weather.gov/zones/forecast/MDZ013",
+                    "https://api.weather.gov/zones/forecast/MDZ014",
+                    "https://api.weather.gov/zones/forecast/MDZ016",
+                    "https://api.weather.gov/zones/forecast/MDZ017",
+                    "https://api.weather.gov/zones/forecast/MDZ018",
+                    "https://api.weather.gov/zones/forecast/MDZ504",
+                    "https://api.weather.gov/zones/forecast/MDZ506",
+                    "https://api.weather.gov/zones/forecast/MDZ507",
+                    "https://api.weather.gov/zones/forecast/MDZ508",
+                    "https://api.weather.gov/zones/forecast/VAZ053",
+                    "https://api.weather.gov/zones/forecast/VAZ054",
+                    "https://api.weather.gov/zones/forecast/VAZ055",
+                    "https://api.weather.gov/zones/forecast/VAZ056",
+                    "https://api.weather.gov/zones/forecast/VAZ057",
+                    "https://api.weather.gov/zones/forecast/VAZ527"
+                ],
+                "references": [],
+                "sent": "2026-12-26T09:48:00-05:00",
+                "effective": "2026-12-26T09:48:00-05:00",
+                "onset": "2026-12-28T01:00:00-05:00",
+                "expires": "2026-12-26T18:00:00-05:00",
+                "ends": "2026-12-28T19:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Baltimore MD/Washington DC",
+                "headline": "Flood Watch issued December 26 at 9:48AM EST until December 28 at 7:00PM EST by NWS Baltimore MD/Washington DC",
+                "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...The District of Columbia, Maryland, including the following\nareas, Anne Arundel, Calvert, Cecil, Central and Southeast Howard,\nCentral and Southeast Montgomery, Charles, Northern Baltimore,\nNorthwest Harford, Prince Georges, Southeast Harford, Southern\nBaltimore and St. Marys, and Virginia, including the following\nareas, Arlington/Falls Church/Alexandria, Central and Southeast\nPrince William/Manassas/Manassas Park, Fairfax, King George,\nSpotsylvania and Stafford.\n\n* WHEN...From late Sunday night through Monday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Flooding may occur\nin poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n- A strong area of low pressure will move northward near the coast\nSunday night into Monday bringing a period of moderate to heavy\nrain. Rainfall amounts of 1.5 to 3 inches are expected. Given\nrecent rains and saturated soils, streams and creeks are already\nrunning high. This additional rainfall could lead to flooding.\n- For safety information, please visit:\nweather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFALWX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS61 KLWX 261448"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT FROM LATE SUNDAY NIGHT THROUGH MONDAY EVENING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KLWX.FA.A.0020.261228T0600Z-261229T0000Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-28T19:00:00-05:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e5b074c54f71f98da43404826a292e3b5685597f.001.1,2026-12-26T00:41:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.61f33d05b17e819837a7b6f2bed6e64c7e94de89.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.61f33d05b17e819837a7b6f2bed6e64c7e94de89.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.61f33d05b17e819837a7b6f2bed6e64c7e94de89.001.1",
+                "areaDesc": "Bristol",
+                "geocode": {
+                    "SAME": [
+                        "044001"
+                    ],
+                    "UGC": [
+                        "RIZ005"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/RIZ005"
+                ],
+                "references": [],
+                "sent": "2026-12-26T06:52:00-05:00",
+                "effective": "2026-12-26T06:52:00-05:00",
+                "onset": "2026-12-28T07:00:00-05:00",
+                "expires": "2026-12-26T20:00:00-05:00",
+                "ends": "2026-12-29T07:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Boston/Norton MA",
+                "headline": "Flood Watch issued December 26 at 6:52AM EST until December 29 at 7:00AM EST by NWS Boston/Norton MA",
+                "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of northern Rhode Island, including the following\narea, Bristol RI.\n\n* WHEN...From Monday morning through Tuesday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nArea creeks and streams are running high and could flood with more\nheavy rain.\n\n* ADDITIONAL DETAILS...\n- Heavy rainfall associated with a coastal storm arrives Monday\nmorning with periods of heavy rainfall lingering through early\nTuesday morning. Rainfall totals between 1 and 3 inches will only\nexacerbate ongoing flood issues especially in rivers that have\nseen moderate to major flooding over the last day or so. Rivers\nthat fall below flood stage over the next 24 to 48 hours may rise\nback into flood stage with any additional rainfall given the\nmoist antecedent conditions.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFABOX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS61 KBOX 261152"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH IN EFFECT FROM MONDAY MORNING THROUGH TUESDAY MORNING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXA.KBOX.FA.A.0008.261228T1200Z-261229T1200Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-29T07:00:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.61f33d05b17e819837a7b6f2bed6e64c7e94de89.002.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.61f33d05b17e819837a7b6f2bed6e64c7e94de89.002.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.61f33d05b17e819837a7b6f2bed6e64c7e94de89.002.1",
+                "areaDesc": "Hartford; Tolland; Windham; Western Franklin; Eastern Franklin; Northern Worcester; Central Middlesex County; Western Essex; Eastern Essex; Western Hampshire; Western Hampden; Eastern Hampshire; Eastern Hampden; Southern Worcester; Western Norfolk; Southeast Middlesex; Suffolk; Eastern Norfolk; Northern Bristol; Western Plymouth; Eastern Plymouth; Southern Bristol; Southern Plymouth; Barnstable; Dukes; Nantucket; Northwest Middlesex County; Northwest Providence; Southeast Providence; Western Kent; Eastern Kent; Washington; Newport; Block Island",
+                "geocode": {
+                    "SAME": [
+                        "009003",
+                        "009013",
+                        "009015",
+                        "025011",
+                        "025027",
+                        "025017",
+                        "025009",
+                        "025015",
+                        "025013",
+                        "025021",
+                        "025025",
+                        "025005",
+                        "025023",
+                        "025001",
+                        "025007",
+                        "025019",
+                        "044007",
+                        "044003",
+                        "044009",
+                        "044005"
+                    ],
+                    "UGC": [
+                        "CTZ002",
+                        "CTZ003",
+                        "CTZ004",
+                        "MAZ002",
+                        "MAZ003",
+                        "MAZ004",
+                        "MAZ005",
+                        "MAZ006",
+                        "MAZ007",
+                        "MAZ008",
+                        "MAZ009",
+                        "MAZ010",
+                        "MAZ011",
+                        "MAZ012",
+                        "MAZ013",
+                        "MAZ014",
+                        "MAZ015",
+                        "MAZ016",
+                        "MAZ017",
+                        "MAZ018",
+                        "MAZ019",
+                        "MAZ020",
+                        "MAZ021",
+                        "MAZ022",
+                        "MAZ023",
+                        "MAZ024",
+                        "MAZ026",
+                        "RIZ001",
+                        "RIZ002",
+                        "RIZ003",
+                        "RIZ004",
+                        "RIZ006",
+                        "RIZ007",
+                        "RIZ008"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CTZ002",
+                    "https://api.weather.gov/zones/forecast/CTZ003",
+                    "https://api.weather.gov/zones/forecast/CTZ004",
+                    "https://api.weather.gov/zones/forecast/MAZ002",
+                    "https://api.weather.gov/zones/forecast/MAZ003",
+                    "https://api.weather.gov/zones/forecast/MAZ004",
+                    "https://api.weather.gov/zones/forecast/MAZ005",
+                    "https://api.weather.gov/zones/forecast/MAZ006",
+                    "https://api.weather.gov/zones/forecast/MAZ007",
+                    "https://api.weather.gov/zones/forecast/MAZ008",
+                    "https://api.weather.gov/zones/forecast/MAZ009",
+                    "https://api.weather.gov/zones/forecast/MAZ010",
+                    "https://api.weather.gov/zones/forecast/MAZ011",
+                    "https://api.weather.gov/zones/forecast/MAZ012",
+                    "https://api.weather.gov/zones/forecast/MAZ013",
+                    "https://api.weather.gov/zones/forecast/MAZ014",
+                    "https://api.weather.gov/zones/forecast/MAZ015",
+                    "https://api.weather.gov/zones/forecast/MAZ016",
+                    "https://api.weather.gov/zones/forecast/MAZ017",
+                    "https://api.weather.gov/zones/forecast/MAZ018",
+                    "https://api.weather.gov/zones/forecast/MAZ019",
+                    "https://api.weather.gov/zones/forecast/MAZ020",
+                    "https://api.weather.gov/zones/forecast/MAZ021",
+                    "https://api.weather.gov/zones/forecast/MAZ022",
+                    "https://api.weather.gov/zones/forecast/MAZ023",
+                    "https://api.weather.gov/zones/forecast/MAZ024",
+                    "https://api.weather.gov/zones/forecast/MAZ026",
+                    "https://api.weather.gov/zones/forecast/RIZ001",
+                    "https://api.weather.gov/zones/forecast/RIZ002",
+                    "https://api.weather.gov/zones/forecast/RIZ003",
+                    "https://api.weather.gov/zones/forecast/RIZ004",
+                    "https://api.weather.gov/zones/forecast/RIZ006",
+                    "https://api.weather.gov/zones/forecast/RIZ007",
+                    "https://api.weather.gov/zones/forecast/RIZ008"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.169bb504190d35c1f5dabbcc10d226d4a624ebf1.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.169bb504190d35c1f5dabbcc10d226d4a624ebf1.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-26T00:25:00-05:00"
+                    }
+                ],
+                "sent": "2026-12-26T06:52:00-05:00",
+                "effective": "2026-12-26T06:52:00-05:00",
+                "onset": "2026-12-28T07:00:00-05:00",
+                "expires": "2026-12-26T20:00:00-05:00",
+                "ends": "2026-12-29T07:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Boston/Norton MA",
+                "headline": "Flood Watch issued December 26 at 6:52AM EST until December 29 at 7:00AM EST by NWS Boston/Norton MA",
+                "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Portions of northern Connecticut, including the following\nareas, Hartford CT, Tolland CT and Windham CT, Massachusetts,\nincluding the following areas, Barnstable MA, Central Middlesex MA,\nDukes MA, Eastern Essex MA, Eastern Franklin MA, Eastern Hampden\nMA, Eastern Hampshire MA, Eastern Norfolk MA, Eastern Plymouth MA,\nNantucket MA, Northern Bristol MA, Northern Middlesex MA, Northern\nWorcester MA, Southeast Middlesex MA, Southern Bristol MA, Southern\nPlymouth MA, Southern Worcester MA, Suffolk MA, Western Essex MA,\nWestern Franklin MA, Western Hampden MA, Western Hampshire MA,\nWestern Norfolk MA and Western Plymouth MA, and Rhode Island,\nincluding the following areas, Block Island RI, Eastern Kent RI,\nNewport RI, Northwest Providence RI, Southeast Providence RI,\nWashington RI and Western Kent RI.\n\n* WHEN...From Monday morning through Tuesday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nArea creeks and streams are running high and could flood with more\nheavy rain.\n\n* ADDITIONAL DETAILS...\n- Heavy rainfall associated with a coastal storm arrives Monday\nmorning with periods of heavy rainfall lingering through early\nTuesday morning. Rainfall totals between 1 and 3 inches will only\nexacerbate ongoing flood issues especially in rivers that have\nseen moderate to major flooding over the last day or so. Rivers\nthat fall below flood stage over the next 24 to 48 hours may rise\nback into flood stage with any additional rainfall given the\nmoist antecedent conditions.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFABOX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS61 KBOX 261152"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT FROM MONDAY MORNING THROUGH TUESDAY MORNING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KBOX.FA.A.0008.261228T1200Z-261229T1200Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-29T07:00:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5c224cc8f0d616d537bba052fd578de45a556e27.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5c224cc8f0d616d537bba052fd578de45a556e27.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.5c224cc8f0d616d537bba052fd578de45a556e27.001.1",
+                "areaDesc": "Dauphin; Schuylkill; Lebanon; York; Lancaster",
+                "geocode": {
+                    "SAME": [
+                        "042043",
+                        "042107",
+                        "042075",
+                        "042133",
+                        "042071"
+                    ],
+                    "UGC": [
+                        "PAZ057",
+                        "PAZ058",
+                        "PAZ059",
+                        "PAZ065",
+                        "PAZ066"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/PAZ057",
+                    "https://api.weather.gov/zones/forecast/PAZ058",
+                    "https://api.weather.gov/zones/forecast/PAZ059",
+                    "https://api.weather.gov/zones/forecast/PAZ065",
+                    "https://api.weather.gov/zones/forecast/PAZ066"
+                ],
+                "references": [],
+                "sent": "2026-12-26T01:53:00-05:00",
+                "effective": "2026-12-26T01:53:00-05:00",
+                "onset": "2026-12-28T01:00:00-05:00",
+                "expires": "2026-12-26T17:00:00-05:00",
+                "ends": "2026-12-29T01:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS State College PA",
+                "headline": "Flood Watch issued December 26 at 1:53AM EST until December 29 at 1:00AM EST by NWS State College PA",
+                "description": "* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...A portion of central Pennsylvania, including the following\ncounties, Dauphin, Lancaster, Lebanon, Schuylkill and York.\n\n* WHEN...From late Sunday night through late Monday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Flooding may occur\nin poor drainage and urban areas.\n\n* ADDITIONAL DETAILS...\n- A strong area of low pressure will move northward near the coast\nSunday night into Monday bringing a period of moderate to heavy\nrain. Rainfall amounts of 1.5 to 3 inches are expected. Given\nrecent rains and saturated soils, streams and creeks are already\nrunning high. This additional rainfall could lead to flooding.\n- http://www.weather.gov/safety/flood",
+                "instruction": "Please monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFACTP"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS61 KCTP 260653"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH IN EFFECT FROM LATE SUNDAY NIGHT THROUGH LATE MONDAY NIGHT"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KCTP.FA.A.0020.261228T0600Z-261229T0600Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-29T01:00:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a489e2bbfd45a4f3bb9e557926164829dff99ac0.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a489e2bbfd45a4f3bb9e557926164829dff99ac0.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.a489e2bbfd45a4f3bb9e557926164829dff99ac0.001.1",
+                "areaDesc": "Northern Fairfield; Northern New Haven; Northern Middlesex; Northern New London; Southern Fairfield; Southern New Haven; Southern Middlesex; Southern New London; Western Passaic; Eastern Passaic; Hudson; Western Bergen; Eastern Bergen; Western Essex; Eastern Essex; Western Union; Eastern Union; Orange; Putnam; Rockland; Northern Westchester; Southern Westchester; New York (Manhattan); Bronx; Richmond (Staten Is.); Kings (Brooklyn); Northwest Suffolk; Northeast Suffolk; Southwest Suffolk; Southeast Suffolk; Northern Queens; Northern Nassau; Southern Queens; Southern Nassau",
+                "geocode": {
+                    "SAME": [
+                        "009001",
+                        "009009",
+                        "009007",
+                        "009011",
+                        "034031",
+                        "034017",
+                        "034003",
+                        "034013",
+                        "034039",
+                        "036071",
+                        "036079",
+                        "036087",
+                        "036119",
+                        "036061",
+                        "036005",
+                        "036085",
+                        "036047",
+                        "036103",
+                        "036081",
+                        "036059"
+                    ],
+                    "UGC": [
+                        "CTZ005",
+                        "CTZ006",
+                        "CTZ007",
+                        "CTZ008",
+                        "CTZ009",
+                        "CTZ010",
+                        "CTZ011",
+                        "CTZ012",
+                        "NJZ002",
+                        "NJZ004",
+                        "NJZ006",
+                        "NJZ103",
+                        "NJZ104",
+                        "NJZ105",
+                        "NJZ106",
+                        "NJZ107",
+                        "NJZ108",
+                        "NYZ067",
+                        "NYZ068",
+                        "NYZ069",
+                        "NYZ070",
+                        "NYZ071",
+                        "NYZ072",
+                        "NYZ073",
+                        "NYZ074",
+                        "NYZ075",
+                        "NYZ078",
+                        "NYZ079",
+                        "NYZ080",
+                        "NYZ081",
+                        "NYZ176",
+                        "NYZ177",
+                        "NYZ178",
+                        "NYZ179"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CTZ005",
+                    "https://api.weather.gov/zones/forecast/CTZ006",
+                    "https://api.weather.gov/zones/forecast/CTZ007",
+                    "https://api.weather.gov/zones/forecast/CTZ008",
+                    "https://api.weather.gov/zones/forecast/CTZ009",
+                    "https://api.weather.gov/zones/forecast/CTZ010",
+                    "https://api.weather.gov/zones/forecast/CTZ011",
+                    "https://api.weather.gov/zones/forecast/CTZ012",
+                    "https://api.weather.gov/zones/forecast/NJZ002",
+                    "https://api.weather.gov/zones/forecast/NJZ004",
+                    "https://api.weather.gov/zones/forecast/NJZ006",
+                    "https://api.weather.gov/zones/forecast/NJZ103",
+                    "https://api.weather.gov/zones/forecast/NJZ104",
+                    "https://api.weather.gov/zones/forecast/NJZ105",
+                    "https://api.weather.gov/zones/forecast/NJZ106",
+                    "https://api.weather.gov/zones/forecast/NJZ107",
+                    "https://api.weather.gov/zones/forecast/NJZ108",
+                    "https://api.weather.gov/zones/forecast/NYZ067",
+                    "https://api.weather.gov/zones/forecast/NYZ068",
+                    "https://api.weather.gov/zones/forecast/NYZ069",
+                    "https://api.weather.gov/zones/forecast/NYZ070",
+                    "https://api.weather.gov/zones/forecast/NYZ071",
+                    "https://api.weather.gov/zones/forecast/NYZ072",
+                    "https://api.weather.gov/zones/forecast/NYZ073",
+                    "https://api.weather.gov/zones/forecast/NYZ074",
+                    "https://api.weather.gov/zones/forecast/NYZ075",
+                    "https://api.weather.gov/zones/forecast/NYZ078",
+                    "https://api.weather.gov/zones/forecast/NYZ079",
+                    "https://api.weather.gov/zones/forecast/NYZ080",
+                    "https://api.weather.gov/zones/forecast/NYZ081",
+                    "https://api.weather.gov/zones/forecast/NYZ176",
+                    "https://api.weather.gov/zones/forecast/NYZ177",
+                    "https://api.weather.gov/zones/forecast/NYZ178",
+                    "https://api.weather.gov/zones/forecast/NYZ179"
+                ],
+                "references": [],
+                "sent": "2026-12-26T01:53:00-05:00",
+                "effective": "2026-12-26T01:53:00-05:00",
+                "onset": "2026-12-28T01:00:00-05:00",
+                "expires": "2026-12-26T15:00:00-05:00",
+                "ends": "2026-12-29T07:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Upton NY",
+                "headline": "Flood Watch issued December 26 at 1:53AM EST until December 29 at 7:00AM EST by NWS Upton NY",
+                "description": "* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...Portions of southern Connecticut, including the following\nareas, Northern Fairfield, Northern Middlesex, Northern New Haven,\nNorthern New London, Southern Fairfield, Southern Middlesex,\nSouthern New Haven and Southern New London, northeast New Jersey,\nincluding the following areas, Eastern Bergen, Eastern Essex,\nEastern Passaic, Eastern Union, Hudson, Western Bergen, Western\nEssex, Western Passaic and Western Union, and southeast New York,\nincluding the following areas, Bronx, Kings (Brooklyn), New York\n(Manhattan), Northeast Suffolk, Northern Nassau, Northern Queens,\nNorthern Westchester, Northwest Suffolk, Orange, Putnam, Richmond\n(Staten Island), Rockland, Southeast Suffolk, Southern Nassau,\nSouthern Queens, Southern Westchester and Southwest Suffolk.\n\n* WHEN...From late Sunday night through Tuesday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Flooding may occur\nin poor drainage and urban areas. Area creeks and streams are\nrunning high and could flood with more heavy rain.\n\n* ADDITIONAL DETAILS...\n- A strong coastal storm will bring between 1 and 2 inches of rain\nfrom late Sunday night through late Monday night. Locally higher\namounts of up to 3 inches are possible. With antecedent wet\nconditions, and some rivers still flooding, flash flood guidance\nis low across much of the forecast area, meaning it will not take\nmuch rain to cause additional flooding, especially across\nnortheast NJ, the Lower Hudson Valley, and southern CT.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFAOKX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS61 KOKX 260653"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH IN EFFECT FROM LATE SUNDAY NIGHT THROUGH TUESDAY MORNING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KOKX.FA.A.0012.261228T0600Z-261229T1200Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-29T07:00:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4632815489215f249c0ee17c7ed72115c5359fb.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4632815489215f249c0ee17c7ed72115c5359fb.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.a4632815489215f249c0ee17c7ed72115c5359fb.001.1",
+                "areaDesc": "New Castle; Kent; Inland Sussex; Delaware Beaches; Kent; Queen Anne's; Talbot; Caroline; Sussex; Warren; Morris; Hunterdon; Somerset; Middlesex; Western Monmouth; Eastern Monmouth; Mercer; Salem; Gloucester; Camden; Northwestern Burlington; Ocean; Cumberland; Atlantic; Cape May; Atlantic Coastal Cape May; Coastal Atlantic; Coastal Ocean; Southeastern Burlington; Carbon; Monroe; Berks; Lehigh; Northampton; Delaware; Philadelphia; Western Chester; Eastern Chester; Western Montgomery; Eastern Montgomery; Upper Bucks; Lower Bucks",
+                "geocode": {
+                    "SAME": [
+                        "010003",
+                        "010001",
+                        "010005",
+                        "024029",
+                        "024035",
+                        "024041",
+                        "024011",
+                        "034037",
+                        "034041",
+                        "034027",
+                        "034019",
+                        "034035",
+                        "034023",
+                        "034025",
+                        "034021",
+                        "034033",
+                        "034015",
+                        "034007",
+                        "034005",
+                        "034029",
+                        "034011",
+                        "034001",
+                        "034009",
+                        "042025",
+                        "042089",
+                        "042011",
+                        "042077",
+                        "042095",
+                        "042045",
+                        "042101",
+                        "042029",
+                        "042091",
+                        "042017"
+                    ],
+                    "UGC": [
+                        "DEZ001",
+                        "DEZ002",
+                        "DEZ003",
+                        "DEZ004",
+                        "MDZ012",
+                        "MDZ015",
+                        "MDZ019",
+                        "MDZ020",
+                        "NJZ001",
+                        "NJZ007",
+                        "NJZ008",
+                        "NJZ009",
+                        "NJZ010",
+                        "NJZ012",
+                        "NJZ013",
+                        "NJZ014",
+                        "NJZ015",
+                        "NJZ016",
+                        "NJZ017",
+                        "NJZ018",
+                        "NJZ019",
+                        "NJZ020",
+                        "NJZ021",
+                        "NJZ022",
+                        "NJZ023",
+                        "NJZ024",
+                        "NJZ025",
+                        "NJZ026",
+                        "NJZ027",
+                        "PAZ054",
+                        "PAZ055",
+                        "PAZ060",
+                        "PAZ061",
+                        "PAZ062",
+                        "PAZ070",
+                        "PAZ071",
+                        "PAZ101",
+                        "PAZ102",
+                        "PAZ103",
+                        "PAZ104",
+                        "PAZ105",
+                        "PAZ106"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/DEZ001",
+                    "https://api.weather.gov/zones/forecast/DEZ002",
+                    "https://api.weather.gov/zones/forecast/DEZ003",
+                    "https://api.weather.gov/zones/forecast/DEZ004",
+                    "https://api.weather.gov/zones/forecast/MDZ012",
+                    "https://api.weather.gov/zones/forecast/MDZ015",
+                    "https://api.weather.gov/zones/forecast/MDZ019",
+                    "https://api.weather.gov/zones/forecast/MDZ020",
+                    "https://api.weather.gov/zones/forecast/NJZ001",
+                    "https://api.weather.gov/zones/forecast/NJZ007",
+                    "https://api.weather.gov/zones/forecast/NJZ008",
+                    "https://api.weather.gov/zones/forecast/NJZ009",
+                    "https://api.weather.gov/zones/forecast/NJZ010",
+                    "https://api.weather.gov/zones/forecast/NJZ012",
+                    "https://api.weather.gov/zones/forecast/NJZ013",
+                    "https://api.weather.gov/zones/forecast/NJZ014",
+                    "https://api.weather.gov/zones/forecast/NJZ015",
+                    "https://api.weather.gov/zones/forecast/NJZ016",
+                    "https://api.weather.gov/zones/forecast/NJZ017",
+                    "https://api.weather.gov/zones/forecast/NJZ018",
+                    "https://api.weather.gov/zones/forecast/NJZ019",
+                    "https://api.weather.gov/zones/forecast/NJZ020",
+                    "https://api.weather.gov/zones/forecast/NJZ021",
+                    "https://api.weather.gov/zones/forecast/NJZ022",
+                    "https://api.weather.gov/zones/forecast/NJZ023",
+                    "https://api.weather.gov/zones/forecast/NJZ024",
+                    "https://api.weather.gov/zones/forecast/NJZ025",
+                    "https://api.weather.gov/zones/forecast/NJZ026",
+                    "https://api.weather.gov/zones/forecast/NJZ027",
+                    "https://api.weather.gov/zones/forecast/PAZ054",
+                    "https://api.weather.gov/zones/forecast/PAZ055",
+                    "https://api.weather.gov/zones/forecast/PAZ060",
+                    "https://api.weather.gov/zones/forecast/PAZ061",
+                    "https://api.weather.gov/zones/forecast/PAZ062",
+                    "https://api.weather.gov/zones/forecast/PAZ070",
+                    "https://api.weather.gov/zones/forecast/PAZ071",
+                    "https://api.weather.gov/zones/forecast/PAZ101",
+                    "https://api.weather.gov/zones/forecast/PAZ102",
+                    "https://api.weather.gov/zones/forecast/PAZ103",
+                    "https://api.weather.gov/zones/forecast/PAZ104",
+                    "https://api.weather.gov/zones/forecast/PAZ105",
+                    "https://api.weather.gov/zones/forecast/PAZ106"
+                ],
+                "references": [],
+                "sent": "2026-12-26T01:34:00-05:00",
+                "effective": "2026-12-26T01:34:00-05:00",
+                "onset": "2026-12-27T19:00:00-05:00",
+                "expires": "2026-12-26T16:00:00-05:00",
+                "ends": "2026-12-29T01:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Mount Holly NJ",
+                "headline": "Flood Watch issued December 26 at 1:34AM EST until December 29 at 1:00AM EST by NWS Mount Holly NJ",
+                "description": "* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...Portions of Delaware, including the following areas,\nDelaware Beaches, Inland Sussex, Kent and New Castle, northeast\nMaryland, including the following areas, Caroline, Kent MD, Queen\nAnnes and Talbot, New Jersey, including the following areas,\nAtlantic, Atlantic Coastal Cape May, Camden, Cape May, Coastal\nAtlantic, Coastal Ocean, Cumberland, Eastern Monmouth, Gloucester,\nHunterdon, Mercer, Middlesex, Morris, Northwestern Burlington,\nOcean, Salem, Somerset, Southeastern Burlington, Sussex, Warren and\nWestern Monmouth, and Pennsylvania, including the following areas,\nBerks, Carbon, Delaware, Eastern Chester, Eastern Montgomery,\nLehigh, Lower Bucks, Monroe, Northampton, Philadelphia, Upper\nBucks, Western Chester and Western Montgomery.\n\n* WHEN...From Sunday evening through late Monday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Flooding may occur\nin poor drainage and urban areas. Low-water crossings may be\nflooded. Area creeks and streams are running high and could flood\nwith more heavy rain.\n\n* ADDITIONAL DETAILS...\n- Strong low pressure will lift north through the region Sunday\nnight through Monday night. Another round of heavy rainfall with\n2 to 4 inches of rain is possible with locally higher amounts.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFAPHI"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS61 KPHI 260634"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH IN EFFECT FROM SUNDAY EVENING THROUGH LATE MONDAY NIGHT"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KPHI.FA.A.0012.261228T0000Z-261229T0600Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-29T01:00:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.542a5a94723345daf870bfd8036f127eaa503f13.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.542a5a94723345daf870bfd8036f127eaa503f13.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.542a5a94723345daf870bfd8036f127eaa503f13.001.1",
+                "areaDesc": "Northern Litchfield; Southern Litchfield; Northern Berkshire; Southern Berkshire; Western Dutchess; Eastern Dutchess",
+                "geocode": {
+                    "SAME": [
+                        "009005",
+                        "025003",
+                        "036027"
+                    ],
+                    "UGC": [
+                        "CTZ001",
+                        "CTZ013",
+                        "MAZ001",
+                        "MAZ025",
+                        "NYZ065",
+                        "NYZ066"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CTZ001",
+                    "https://api.weather.gov/zones/forecast/CTZ013",
+                    "https://api.weather.gov/zones/forecast/MAZ001",
+                    "https://api.weather.gov/zones/forecast/MAZ025",
+                    "https://api.weather.gov/zones/forecast/NYZ065",
+                    "https://api.weather.gov/zones/forecast/NYZ066"
+                ],
+                "references": [],
+                "sent": "2026-12-26T00:37:00-05:00",
+                "effective": "2026-12-26T00:37:00-05:00",
+                "onset": "2026-12-28T07:00:00-05:00",
+                "expires": "2026-12-26T16:00:00-05:00",
+                "ends": "2026-12-29T07:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Albany NY",
+                "headline": "Flood Watch issued December 26 at 12:37AM EST until December 29 at 7:00AM EST by NWS Albany NY",
+                "description": "* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...Berkshire County in western Massachusetts, Litchfield\nCounty in northwestern Connecticut, and Dutchess County in eastern\nNew York.\n\n* WHEN...From Monday morning through Tuesday morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nArea creeks and streams are running high and could flood with more\nheavy rain.\n\n* ADDITIONAL DETAILS...\n- A widespread additional 1 to 2 inches of rain is expected late\nSunday night through Monday night for areas in the watch. This\nrain could lead to urban and small stream flooding, as well as\nrenewed flooding on some main stem rivers.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFAALY"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS61 KALY 260537"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH IN EFFECT FROM MONDAY MORNING THROUGH TUESDAY MORNING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KALY.FA.A.0008.261228T1200Z-261229T1200Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-29T07:00:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current Flood Watch events",
+    "updated": "2026-12-26T16:08:08+00:00"
+}

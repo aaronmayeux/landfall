@@ -1,0 +1,644 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1527b1d4482e705067a7b437688e3b3903703811.003.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1527b1d4482e705067a7b437688e3b3903703811.003.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.1527b1d4482e705067a7b437688e3b3903703811.003.1",
+                "areaDesc": "Northwest Plateau; Lake Havasu and Fort Mohave; Lake Mead - AZ side; Lake Mohave - AZ side; Hualapai Mountains; Northwest Deserts; Eastern Mojave Desert, Including the Mojave National Preserve; Morongo Basin; Cadiz Basin; San Bernardino County-Upper Colorado River Valley; Lincoln County; Northeast Clark County; Sheep Range; Spring Mountains-Red Rock Canyon; Las Vegas Valley; Southern Clark County; Lake Mead - NV side; Lake Mohave - NV side",
+                "geocode": {
+                    "SAME": [
+                        "004015",
+                        "006071",
+                        "032017",
+                        "032003",
+                        "032023"
+                    ],
+                    "UGC": [
+                        "AZZ001",
+                        "AZZ002",
+                        "AZZ570",
+                        "AZZ571",
+                        "AZZ575",
+                        "AZZ576",
+                        "CAZ524",
+                        "CAZ525",
+                        "CAZ526",
+                        "CAZ527",
+                        "NVZ015",
+                        "NVZ016",
+                        "NVZ018",
+                        "NVZ019",
+                        "NVZ020",
+                        "NVZ022",
+                        "NVZ025",
+                        "NVZ026"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/AZZ001",
+                    "https://api.weather.gov/zones/forecast/AZZ002",
+                    "https://api.weather.gov/zones/forecast/AZZ570",
+                    "https://api.weather.gov/zones/forecast/AZZ571",
+                    "https://api.weather.gov/zones/forecast/AZZ575",
+                    "https://api.weather.gov/zones/forecast/AZZ576",
+                    "https://api.weather.gov/zones/forecast/CAZ524",
+                    "https://api.weather.gov/zones/forecast/CAZ525",
+                    "https://api.weather.gov/zones/forecast/CAZ526",
+                    "https://api.weather.gov/zones/forecast/CAZ527",
+                    "https://api.weather.gov/zones/forecast/NVZ015",
+                    "https://api.weather.gov/zones/forecast/NVZ016",
+                    "https://api.weather.gov/zones/forecast/NVZ018",
+                    "https://api.weather.gov/zones/forecast/NVZ019",
+                    "https://api.weather.gov/zones/forecast/NVZ020",
+                    "https://api.weather.gov/zones/forecast/NVZ022",
+                    "https://api.weather.gov/zones/forecast/NVZ025",
+                    "https://api.weather.gov/zones/forecast/NVZ026"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.381ccfdc8f0d5a4676fc6ff33d6493417ac0f369.006.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.381ccfdc8f0d5a4676fc6ff33d6493417ac0f369.006.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2027-01-01T12:40:00-08:00"
+                    }
+                ],
+                "sent": "2027-01-02T03:46:00-08:00",
+                "effective": "2027-01-02T03:46:00-08:00",
+                "onset": "2027-01-02T03:46:00-08:00",
+                "expires": "2027-01-02T10:00:00-08:00",
+                "ends": "2027-01-02T10:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Las Vegas NV",
+                "headline": "Flood Watch issued January 2 at 3:46AM PST until January 2 at 10:00AM PST by NWS Las Vegas NV",
+                "description": "* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...Portions of northwest Arizona, including the following\nareas, Hualapai Mountains, Lake Havasu and Fort Mohave, Lake Mead -\nAZ side, Lake Mohave - AZ side, Northwest Deserts and Northwest\nPlateau, southeast California, including the following areas, Cadiz\nBasin, Eastern Mojave Desert, Morongo Basin and San Bernardino\nCounty-Upper Colorado River Valley, and Nevada, including the\nfollowing areas, Lake Mead - NV side, Lake Mohave - NV side, Las\nVegas Valley, Lincoln County, Northeast Clark County, Sheep Range,\nSouthern Clark County and Spring Mountains-Red Rock Canyon.\n\n* WHEN...Until 10 AM PST / 11 AM MST this morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nLow-water crossings may be flooded.  Urban washes and drainages\nwill observe elevated water flows and rapid rises.\n\n* ADDITIONAL DETAILS...\n- Persistent light-to-moderate rainfall that will contribute to\nongoing flooding.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood or\nFlash Flood Warnings. Those living in areas prone to flooding should\nbe prepared to take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFAVEF"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS65 KVEF 021146"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT UNTIL 10 AM PST / 11 AM MST THIS MORNING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KVEF.FA.A.0009.000000T0000Z-270102T1800Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-02T10:00:00-08:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.006.1,2027-01-01T03:57:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.cc000bd732a3970ef7f0a4660d45d8528d428c5a.006.1,2026-12-31T09:59:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.391a2103c7070ed4bed5ec08fb921d780746b9fe.006.1,2026-12-31T03:36:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.c8b051a3d224439d442f5f27be2c92229df35814.002.1,2026-12-30T09:14:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6a8d4bda61db34e845a22eac07a8ad96aea7eb8d.003.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6a8d4bda61db34e845a22eac07a8ad96aea7eb8d.003.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.6a8d4bda61db34e845a22eac07a8ad96aea7eb8d.003.1",
+                "areaDesc": "Cave Creek/New River; New River Mesa; Rio Verde/Salt River; Tonto Basin; Mazatzal Mountains; Pinal/Superstition Mountains; San Carlos; Dripping Springs; Globe/Miami; Southeast Gila County",
+                "geocode": {
+                    "SAME": [
+                        "004013",
+                        "004007",
+                        "004021"
+                    ],
+                    "UGC": [
+                        "AZZ541",
+                        "AZZ545",
+                        "AZZ547",
+                        "AZZ556",
+                        "AZZ557",
+                        "AZZ558",
+                        "AZZ560",
+                        "AZZ561",
+                        "AZZ562",
+                        "AZZ563"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/AZZ541",
+                    "https://api.weather.gov/zones/forecast/AZZ545",
+                    "https://api.weather.gov/zones/forecast/AZZ547",
+                    "https://api.weather.gov/zones/forecast/AZZ556",
+                    "https://api.weather.gov/zones/forecast/AZZ557",
+                    "https://api.weather.gov/zones/forecast/AZZ558",
+                    "https://api.weather.gov/zones/forecast/AZZ560",
+                    "https://api.weather.gov/zones/forecast/AZZ561",
+                    "https://api.weather.gov/zones/forecast/AZZ562",
+                    "https://api.weather.gov/zones/forecast/AZZ563"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5aa9e4dc17124c4797a0746f97591bf8513af0e8.004.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.5aa9e4dc17124c4797a0746f97591bf8513af0e8.004.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2027-01-01T11:51:00-07:00"
+                    }
+                ],
+                "sent": "2027-01-02T01:26:00-07:00",
+                "effective": "2027-01-02T01:26:00-07:00",
+                "onset": "2027-01-02T01:26:00-07:00",
+                "expires": "2027-01-02T08:00:00-07:00",
+                "ends": "2027-01-02T17:00:00-07:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Phoenix AZ",
+                "headline": "Flood Watch issued January 2 at 1:26AM MST until January 2 at 5:00PM MST by NWS Phoenix AZ",
+                "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of south central Arizona, including the following\nareas, Cave Creek/New River, Dripping Springs, Globe/Miami,\nMazatzal Mountains, New River Mesa, Pinal/Superstition Mountains,\nRio Verde/Salt River, San Carlos, Southeast Gila County and Tonto\nBasin.\n\n* WHEN...Through this afternoon.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nLow-water crossings may be flooded.\n\n* ADDITIONAL DETAILS...\n- A strong storm system will bring widespread moderate to locally\nheavy rainfall early this morning with scattered showers and\nisolated thunderstorms lasting through this afternoon. As a\nresult, instances of flooding will be possible.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFAPSR"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS65 KPSR 020826"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT THROUGH THIS AFTERNOON"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KPSR.FA.A.0014.000000T0000Z-270103T0000Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-02T17:00:00-07:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.6a2020c75032ea1c45d8ed9a85e2b86efcd54b73.004.1,2026-12-31T23:18:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.40891907391a2aa8fcb15ef4eaa3a723e0b819e6.004.1,2026-12-31T10:20:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.d9959949ec06d972a6accd27dcb32736d7c0a902.005.1,2026-12-31T05:51:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.9da5d7436ad9d53299db694c12b366cd8fb2aa9f.002.1,2026-12-31T00:41:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.fcc52fd868fcd86c57e1f8d5c250f50498a96415.002.1,2026-12-30T12:06:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.ca0c0aceebceb3e25459a1f3473c45ffa53a850b.001.1,2026-12-30T10:33:00-07:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6a8d4bda61db34e845a22eac07a8ad96aea7eb8d.004.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6a8d4bda61db34e845a22eac07a8ad96aea7eb8d.004.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.6a8d4bda61db34e845a22eac07a8ad96aea7eb8d.004.1",
+                "areaDesc": "Aguila Valley; Northwest Valley; Deer Valley",
+                "geocode": {
+                    "SAME": [
+                        "004013"
+                    ],
+                    "UGC": [
+                        "AZZ534",
+                        "AZZ537",
+                        "AZZ542"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/AZZ534",
+                    "https://api.weather.gov/zones/forecast/AZZ537",
+                    "https://api.weather.gov/zones/forecast/AZZ542"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5aa9e4dc17124c4797a0746f97591bf8513af0e8.003.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.5aa9e4dc17124c4797a0746f97591bf8513af0e8.003.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2027-01-01T11:51:00-07:00"
+                    }
+                ],
+                "sent": "2027-01-02T01:26:00-07:00",
+                "effective": "2027-01-02T01:26:00-07:00",
+                "onset": "2027-01-02T01:26:00-07:00",
+                "expires": "2027-01-02T08:00:00-07:00",
+                "ends": "2027-01-02T08:00:00-07:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Phoenix AZ",
+                "headline": "Flood Watch issued January 2 at 1:26AM MST until January 2 at 8:00AM MST by NWS Phoenix AZ",
+                "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of south central Arizona, including the following\nareas, Aguila Valley, Deer Valley and Northwest Valley.\n\n* WHEN...Until 8 AM MST this morning.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nLow-water crossings may be flooded.\n\n* ADDITIONAL DETAILS...\n- Moderate to heavy rainfall across the watch area may bring\ninstances of flooding early this morning.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFAPSR"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS65 KPSR 020826"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT UNTIL 8 AM MST THIS MORNING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KPSR.FA.A.0014.000000T0000Z-270102T1500Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-02T08:00:00-07:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.6a2020c75032ea1c45d8ed9a85e2b86efcd54b73.003.1,2026-12-31T23:18:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.40891907391a2aa8fcb15ef4eaa3a723e0b819e6.003.1,2026-12-31T10:20:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.d9959949ec06d972a6accd27dcb32736d7c0a902.003.1,2026-12-31T05:51:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4632e40b0ab7d447a351e95b80ff1e04ae6ea39c.002.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4632e40b0ab7d447a351e95b80ff1e04ae6ea39c.002.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.4632e40b0ab7d447a351e95b80ff1e04ae6ea39c.002.1",
+                "areaDesc": "San Bernardino and Riverside County Valleys-The Inland Empire; San Bernardino County Mountains; Santa Ana Mountains and Foothills; Orange County Coastal; Orange County Inland",
+                "geocode": {
+                    "SAME": [
+                        "006065",
+                        "006071",
+                        "006059",
+                        "006073"
+                    ],
+                    "UGC": [
+                        "CAZ048",
+                        "CAZ055",
+                        "CAZ057",
+                        "CAZ552",
+                        "CAZ554"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CAZ048",
+                    "https://api.weather.gov/zones/forecast/CAZ055",
+                    "https://api.weather.gov/zones/forecast/CAZ057",
+                    "https://api.weather.gov/zones/forecast/CAZ552",
+                    "https://api.weather.gov/zones/forecast/CAZ554"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2445a02941169509d4d736694d1f1f7ad3e40931.002.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.2445a02941169509d4d736694d1f1f7ad3e40931.002.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2027-01-01T14:33:00-08:00"
+                    }
+                ],
+                "sent": "2027-01-01T22:23:00-08:00",
+                "effective": "2027-01-01T22:23:00-08:00",
+                "onset": "2027-01-01T22:23:00-08:00",
+                "expires": "2027-01-02T08:00:00-08:00",
+                "ends": "2027-01-02T08:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Diego CA",
+                "headline": "Flood Watch issued January 1 at 10:23PM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+                "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of Southwest California, including the following\nareas, Orange County Coastal Areas, Orange County Inland Areas, San\nBernardino County Mountains, San Bernardino and Riverside County\nValleys-The Inland Empire and Santa Ana Mountains and Foothills.\n\n* WHEN...Until 8 AM PST Saturday.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Extensive street\nflooding and flooding of creeks and rivers are possible. Area\ncreeks and streams are running high and could flood with more heavy\nrain.\n\n* ADDITIONAL DETAILS...\n- Widespread heavy rainfall has already occurred today with\nrainfall totals of 2 to 6 inches, locally 10 inches or more in\nthe San Bernardino Mountains. Additional moderate showers through\nSaturday morning will continue the flooding threat.\n- https://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be prepared to take action\nshould Flash Flood Warnings be issued.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFASGX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS66 KSGX 020623"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT UNTIL 8 AM PST SATURDAY"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KSGX.FA.A.0003.000000T0000Z-270102T1600Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-02T08:00:00-08:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.002.1,2027-01-01T00:52:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f719a341c9777da44e4449ac9782447eddd4021a.002.1,2026-12-31T14:20:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b407c54aa0a5cd132aae3b5287cbac8890129eb2.001.1,2026-12-31T01:44:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.7a34487a09a36cfb4411b21a1a2835dcd936ae89.001.1,2026-12-30T12:08:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e690d3b55cf2f8be5d5e0feb5f6f28a428200956.001.1,2026-12-30T03:33:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.ed846638bf9526ff04f9bc92b702caa6e1de9906.003.1,2026-12-29T10:24:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.cc2b371920ad2e9af40a38acef030148e6f78831.001.1,2026-12-29T02:06:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.a885f45e90b782d955962faa6319bb40260b9244.001.1,2026-12-28T21:00:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.4f5660d174d750460f69a260451c692ef9b2522e.001.1,2026-12-28T12:37:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4632e40b0ab7d447a351e95b80ff1e04ae6ea39c.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4632e40b0ab7d447a351e95b80ff1e04ae6ea39c.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.4632e40b0ab7d447a351e95b80ff1e04ae6ea39c.001.1",
+                "areaDesc": "San Diego County Coastal Areas; San Diego County Inland Valleys; Riverside County Mountains; San Diego County Mountains; Apple and Lucerne Valleys; Coachella Valley; San Diego County Deserts; San Gorgonio Pass Near Banning",
+                "geocode": {
+                    "SAME": [
+                        "006073",
+                        "006065",
+                        "006071"
+                    ],
+                    "UGC": [
+                        "CAZ043",
+                        "CAZ050",
+                        "CAZ056",
+                        "CAZ058",
+                        "CAZ060",
+                        "CAZ061",
+                        "CAZ062",
+                        "CAZ065"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/CAZ043",
+                    "https://api.weather.gov/zones/forecast/CAZ050",
+                    "https://api.weather.gov/zones/forecast/CAZ056",
+                    "https://api.weather.gov/zones/forecast/CAZ058",
+                    "https://api.weather.gov/zones/forecast/CAZ060",
+                    "https://api.weather.gov/zones/forecast/CAZ061",
+                    "https://api.weather.gov/zones/forecast/CAZ062",
+                    "https://api.weather.gov/zones/forecast/CAZ065"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2445a02941169509d4d736694d1f1f7ad3e40931.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.2445a02941169509d4d736694d1f1f7ad3e40931.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2027-01-01T14:33:00-08:00"
+                    }
+                ],
+                "sent": "2027-01-01T22:23:00-08:00",
+                "effective": "2027-01-01T22:23:00-08:00",
+                "onset": "2027-01-01T22:23:00-08:00",
+                "expires": "2027-01-02T08:00:00-08:00",
+                "ends": "2027-01-02T08:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Diego CA",
+                "headline": "Flood Watch issued January 1 at 10:23PM PST until January 2 at 8:00AM PST by NWS San Diego CA",
+                "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of Southwest California, including the following\nareas, Apple and Lucerne Valleys, Coachella Valley, Riverside\nCounty Mountains, San Diego County Coastal Areas, San Diego County\nDeserts, San Diego County Mountains, San Diego County Valleys and\nSan Gorgonio Pass near Banning.\n\n* WHEN...Until 8 AM PST Saturday.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nExtensive street flooding and flooding of creeks and rivers are\npossible. Area creeks and streams are running high and could flood\nwith more heavy rain.\n\n* ADDITIONAL DETAILS...\n- Widespread heavy rainfall has already occurred today with\nrainfall totals of 1 to 4 inches. Additional moderate showers\nthrough Saturday morning will continue the flooding threat.\n- https://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be prepared to take action\nshould Flash Flood Warnings be issued.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFASGX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS66 KSGX 020623"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT UNTIL 8 AM PST SATURDAY"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KSGX.FA.A.0003.000000T0000Z-270102T1600Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-02T08:00:00-08:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.003.1,2027-01-01T00:52:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.001.1,2027-01-01T00:52:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f719a341c9777da44e4449ac9782447eddd4021a.003.1,2026-12-31T14:20:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f719a341c9777da44e4449ac9782447eddd4021a.001.1,2026-12-31T14:20:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b407c54aa0a5cd132aae3b5287cbac8890129eb2.003.1,2026-12-31T01:44:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b407c54aa0a5cd132aae3b5287cbac8890129eb2.002.1,2026-12-31T01:44:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.7a34487a09a36cfb4411b21a1a2835dcd936ae89.003.1,2026-12-30T12:08:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.7a34487a09a36cfb4411b21a1a2835dcd936ae89.002.1,2026-12-30T12:08:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e690d3b55cf2f8be5d5e0feb5f6f28a428200956.003.1,2026-12-30T03:33:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e690d3b55cf2f8be5d5e0feb5f6f28a428200956.002.1,2026-12-30T03:33:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.ed846638bf9526ff04f9bc92b702caa6e1de9906.002.1,2026-12-29T10:24:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.ed846638bf9526ff04f9bc92b702caa6e1de9906.001.1,2026-12-29T10:24:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.af334fe382deed2e61fb9e76d88f9017ef4bb681.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.af334fe382deed2e61fb9e76d88f9017ef4bb681.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.af334fe382deed2e61fb9e76d88f9017ef4bb681.001.1",
+                "areaDesc": "Northern Gila County; Yavapai County Valleys and Basins; Oak Creek and Sycamore Canyons",
+                "geocode": {
+                    "SAME": [
+                        "004007",
+                        "004025",
+                        "004005"
+                    ],
+                    "UGC": [
+                        "AZZ018",
+                        "AZZ037",
+                        "AZZ038"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/AZZ018",
+                    "https://api.weather.gov/zones/forecast/AZZ037",
+                    "https://api.weather.gov/zones/forecast/AZZ038"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f43569eda52622b36b04caa134caf9a729edcd73.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.f43569eda52622b36b04caa134caf9a729edcd73.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-31T13:39:00-07:00"
+                    }
+                ],
+                "sent": "2027-01-01T12:18:00-07:00",
+                "effective": "2027-01-01T12:18:00-07:00",
+                "onset": "2027-01-02T00:00:00-07:00",
+                "expires": "2027-01-02T17:00:00-07:00",
+                "ends": "2027-01-02T17:00:00-07:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Flagstaff AZ",
+                "headline": "Flood Watch issued January 1 at 12:18PM MST until January 2 at 5:00PM MST by NWS Flagstaff AZ",
+                "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Lower elevations of Yavapai County, Oak Creek and Sycamore\nCanyons and northern Gila County.\n\n* WHEN...From Midnight MST tonight through 5 PM MST Saturday\nafternoon.\n\n* IMPACTS...Flooding will be possible in creeks and normally dry\nwashes. Low-water crossings could also become flooded, which could\ncreate deadly travel conditions.\n\n* ADDITIONAL DETAILS...\n- A powerful storm system will bring a period of heavy rainfall\nfrom late Friday night into early Saturday. Widespread rainfall\namounts of 1 to 2 inches, locally as high as 3 inches, are\npossible. Snow is expected above 6000 feet, reducing the runoff\ninto creeks and rivers from the higher elevations. Larger creeks\nand rivers will still experience significant rises which can\nflood low- water crossings, but the latest forecasts only\nindicate a low chance of these reaching flood stage.\n- Additional information is available at weather.gov/flagstaff.",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFAFGZ"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS65 KFGZ 011918"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT FROM MIDNIGHT MST TONIGHT THROUGH 5 PM MST SATURDAY AFTERNOON"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KFGZ.FA.A.0015.270102T0700Z-270103T0000Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-02T17:00:00-07:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.068fecd226cd3f9046830cb5c87670cca2453718.001.1,2026-12-30T10:02:00-07:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current Flood Watch events",
+    "updated": "2027-01-02T13:26:01+00:00"
+}

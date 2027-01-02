@@ -1,0 +1,273 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.52103385f41517581f59d2516bfebaf84e2247b2.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -73.52,
+                            41.48
+                        ],
+                        [
+                            -73.32,
+                            41.46
+                        ],
+                        [
+                            -73.37,
+                            41.38
+                        ],
+                        [
+                            -73.52,
+                            41.38
+                        ],
+                        [
+                            -73.52,
+                            41.48
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.52103385f41517581f59d2516bfebaf84e2247b2.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.52103385f41517581f59d2516bfebaf84e2247b2.001.1",
+                "areaDesc": "Fairfield, CT",
+                "geocode": {
+                    "SAME": [
+                        "009001"
+                    ],
+                    "UGC": [
+                        "CTC001"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CTC001"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e97b342bb8525cd018282b3dfd1816e28db76ee.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.3e97b342bb8525cd018282b3dfd1816e28db76ee.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-25T02:52:00-05:00"
+                    }
+                ],
+                "sent": "2026-12-25T04:54:00-05:00",
+                "effective": "2026-12-25T04:54:00-05:00",
+                "onset": "2026-12-25T04:54:00-05:00",
+                "expires": "2026-12-25T07:15:00-05:00",
+                "ends": "2026-12-25T07:15:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Upton NY",
+                "headline": "Flash Flood Warning issued December 25 at 4:54AM EST until December 25 at 7:15AM EST by NWS Upton NY",
+                "description": "FFWOKX\n\nThe National Weather Service in Upton has extended the\n\n* Flash Flood Warning for...\nNorthern Fairfield County in southern Connecticut...\n\n* Until 715 AM EST.\n\n* At 454 AM EST, Gauge reports indicated major flooding in Still\nRiver. Still River at Brookfield is reporting 17.83 feet at 345 AM.\nMajor flood stage at this site is 16 feet. Between 2 and 4 inches\nof rain have fallen. Flash flooding is already occurring.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Gauges reported.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nDanbury, Newtown, Bethel, Brookfield and New Fairfield.\n\nThis includes the following streams and drainages...\nLimekiln Brook, Croton River, Short Woods Brook, East Brook, Dingle\nBrook, Mann Brook, Still River, East Lake Brook, Ball Pond Brook,\nMiry Brook, Dibbles Brook, Housatonic River, Merwin Brook, Kohanza\nBrook and Pogond Brook.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWOKX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS51 KOKX 250954"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KOKX.FF.W.0068.000000T0000Z-261225T1215Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-25T07:15:00-05:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.44adf1f03fc1b8310d69d9bfe0e40ac5857e3eea.001.1,2026-12-25T00:58:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.258d32353995660469d818e0b543cf2c4f47e8fd.001.1,2026-12-24T22:08:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed7a5363191a691e3a853f31b3858fb56b95f5ac.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -72.3,
+                            41.52
+                        ],
+                        [
+                            -72.29,
+                            41.62
+                        ],
+                        [
+                            -72.16,
+                            41.65
+                        ],
+                        [
+                            -71.97,
+                            41.62
+                        ],
+                        [
+                            -71.94,
+                            41.57
+                        ],
+                        [
+                            -71.94,
+                            41.48
+                        ],
+                        [
+                            -71.97,
+                            41.44
+                        ],
+                        [
+                            -72,
+                            41.44
+                        ],
+                        [
+                            -72.23,
+                            41.45
+                        ],
+                        [
+                            -72.3,
+                            41.52
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed7a5363191a691e3a853f31b3858fb56b95f5ac.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.ed7a5363191a691e3a853f31b3858fb56b95f5ac.001.1",
+                "areaDesc": "New London, CT",
+                "geocode": {
+                    "SAME": [
+                        "009011"
+                    ],
+                    "UGC": [
+                        "CTC011"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CTC011"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.16a44f77034dba6545cb8f3268f272d8b290d5b0.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.16a44f77034dba6545cb8f3268f272d8b290d5b0.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-25T02:32:00-05:00"
+                    }
+                ],
+                "sent": "2026-12-25T04:39:00-05:00",
+                "effective": "2026-12-25T04:39:00-05:00",
+                "onset": "2026-12-25T04:39:00-05:00",
+                "expires": "2026-12-25T06:45:00-05:00",
+                "ends": "2026-12-25T06:45:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Upton NY",
+                "headline": "Flash Flood Warning issued December 25 at 4:39AM EST until December 25 at 6:45AM EST by NWS Upton NY",
+                "description": "FFWOKX\n\nThe National Weather Service in Upton has extended the\n\n* Flash Flood Warning for...\nCentral New London County in southern Connecticut...\n\n* Until 645 AM EST.\n\n* At 439 AM EST, Doppler radar and automated rain gauges indicated\nheavy rain falling in Yantic River. Between 2 and 4 inches of rain\nhave fallen. The Yantic River at Yantic remains in major flood with\nstage of 13.99 feet as of 345 AM EST. Additional rainfall amounts\nup to 0.5 inches are possible in the warned area. Flash flooding is\nalready occurring.\n\nHAZARD...Life threatening flash flooding. Heavy rain producing\nflash flooding.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nJewett City, Norwich, Colchester, Salem, Ledyard, Griswold,\nLebanon, Preston, Lisbon, Sprague, Bozrah, Ledyard Center,\nMontville, North Stonington and Franklin.\n\nFrom Norwich, Bozrah and Franklin Emergency Management: A mandatory\nevacuation is in effect for designated areas along the Yantic River.\nCheck the City of Norwich website to see if your address is affected.\nIf you are in an evacuation area, leave now and move to higher\nground!!!",
+                "instruction": "Move to higher ground now! This is a dangerous and life-threatening\nsituation. Do not attempt to travel unless you are fleeing an area\nsubject to flooding or under an evacuation order.\n\nTurn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWOKX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS51 KOKX 250939"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR AND GAUGE INDICATED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KOKX.FF.W.0067.000000T0000Z-261225T1145Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-25T06:45:00-05:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f103b64050a8d1f6599f5ed5eecb6def25d709c6.001.1,2026-12-25T00:23:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b18ec0e8ecbd5d44fc5dcc764db536df1927effd.001.1,2026-12-24T22:27:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b8309558c5a32adf6e12d333c19e309891573e90.001.1,2026-12-24T19:48:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.ba2ab554087a81a6a1335ff9f85f791ab778408f.001.1,2026-12-24T18:18:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.faf41c2046d6d6be0865532bda715c67691165e5.001.1,2026-12-24T15:44:00-05:00"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 6:45 AM EST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 6:45 AM EST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current Flash Flood Warning events",
+    "updated": "2026-12-25T10:14:07+00:00"
+}

@@ -1,0 +1,2368 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b8ab86c31b1170309bde6bb78c4d268a61d4feb4.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -81.97,
+                            32.27
+                        ],
+                        [
+                            -81.95,
+                            32.31
+                        ],
+                        [
+                            -81.63,
+                            32.27
+                        ],
+                        [
+                            -81.55,
+                            32.25
+                        ],
+                        [
+                            -81.5,
+                            32.15
+                        ],
+                        [
+                            -81.52,
+                            32.08
+                        ],
+                        [
+                            -81.59,
+                            31.97
+                        ],
+                        [
+                            -81.78,
+                            31.84
+                        ],
+                        [
+                            -81.94,
+                            31.76
+                        ],
+                        [
+                            -81.95,
+                            31.79
+                        ],
+                        [
+                            -81.98,
+                            31.79
+                        ],
+                        [
+                            -82.02,
+                            31.82
+                        ],
+                        [
+                            -82.04,
+                            31.82
+                        ],
+                        [
+                            -82.11,
+                            31.86
+                        ],
+                        [
+                            -82.11,
+                            31.9
+                        ],
+                        [
+                            -82.12,
+                            31.89
+                        ],
+                        [
+                            -82.13,
+                            31.91
+                        ],
+                        [
+                            -82.23,
+                            31.91
+                        ],
+                        [
+                            -82.18,
+                            32.17
+                        ],
+                        [
+                            -82.23,
+                            32.32
+                        ],
+                        [
+                            -81.97,
+                            32.27
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b8ab86c31b1170309bde6bb78c4d268a61d4feb4.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.b8ab86c31b1170309bde6bb78c4d268a61d4feb4.001.1",
+                "areaDesc": "Bryan, GA; Bulloch, GA; Evans, GA; Liberty, GA; Long, GA; Tattnall, GA",
+                "geocode": {
+                    "SAME": [
+                        "013029",
+                        "013031",
+                        "013109",
+                        "013179",
+                        "013183",
+                        "013267"
+                    ],
+                    "UGC": [
+                        "GAC029",
+                        "GAC031",
+                        "GAC109",
+                        "GAC179",
+                        "GAC183",
+                        "GAC267"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC029",
+                    "https://api.weather.gov/zones/county/GAC031",
+                    "https://api.weather.gov/zones/county/GAC109",
+                    "https://api.weather.gov/zones/county/GAC179",
+                    "https://api.weather.gov/zones/county/GAC183",
+                    "https://api.weather.gov/zones/county/GAC267"
+                ],
+                "references": [],
+                "sent": "2026-12-23T21:08:00-05:00",
+                "effective": "2026-12-23T21:08:00-05:00",
+                "onset": "2026-12-23T21:08:00-05:00",
+                "expires": "2026-12-24T03:00:00-05:00",
+                "ends": "2026-12-24T03:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Charleston SC",
+                "headline": "Flash Flood Warning issued December 23 at 9:08PM EST until December 24 at 3:00AM EST by NWS Charleston SC",
+                "description": "FFWCHS\n\nThe National Weather Service in Charleston has issued a\n\n* Flash Flood Warning for...\nBryan County in southeastern Georgia...\nBulloch County in southeastern Georgia...\nEvans County in southeastern Georgia...\nLiberty County in southeastern Georgia...\nLong County in southeastern Georgia...\nTattnall County in southeastern Georgia...\n\n* Until 300 AM EST.\n\n* At 908 PM EST, emergency management reported thunderstorms\nproducing heavy rain in Tison and Glennville. Between 3 and 5\ninches of rain have fallen. Additional rainfall amounts of 1 to 2\ninches are possible in the warned area. Flash flooding is already\noccurring.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Emergency management reported.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nReidsville, Glennville, Claxton, Pembroke, Lanier, Hagan, Collins,\nCobbtown, Daisy and Bellville.\n\nTattnall County Emergency Management reported water across roadways\nin Tattnall County, mainly the Glennville area. The intersections of\nHighway 121, 169, and 144 in Tison are being closed due to flooding.\nMultiple rounds of heavy rain have impacted this portion of southeast\nGeorgia, with the highest observed amount being 5.33 inches at the\nUGA Weather Network site near Glennville. Additional rounds of\nmoderate to heavy rain will continue to impact this area through the\nearly morning hours and another 1 to 2 inches of rain will be\npossible.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWCHS"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KCHS 240208"
+                    ],
+                    "flashFloodDetection": [
+                        "OBSERVED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KCHS.FF.W.0025.261224T0208Z-261224T0800Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-24T03:00:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8c5fe462cd6537670174ed423f1ee3458b615571.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -82.66,
+                            31.68
+                        ],
+                        [
+                            -82.7,
+                            31.55
+                        ],
+                        [
+                            -82.89,
+                            31.41
+                        ],
+                        [
+                            -83.14,
+                            31.42
+                        ],
+                        [
+                            -83.12,
+                            31.47
+                        ],
+                        [
+                            -83.11,
+                            31.48
+                        ],
+                        [
+                            -83.1,
+                            31.51
+                        ],
+                        [
+                            -83.08,
+                            31.52
+                        ],
+                        [
+                            -83.06,
+                            31.55
+                        ],
+                        [
+                            -83.06,
+                            31.61
+                        ],
+                        [
+                            -83.04,
+                            31.61
+                        ],
+                        [
+                            -83.04,
+                            31.62
+                        ],
+                        [
+                            -83.03,
+                            31.62
+                        ],
+                        [
+                            -83.03,
+                            31.64
+                        ],
+                        [
+                            -83.01,
+                            31.64
+                        ],
+                        [
+                            -83.01,
+                            31.66
+                        ],
+                        [
+                            -83,
+                            31.66
+                        ],
+                        [
+                            -83,
+                            31.67
+                        ],
+                        [
+                            -82.66,
+                            31.68
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8c5fe462cd6537670174ed423f1ee3458b615571.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.8c5fe462cd6537670174ed423f1ee3458b615571.001.1",
+                "areaDesc": "Coffee, GA; Jeff Davis, GA",
+                "geocode": {
+                    "SAME": [
+                        "013069",
+                        "013161"
+                    ],
+                    "UGC": [
+                        "GAC069",
+                        "GAC161"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC069",
+                    "https://api.weather.gov/zones/county/GAC161"
+                ],
+                "references": [],
+                "sent": "2026-12-23T20:54:00-05:00",
+                "effective": "2026-12-23T20:54:00-05:00",
+                "onset": "2026-12-23T20:54:00-05:00",
+                "expires": "2026-12-24T00:00:00-05:00",
+                "ends": "2026-12-24T00:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Jacksonville FL",
+                "headline": "Flash Flood Warning issued December 23 at 8:54PM EST until December 24 at 12:00AM EST by NWS Jacksonville FL",
+                "description": "FFWJAX\n\nThe National Weather Service in Jacksonville has issued a\n\n* Flash Flood Warning for...\nCentral Coffee County in southeastern Georgia...\nSouthwestern Jeff Davis County in southeastern Georgia...\n\n* Until midnight EST.\n\n* At 854 PM EST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 4 and 8 inches of rain\nhave fallen. Additional rainfall amounts of 2 to 4 inches are\npossible in the warned area. Flash flooding is ongoing or expected\nto begin shortly.\n\nHAZARD...Life threatening flash flooding. Thunderstorms producing\nflash flooding.\n\nSOURCE...Radar indicated.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nDouglas, Broxton, Ambrose and West Green.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWJAX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KJAX 240154"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KJAX.FF.W.0062.261224T0154Z-261224T0500Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-24T00:00:00-05:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 12:00 AM EST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 12:00 AM EST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.899fddee6d00cdecd7446118850b515f7072efcf.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -83.15,
+                            31.46
+                        ],
+                        [
+                            -83.11,
+                            31.47
+                        ],
+                        [
+                            -83.06,
+                            31.56
+                        ],
+                        [
+                            -83.06,
+                            31.61
+                        ],
+                        [
+                            -83,
+                            31.66
+                        ],
+                        [
+                            -82.99,
+                            31.79
+                        ],
+                        [
+                            -82.86,
+                            31.78
+                        ],
+                        [
+                            -82.68,
+                            31.92
+                        ],
+                        [
+                            -82.43,
+                            31.97
+                        ],
+                        [
+                            -82.43,
+                            31.84
+                        ],
+                        [
+                            -82.52,
+                            31.84
+                        ],
+                        [
+                            -82.52,
+                            31.75
+                        ],
+                        [
+                            -82.55,
+                            31.75
+                        ],
+                        [
+                            -82.52,
+                            31.74
+                        ],
+                        [
+                            -82.52,
+                            31.67
+                        ],
+                        [
+                            -82.63,
+                            31.67
+                        ],
+                        [
+                            -82.64,
+                            31.56
+                        ],
+                        [
+                            -82.74,
+                            31.53
+                        ],
+                        [
+                            -82.92,
+                            31.42
+                        ],
+                        [
+                            -83.14,
+                            31.42
+                        ],
+                        [
+                            -83.15,
+                            31.46
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.899fddee6d00cdecd7446118850b515f7072efcf.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.899fddee6d00cdecd7446118850b515f7072efcf.001.1",
+                "areaDesc": "Atkinson, GA; Coffee, GA; Jeff Davis, GA",
+                "geocode": {
+                    "SAME": [
+                        "013003",
+                        "013069",
+                        "013161"
+                    ],
+                    "UGC": [
+                        "GAC003",
+                        "GAC069",
+                        "GAC161"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC003",
+                    "https://api.weather.gov/zones/county/GAC069",
+                    "https://api.weather.gov/zones/county/GAC161"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5021c07eb0292a32e818e936166118e887b6b31f.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.5021c07eb0292a32e818e936166118e887b6b31f.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-23T18:25:00-05:00"
+                    }
+                ],
+                "sent": "2026-12-23T20:30:00-05:00",
+                "effective": "2026-12-23T20:30:00-05:00",
+                "onset": "2026-12-23T20:30:00-05:00",
+                "expires": "2026-12-23T21:30:00-05:00",
+                "ends": "2026-12-23T21:30:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Jacksonville FL",
+                "headline": "Flash Flood Warning issued December 23 at 8:30PM EST until December 23 at 9:30PM EST by NWS Jacksonville FL",
+                "description": "At 830 PM EST, Doppler radar indicated thunderstorms producing heavy\nrain across the warned area. Between 3 and 7 inches of rain have\nfallen. Additional rainfall amounts of 2 to 4 inches are possible in\nthe warned area. Flash flooding is ongoing or expected to begin\nshortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\nSome locations that will experience flash flooding include...\nDouglas, Hazlehurst, Broxton, Ambrose, Snipesville, West Green,\nPridgen and Denton.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFSJAX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS72 KJAX 240130"
+                    ],
+                    "NWSheadline": [
+                        "FLASH FLOOD WARNING REMAINS IN EFFECT UNTIL 930 PM EST THIS EVENING FOR NORTHERN ATKINSON, COFFEE AND JEFF DAVIS COUNTIES"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KJAX.FF.W.0060.000000T0000Z-261224T0230Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T21:30:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFS"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.52e60c5c844a0e270213b454c284137ff2a5bbc3.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -82.63,
+                            31.56
+                        ],
+                        [
+                            -82.63,
+                            31.68
+                        ],
+                        [
+                            -82.52,
+                            31.85
+                        ],
+                        [
+                            -82.12,
+                            31.86
+                        ],
+                        [
+                            -82.16,
+                            31.74
+                        ],
+                        [
+                            -82.63,
+                            31.56
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.52e60c5c844a0e270213b454c284137ff2a5bbc3.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.52e60c5c844a0e270213b454c284137ff2a5bbc3.001.1",
+                "areaDesc": "Appling, GA; Bacon, GA; Jeff Davis, GA",
+                "geocode": {
+                    "SAME": [
+                        "013001",
+                        "013005",
+                        "013161"
+                    ],
+                    "UGC": [
+                        "GAC001",
+                        "GAC005",
+                        "GAC161"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC001",
+                    "https://api.weather.gov/zones/county/GAC005",
+                    "https://api.weather.gov/zones/county/GAC161"
+                ],
+                "references": [],
+                "sent": "2026-12-23T20:11:00-05:00",
+                "effective": "2026-12-23T20:11:00-05:00",
+                "onset": "2026-12-23T20:11:00-05:00",
+                "expires": "2026-12-23T23:15:00-05:00",
+                "ends": "2026-12-23T23:15:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Jacksonville FL",
+                "headline": "Flash Flood Warning issued December 23 at 8:11PM EST until December 23 at 11:15PM EST by NWS Jacksonville FL",
+                "description": "FFWJAX\n\nThe National Weather Service in Jacksonville has issued a\n\n* Flash Flood Warning for...\nCentral Appling County in southeastern Georgia...\nNorthwestern Bacon County in southeastern Georgia...\nSoutheastern Jeff Davis County in southeastern Georgia...\n\n* Until 1115 PM EST.\n\n* At 811 PM EST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 3 and 5 inches of rain\nhave fallen. Additional rainfall amounts of 2 to 4 inches are\npossible in the warned area. Flash flooding is ongoing or expected\nto begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nBaxley, Graham, Surrency and Pine Grove.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWJAX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KJAX 240111"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KJAX.FF.W.0061.261224T0111Z-261224T0415Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T23:15:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.54d794760154e46efe1af0b15ec1dbb73c6eaa0f.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -84.26,
+                            30.68
+                        ],
+                        [
+                            -84.24,
+                            30.86
+                        ],
+                        [
+                            -83.72,
+                            31.11
+                        ],
+                        [
+                            -83.53,
+                            31.13
+                        ],
+                        [
+                            -83.1,
+                            31.35
+                        ],
+                        [
+                            -83.08,
+                            31.35
+                        ],
+                        [
+                            -83.06,
+                            31.33
+                        ],
+                        [
+                            -83.06,
+                            31.3
+                        ],
+                        [
+                            -83.03,
+                            31.28
+                        ],
+                        [
+                            -83.05,
+                            31.23
+                        ],
+                        [
+                            -83.05,
+                            31.18
+                        ],
+                        [
+                            -83,
+                            31.18
+                        ],
+                        [
+                            -83.71,
+                            30.66
+                        ],
+                        [
+                            -84.26,
+                            30.68
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.54d794760154e46efe1af0b15ec1dbb73c6eaa0f.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.54d794760154e46efe1af0b15ec1dbb73c6eaa0f.001.1",
+                "areaDesc": "Berrien, GA; Brooks, GA; Colquitt, GA; Cook, GA; Grady, GA; Lanier, GA; Lowndes, GA; Thomas, GA",
+                "geocode": {
+                    "SAME": [
+                        "013019",
+                        "013027",
+                        "013071",
+                        "013075",
+                        "013131",
+                        "013173",
+                        "013185",
+                        "013275"
+                    ],
+                    "UGC": [
+                        "GAC019",
+                        "GAC027",
+                        "GAC071",
+                        "GAC075",
+                        "GAC131",
+                        "GAC173",
+                        "GAC185",
+                        "GAC275"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC019",
+                    "https://api.weather.gov/zones/county/GAC027",
+                    "https://api.weather.gov/zones/county/GAC071",
+                    "https://api.weather.gov/zones/county/GAC075",
+                    "https://api.weather.gov/zones/county/GAC131",
+                    "https://api.weather.gov/zones/county/GAC173",
+                    "https://api.weather.gov/zones/county/GAC185",
+                    "https://api.weather.gov/zones/county/GAC275"
+                ],
+                "references": [],
+                "sent": "2026-12-23T19:41:00-05:00",
+                "effective": "2026-12-23T19:41:00-05:00",
+                "onset": "2026-12-23T19:41:00-05:00",
+                "expires": "2026-12-24T01:15:00-05:00",
+                "ends": "2026-12-24T01:15:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Tallahassee FL",
+                "headline": "Flash Flood Warning issued December 23 at 7:41PM EST until December 24 at 1:15AM EST by NWS Tallahassee FL",
+                "description": "FFWTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Flash Flood Warning for...\nSoutheastern Berrien County in south central Georgia...\nBrooks County in south central Georgia...\nSoutheastern Colquitt County in south central Georgia...\nCook County in south central Georgia...\nNorthwestern Lanier County in south central Georgia...\nNorthwestern Lowndes County in south central Georgia...\nThomas County in south central Georgia...\nSoutheastern Grady County in southwestern Georgia...\n\n* Until 115 AM EST.\n\n* At 741 PM EST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Additional heavy rain will move\ninto the area tonight and flash flooding is ongoing or expected to\nbegin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nQuitman, Adel, Thomasville, Nashville, Cairo, Hahira, Sparks,\nBoston, Ray City, Pavo, Coolidge, Morven, Berlin, Barwick, Cecil,\nHollis, Oaklawn, Barney and Brooks Co A/p.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWTAE"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KTAE 240041"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KTAE.FF.W.0082.261224T0041Z-261224T0615Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-24T01:15:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f279af6116f339a35bcc4da41fc11827b7b77307.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -84.13,
+                            31.91
+                        ],
+                        [
+                            -83.86,
+                            32.18
+                        ],
+                        [
+                            -83.55,
+                            32.16
+                        ],
+                        [
+                            -83.58,
+                            32.12
+                        ],
+                        [
+                            -83.61,
+                            32.12
+                        ],
+                        [
+                            -83.61,
+                            32.07
+                        ],
+                        [
+                            -83.78,
+                            31.8
+                        ],
+                        [
+                            -83.83,
+                            31.81
+                        ],
+                        [
+                            -83.84,
+                            31.83
+                        ],
+                        [
+                            -83.85,
+                            31.82
+                        ],
+                        [
+                            -83.86,
+                            31.84
+                        ],
+                        [
+                            -83.94,
+                            31.85
+                        ],
+                        [
+                            -83.92,
+                            31.91
+                        ],
+                        [
+                            -84.13,
+                            31.91
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f279af6116f339a35bcc4da41fc11827b7b77307.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.f279af6116f339a35bcc4da41fc11827b7b77307.001.1",
+                "areaDesc": "Crisp, GA; Dooly, GA; Pulaski, GA; Sumter, GA",
+                "geocode": {
+                    "SAME": [
+                        "013081",
+                        "013093",
+                        "013235",
+                        "013261"
+                    ],
+                    "UGC": [
+                        "GAC081",
+                        "GAC093",
+                        "GAC235",
+                        "GAC261"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC081",
+                    "https://api.weather.gov/zones/county/GAC093",
+                    "https://api.weather.gov/zones/county/GAC235",
+                    "https://api.weather.gov/zones/county/GAC261"
+                ],
+                "references": [],
+                "sent": "2026-12-23T19:35:00-05:00",
+                "effective": "2026-12-23T19:35:00-05:00",
+                "onset": "2026-12-23T19:35:00-05:00",
+                "expires": "2026-12-24T01:30:00-05:00",
+                "ends": "2026-12-24T01:30:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Peachtree City GA",
+                "headline": "Flash Flood Warning issued December 23 at 7:35PM EST until December 24 at 1:30AM EST by NWS Peachtree City GA",
+                "description": "FFWFFC\n\nThe National Weather Service in Peachtree City has issued a\n\n* Flash Flood Warning for...\nCrisp County in central Georgia...\nSouthern Dooly County in central Georgia...\nSouthwestern Pulaski County in central Georgia...\nSoutheastern Sumter County in west central Georgia...\n\n* Until 130 AM EST.\n\n* At 735 PM EST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 2 and 4 inches of rain\nhave fallen. Additional rainfall amounts of 1 to 2 inches are\npossible in the warned area. Flash flooding is ongoing or expected\nto begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nCordele, Vienna, Leslie, Lilly, De Soto, Desoto, Cobb, Richwood,\nGeorgia Veterans Memorial St Pk, Raines, Wenona, Drayton, Tremont,\nFort Early and Tippettville.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWFFC"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KFFC 240035"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KFFC.FF.W.0091.261224T0035Z-261224T0630Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-24T01:30:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.36211f766c30c1f6f16fe41c000c0b15cf2f161b.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -83.52,
+                            31.12
+                        ],
+                        [
+                            -83.68,
+                            31.11
+                        ],
+                        [
+                            -83.54,
+                            31.3
+                        ],
+                        [
+                            -83.4,
+                            31.44
+                        ],
+                        [
+                            -83.42,
+                            31.55
+                        ],
+                        [
+                            -83.18,
+                            31.65
+                        ],
+                        [
+                            -83.17,
+                            31.68
+                        ],
+                        [
+                            -83,
+                            31.67
+                        ],
+                        [
+                            -83.01,
+                            31.66
+                        ],
+                        [
+                            -83.01,
+                            31.64
+                        ],
+                        [
+                            -83.03,
+                            31.64
+                        ],
+                        [
+                            -83.06,
+                            31.61
+                        ],
+                        [
+                            -83.06,
+                            31.56
+                        ],
+                        [
+                            -83.08,
+                            31.52
+                        ],
+                        [
+                            -83.11,
+                            31.48
+                        ],
+                        [
+                            -83.15,
+                            31.46
+                        ],
+                        [
+                            -83.14,
+                            31.43
+                        ],
+                        [
+                            -83.14,
+                            31.4
+                        ],
+                        [
+                            -83.12,
+                            31.39
+                        ],
+                        [
+                            -83.09,
+                            31.35
+                        ],
+                        [
+                            -83.52,
+                            31.12
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.36211f766c30c1f6f16fe41c000c0b15cf2f161b.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.36211f766c30c1f6f16fe41c000c0b15cf2f161b.001.1",
+                "areaDesc": "Berrien, GA; Colquitt, GA; Cook, GA; Irwin, GA; Tift, GA",
+                "geocode": {
+                    "SAME": [
+                        "013019",
+                        "013071",
+                        "013075",
+                        "013155",
+                        "013277"
+                    ],
+                    "UGC": [
+                        "GAC019",
+                        "GAC071",
+                        "GAC075",
+                        "GAC155",
+                        "GAC277"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC019",
+                    "https://api.weather.gov/zones/county/GAC071",
+                    "https://api.weather.gov/zones/county/GAC075",
+                    "https://api.weather.gov/zones/county/GAC155",
+                    "https://api.weather.gov/zones/county/GAC277"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d849688b53491c8f6473f23e575bc0405e07b593.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.d849688b53491c8f6473f23e575bc0405e07b593.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-23T17:22:00-05:00"
+                    }
+                ],
+                "sent": "2026-12-23T19:13:00-05:00",
+                "effective": "2026-12-23T19:13:00-05:00",
+                "onset": "2026-12-23T19:13:00-05:00",
+                "expires": "2026-12-24T01:15:00-05:00",
+                "ends": "2026-12-24T01:15:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Tallahassee FL",
+                "headline": "Flash Flood Warning issued December 23 at 7:13PM EST until December 24 at 1:15AM EST by NWS Tallahassee FL",
+                "description": "FFWTAE\n\nThe National Weather Service in Tallahassee has extended the\n\n* Flash Flood Warning for...\nNorthern Berrien County in south central Georgia...\nEast Central Colquitt County in south central Georgia...\nCentral Cook County in south central Georgia...\nSouthern Irwin County in south central Georgia...\nEastern Tift County in south central Georgia...\n\n* Until 115 AM EST Thursday.\n\n* At 713 PM EST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Flash flooding is ongoing or\nexpected to begin shortly.\n\nHAZARD...Life threatening flash flooding. Thunderstorms producing\nflash flooding.\n\nSOURCE...Radar indicated.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nOcilla, Sparks, Enigma, Lenox, Alapaha, Ellenton, Brookfield,\nGladys, Glory, Eldorado, Staunton, Wagon Wheel, Laconte,\nBarneyville, Flat Ford, Reed Bingham State Park, Osierfield and\nWray.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWTAE"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KTAE 240013"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KTAE.FF.W.0077.000000T0000Z-261224T0615Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-24T01:15:00-05:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 1:15 AM EST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 1:15 AM EST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f5e581a889a016f45f0e08ba2ec97ea04599f86c.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -84.51,
+                            31.08
+                        ],
+                        [
+                            -84.5,
+                            31.13
+                        ],
+                        [
+                            -84.43,
+                            31.19
+                        ],
+                        [
+                            -84.41,
+                            31.19
+                        ],
+                        [
+                            -84.41,
+                            31.21
+                        ],
+                        [
+                            -84.37,
+                            31.24
+                        ],
+                        [
+                            -84.32,
+                            31.31
+                        ],
+                        [
+                            -84.2,
+                            31.34
+                        ],
+                        [
+                            -83.88,
+                            31.49
+                        ],
+                        [
+                            -83.42,
+                            31.54
+                        ],
+                        [
+                            -83.4,
+                            31.44
+                        ],
+                        [
+                            -83.54,
+                            31.3
+                        ],
+                        [
+                            -83.67,
+                            31.11
+                        ],
+                        [
+                            -84.22,
+                            30.85
+                        ],
+                        [
+                            -84.64,
+                            30.95
+                        ],
+                        [
+                            -84.58,
+                            31.08
+                        ],
+                        [
+                            -84.51,
+                            31.08
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f5e581a889a016f45f0e08ba2ec97ea04599f86c.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.f5e581a889a016f45f0e08ba2ec97ea04599f86c.001.1",
+                "areaDesc": "Colquitt, GA; Decatur, GA; Grady, GA; Mitchell, GA; Thomas, GA; Tift, GA; Worth, GA",
+                "geocode": {
+                    "SAME": [
+                        "013071",
+                        "013087",
+                        "013131",
+                        "013205",
+                        "013275",
+                        "013277",
+                        "013321"
+                    ],
+                    "UGC": [
+                        "GAC071",
+                        "GAC087",
+                        "GAC131",
+                        "GAC205",
+                        "GAC275",
+                        "GAC277",
+                        "GAC321"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC071",
+                    "https://api.weather.gov/zones/county/GAC087",
+                    "https://api.weather.gov/zones/county/GAC131",
+                    "https://api.weather.gov/zones/county/GAC205",
+                    "https://api.weather.gov/zones/county/GAC275",
+                    "https://api.weather.gov/zones/county/GAC277",
+                    "https://api.weather.gov/zones/county/GAC321"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.351af24b4c497a8ac3cc14e28cebe632700e104d.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.351af24b4c497a8ac3cc14e28cebe632700e104d.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-23T15:42:00-05:00"
+                    }
+                ],
+                "sent": "2026-12-23T19:11:00-05:00",
+                "effective": "2026-12-23T19:11:00-05:00",
+                "onset": "2026-12-23T19:11:00-05:00",
+                "expires": "2026-12-24T01:15:00-05:00",
+                "ends": "2026-12-24T01:15:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Tallahassee FL",
+                "headline": "Flash Flood Warning issued December 23 at 7:11PM EST until December 24 at 1:15AM EST by NWS Tallahassee FL",
+                "description": "FFWTAE\n\nThe National Weather Service in Tallahassee has extended the\n\n* Flash Flood Warning for...\nColquitt County in south central Georgia...\nNorthwestern Thomas County in south central Georgia...\nTift County in south central Georgia...\nSouthern Worth County in south central Georgia...\nNortheastern Decatur County in southwestern Georgia...\nNorthern Grady County in southwestern Georgia...\nMitchell County in southwestern Georgia...\n\n* Until 115 AM EST Thursday.\n\n* At 711 PM EST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Flash flooding is already\noccurring.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nPelham, Camilla, Moultrie, Cairo, Tifton, Omega, Norman Park,\nDoerun, Ty Ty, Ochlocknee, Coolidge, Whigham, Riverside,\nPhillipsburg, Unionville, Schley, Funston, Sale City and Laney.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWTAE"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KTAE 240011"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KTAE.FF.W.0073.000000T0000Z-261224T0615Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-24T01:15:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.36dd499b8829f95d2504bb93c5fbe7cd44c19642.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -84.16,
+                            31.91
+                        ],
+                        [
+                            -83.92,
+                            31.91
+                        ],
+                        [
+                            -83.94,
+                            31.85
+                        ],
+                        [
+                            -83.86,
+                            31.84
+                        ],
+                        [
+                            -83.85,
+                            31.82
+                        ],
+                        [
+                            -83.8,
+                            31.8
+                        ],
+                        [
+                            -83.61,
+                            31.8
+                        ],
+                        [
+                            -83.61,
+                            31.85
+                        ],
+                        [
+                            -83.18,
+                            31.85
+                        ],
+                        [
+                            -83.13,
+                            31.81
+                        ],
+                        [
+                            -83.11,
+                            31.82
+                        ],
+                        [
+                            -83.03,
+                            31.78
+                        ],
+                        [
+                            -83,
+                            31.78
+                        ],
+                        [
+                            -83,
+                            31.66
+                        ],
+                        [
+                            -83.03,
+                            31.62
+                        ],
+                        [
+                            -83.16,
+                            31.63
+                        ],
+                        [
+                            -83.43,
+                            31.52
+                        ],
+                        [
+                            -83.86,
+                            31.47
+                        ],
+                        [
+                            -84.15,
+                            31.34
+                        ],
+                        [
+                            -84.16,
+                            31.91
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.36dd499b8829f95d2504bb93c5fbe7cd44c19642.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.36dd499b8829f95d2504bb93c5fbe7cd44c19642.001.1",
+                "areaDesc": "Ben Hill, GA; Dougherty, GA; Irwin, GA; Lee, GA; Mitchell, GA; Tift, GA; Turner, GA; Worth, GA",
+                "geocode": {
+                    "SAME": [
+                        "013017",
+                        "013095",
+                        "013155",
+                        "013177",
+                        "013205",
+                        "013277",
+                        "013287",
+                        "013321"
+                    ],
+                    "UGC": [
+                        "GAC017",
+                        "GAC095",
+                        "GAC155",
+                        "GAC177",
+                        "GAC205",
+                        "GAC277",
+                        "GAC287",
+                        "GAC321"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC017",
+                    "https://api.weather.gov/zones/county/GAC095",
+                    "https://api.weather.gov/zones/county/GAC155",
+                    "https://api.weather.gov/zones/county/GAC177",
+                    "https://api.weather.gov/zones/county/GAC205",
+                    "https://api.weather.gov/zones/county/GAC277",
+                    "https://api.weather.gov/zones/county/GAC287",
+                    "https://api.weather.gov/zones/county/GAC321"
+                ],
+                "references": [],
+                "sent": "2026-12-23T19:09:00-05:00",
+                "effective": "2026-12-23T19:09:00-05:00",
+                "onset": "2026-12-23T19:09:00-05:00",
+                "expires": "2026-12-24T01:15:00-05:00",
+                "ends": "2026-12-24T01:15:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Tallahassee FL",
+                "headline": "Flash Flood Warning issued December 23 at 7:09PM EST until December 24 at 1:15AM EST by NWS Tallahassee FL",
+                "description": "FFWTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Flash Flood Warning for...\nBen Hill County in south central Georgia...\nNorthwestern Irwin County in south central Georgia...\nNorthern Tift County in south central Georgia...\nTurner County in south central Georgia...\nWorth County in south central Georgia...\nEastern Dougherty County in southwestern Georgia...\nEastern Lee County in southwestern Georgia...\nNortheastern Mitchell County in southwestern Georgia...\n\n* Until 115 AM EST Thursday.\n\n* At 709 PM EST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Flash flooding is ongoing or\nexpected to begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nAshburn, Sylvester, Fitzgerald, Ocilla, Putney, Albany, Leesburg,\nPoulan, Mystic, Marine Corps Logistics Base, Turner City, East\nAlbany, Worth, Terrell, Sycamore, Sumner, Warwick, Rebecca and\nTurner Co Airport.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWTAE"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KTAE 240009"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KTAE.FF.W.0081.261224T0009Z-261224T0615Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-24T01:15:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.49ab43f403dd9c394437832df575d0d9420f9a17.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -81.11,
+                            32.2
+                        ],
+                        [
+                            -81.13,
+                            32.17
+                        ],
+                        [
+                            -81.11,
+                            32.11
+                        ],
+                        [
+                            -81.05,
+                            32.09
+                        ],
+                        [
+                            -81,
+                            32.1
+                        ],
+                        [
+                            -80.92,
+                            32.04
+                        ],
+                        [
+                            -80.98,
+                            31.96
+                        ],
+                        [
+                            -81.16,
+                            31.87
+                        ],
+                        [
+                            -81.17,
+                            31.9
+                        ],
+                        [
+                            -81.22,
+                            31.89
+                        ],
+                        [
+                            -81.22,
+                            31.91
+                        ],
+                        [
+                            -81.24,
+                            31.89
+                        ],
+                        [
+                            -81.24,
+                            31.91
+                        ],
+                        [
+                            -81.26,
+                            31.91
+                        ],
+                        [
+                            -81.31,
+                            32
+                        ],
+                        [
+                            -81.37,
+                            32.05
+                        ],
+                        [
+                            -81.39,
+                            32.1
+                        ],
+                        [
+                            -81.2,
+                            32.24
+                        ],
+                        [
+                            -81.14,
+                            32.23
+                        ],
+                        [
+                            -81.15,
+                            32.22
+                        ],
+                        [
+                            -81.11,
+                            32.2
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.49ab43f403dd9c394437832df575d0d9420f9a17.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.49ab43f403dd9c394437832df575d0d9420f9a17.001.1",
+                "areaDesc": "Chatham, GA",
+                "geocode": {
+                    "SAME": [
+                        "013051"
+                    ],
+                    "UGC": [
+                        "GAC051"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC051"
+                ],
+                "references": [],
+                "sent": "2026-12-23T19:04:00-05:00",
+                "effective": "2026-12-23T19:04:00-05:00",
+                "onset": "2026-12-23T19:04:00-05:00",
+                "expires": "2026-12-24T01:00:00-05:00",
+                "ends": "2026-12-24T01:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Charleston SC",
+                "headline": "Flash Flood Warning issued December 23 at 7:04PM EST until December 24 at 1:00AM EST by NWS Charleston SC",
+                "description": "FFWCHS\n\nThe National Weather Service in Charleston has issued a\n\n* Flash Flood Warning for...\nChatham County in southeastern Georgia...\n\n* Until 100 AM EST.\n\n* At 704 PM EST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Flash flooding is ongoing or\nexpected to begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nPooler, Richmond Hill, Hunter Army Airfield, Downtown Savannah,\nWindsor Forest, I-16/I-95 Interchange, Midtown Savannah, Hutchinson\nIsland, Savannah International Airport and Coffee Bluff.\n\nA band of heavy rain is starting to move into Chatham County and will\nproduce a period of heavy rainfall as it tracks to the east. Much of\nChatham County has already received 1 to 2 inches of rain over the\nlast 6 to 12 hours and an additional 1 to 2 inches of rain will be\npossible through 9 PM. Locations around Bloomingdale, Pooler, and\nSavannah will be the greatest risk of seeing flash flooding including\nimpassable roadways.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nReport flooding directly to the Charleston National Weather Service\nat 1-888-383-2024 or email your reports to nws.charlestonsc@noaa.gov.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWCHS"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KCHS 240004"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KCHS.FF.W.0024.261224T0004Z-261224T0600Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-24T01:00:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9070af15e7b7dc7c94fa910ebd50670d5ce39df7.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -85.55,
+                            31.2
+                        ],
+                        [
+                            -85.5,
+                            31.25
+                        ],
+                        [
+                            -85.49,
+                            31.25
+                        ],
+                        [
+                            -85.49,
+                            31.26
+                        ],
+                        [
+                            -85.45,
+                            31.29
+                        ],
+                        [
+                            -85.42,
+                            31.29
+                        ],
+                        [
+                            -85.42,
+                            31.32
+                        ],
+                        [
+                            -85.39,
+                            31.34
+                        ],
+                        [
+                            -85.06,
+                            31.44
+                        ],
+                        [
+                            -85.09,
+                            31.29
+                        ],
+                        [
+                            -85.11,
+                            31.26
+                        ],
+                        [
+                            -85.1,
+                            31.25
+                        ],
+                        [
+                            -85.09,
+                            31.22
+                        ],
+                        [
+                            -85.11,
+                            31.19
+                        ],
+                        [
+                            -85.49,
+                            31.18
+                        ],
+                        [
+                            -85.49,
+                            31.2
+                        ],
+                        [
+                            -85.55,
+                            31.2
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9070af15e7b7dc7c94fa910ebd50670d5ce39df7.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.9070af15e7b7dc7c94fa910ebd50670d5ce39df7.001.1",
+                "areaDesc": "Henry, AL; Houston, AL; Early, GA",
+                "geocode": {
+                    "SAME": [
+                        "001067",
+                        "001069",
+                        "013099"
+                    ],
+                    "UGC": [
+                        "ALC067",
+                        "ALC069",
+                        "GAC099"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/ALC067",
+                    "https://api.weather.gov/zones/county/ALC069",
+                    "https://api.weather.gov/zones/county/GAC099"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f7eacd726f56a16ad2338be6347bc9a4854a74fb.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.f7eacd726f56a16ad2338be6347bc9a4854a74fb.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-23T16:10:00-05:00"
+                    }
+                ],
+                "sent": "2026-12-23T18:59:00-05:00",
+                "effective": "2026-12-23T18:59:00-05:00",
+                "onset": "2026-12-23T18:59:00-05:00",
+                "expires": "2026-12-23T23:15:00-05:00",
+                "ends": "2026-12-23T23:15:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Tallahassee FL",
+                "headline": "Flash Flood Warning issued December 23 at 6:59PM EST until December 23 at 11:15PM EST by NWS Tallahassee FL",
+                "description": "FFWTAE\n\nThe National Weather Service in Tallahassee has extended the\n\n* Flash Flood Warning for...\nSouthern Henry County in southeastern Alabama...\nNortheastern Houston County in southeastern Alabama...\nWest Central Early County in southwestern Georgia...\n\n* Until 1115 PM EST /1015 PM CST/.\n\n* At 659 PM EST /559 PM CST/, emergency management reported\nthunderstorms producing heavy rain across the warned area. Between\n6 and 10 inches of rain have fallen. Additional rainfall amounts of\n1 to 3 inches are possible in the warned area. Flash flooding is\nalready occurring.\n\nHAZARD...Life threatening flash flooding. Thunderstorms producing\nflash flooding.\n\nSOURCE...Emergency management reported.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nHeadland, Dothan, Taylor, Kinsey, Ashford, Cowarts, Webb, Columbia,\nAvon, Haleburg, Pleasant Plains, Pearce, Barber, Enon, Sigma,\nSmyrna, Grandberry Crossroads, Headland Municipal A/P and Farley\nNuclear Plant.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nStay away or be swept away. River banks and culverts can become\nunstable and unsafe.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWTAE"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KTAE 232359"
+                    ],
+                    "flashFloodDetection": [
+                        "OBSERVED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KTAE.FF.W.0075.000000T0000Z-261224T0415Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T23:15:00-05:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 11:15 PM EST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 11:15 PM EST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d39cc6cd74c4ed3fbc81ee79027838bd4bd79544.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -85.5,
+                            31.2
+                        ],
+                        [
+                            -85.46,
+                            31.26
+                        ],
+                        [
+                            -85.35,
+                            31.28
+                        ],
+                        [
+                            -85.11,
+                            31.19
+                        ],
+                        [
+                            -85.1,
+                            31.18
+                        ],
+                        [
+                            -85.1,
+                            31.17
+                        ],
+                        [
+                            -85.08,
+                            31.16
+                        ],
+                        [
+                            -85.05,
+                            31.12
+                        ],
+                        [
+                            -85.04,
+                            31.11
+                        ],
+                        [
+                            -85.03,
+                            31.07
+                        ],
+                        [
+                            -85.01,
+                            31.05
+                        ],
+                        [
+                            -85,
+                            31
+                        ],
+                        [
+                            -85.49,
+                            31
+                        ],
+                        [
+                            -85.49,
+                            31.2
+                        ],
+                        [
+                            -85.5,
+                            31.2
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d39cc6cd74c4ed3fbc81ee79027838bd4bd79544.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.d39cc6cd74c4ed3fbc81ee79027838bd4bd79544.001.1",
+                "areaDesc": "Houston, AL",
+                "geocode": {
+                    "SAME": [
+                        "001069"
+                    ],
+                    "UGC": [
+                        "ALC069"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/ALC069"
+                ],
+                "references": [],
+                "sent": "2026-12-23T18:52:00-05:00",
+                "effective": "2026-12-23T18:52:00-05:00",
+                "onset": "2026-12-23T18:52:00-05:00",
+                "expires": "2026-12-23T21:45:00-05:00",
+                "ends": "2026-12-23T21:45:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Tallahassee FL",
+                "headline": "Flash Flood Warning issued December 23 at 6:52PM EST until December 23 at 9:45PM EST by NWS Tallahassee FL",
+                "description": "FFWTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Flash Flood Warning for...\nHouston County in southeastern Alabama...\n\n* Until 845 PM CST.\n\n* At 552 PM CST, Emergency management reported widespread flash\nflooding across the warned area. Between 10 and 13 inches of rain\nhave fallen. Additional rainfall amounts of 2 to 4 inches are\npossible in the warned area. Flash flooding is already occurring.\nAll county roads are closed for widespread road washouts and\nnumerous structures flooded. STAY WHERE YOU ARE.\n\nFLASH FLOOD EMERGENCY for Dothan and southern Houston County . This\nis a PARTICULARLY DANGEROUS SITUATION. SEEK HIGHER GROUND NOW!\n\nHAZARD...Life threatening flash flooding. Thunderstorms producing\nflash flooding.\n\nSOURCE...Emergency management reported.\n\nIMPACT...This is a PARTICULARLY DANGEROUS SITUATION. SEEK HIGHER\nGROUND NOW! Life threatening flash flooding of low water\ncrossings, small creeks and streams, urban areas,\nhighways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nCottonwood, Dothan, Taylor, Ashford, Cowarts, Webb, Kinsey,\nRehobeth, Avon, Madrid, Gordon, Memphis, Lovetown, Wilson Mill,\nSealy Springs, Keytons, Enon, Ardilla, Hodgesville and Pansey.",
+                "instruction": "Move to higher ground now! This is an extremely dangerous and\nlife-threatening situation. Do not attempt to travel unless you are\nfleeing an area subject to flooding or under an evacuation order.\n\nTurn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nStay away or be swept away. River banks and culverts can become\nunstable and unsafe.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWTAE"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KTAE 232352"
+                    ],
+                    "NWSheadline": [
+                        "FLASH FLOOD EMERGENCY FOR DOTHAN AND SOUTHERN HOUSTON COUNTY"
+                    ],
+                    "flashFloodDetection": [
+                        "OBSERVED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CATASTROPHIC"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KTAE.FF.W.0080.261223T2352Z-261224T0245Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T21:45:00-05:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD EMERGENCY this area til 9:45 PM EST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD EMERGENCY is in effect for this area until 9:45 PM EST. This is an extremely dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7fd2bedcd44f20aedfba5d63d539c32460a72b28.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -86.19,
+                            31.22
+                        ],
+                        [
+                            -85.57,
+                            31.58
+                        ],
+                        [
+                            -85.31,
+                            31.36
+                        ],
+                        [
+                            -85.41,
+                            31.32
+                        ],
+                        [
+                            -85.41,
+                            31.29
+                        ],
+                        [
+                            -85.45,
+                            31.28
+                        ],
+                        [
+                            -85.53,
+                            31.21
+                        ],
+                        [
+                            -86.02,
+                            30.99
+                        ],
+                        [
+                            -86.08,
+                            30.99
+                        ],
+                        [
+                            -86.19,
+                            31
+                        ],
+                        [
+                            -86.19,
+                            31.22
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7fd2bedcd44f20aedfba5d63d539c32460a72b28.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.7fd2bedcd44f20aedfba5d63d539c32460a72b28.001.1",
+                "areaDesc": "Coffee, AL; Dale, AL; Geneva, AL; Henry, AL; Houston, AL",
+                "geocode": {
+                    "SAME": [
+                        "001031",
+                        "001045",
+                        "001061",
+                        "001067",
+                        "001069"
+                    ],
+                    "UGC": [
+                        "ALC031",
+                        "ALC045",
+                        "ALC061",
+                        "ALC067",
+                        "ALC069"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/ALC031",
+                    "https://api.weather.gov/zones/county/ALC045",
+                    "https://api.weather.gov/zones/county/ALC061",
+                    "https://api.weather.gov/zones/county/ALC067",
+                    "https://api.weather.gov/zones/county/ALC069"
+                ],
+                "references": [],
+                "sent": "2026-12-23T18:37:00-05:00",
+                "effective": "2026-12-23T18:37:00-05:00",
+                "onset": "2026-12-23T18:37:00-05:00",
+                "expires": "2026-12-23T23:30:00-05:00",
+                "ends": "2026-12-23T23:30:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Tallahassee FL",
+                "headline": "Flash Flood Warning issued December 23 at 6:37PM EST until December 23 at 11:30PM EST by NWS Tallahassee FL",
+                "description": "FFWTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Flash Flood Warning for...\nSouthern Coffee County in southeastern Alabama...\nDale County in southeastern Alabama...\nWestern Geneva County in southeastern Alabama...\nSouthwestern Henry County in southeastern Alabama...\nNorthwestern Houston County in southeastern Alabama...\n\n* Until 1030 PM CST.\n\n* At 537 PM CST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 6 and 9 inches of rain\nhave fallen. Additional rainfall amounts of 1 to 3 inches are\npossible in the warned area. Flash flooding is ongoing or expected\nto begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nDaleville, Enterprise, Fort Rucker, Ozark, Headland, Midland City,\nLevel Plains, Samson, Newton, New Brockton, Pinckard, Clayhatchee,\nGrimes, Kinston, Napier Field, Coffee Springs, Keyton and\nCoppinville.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWTAE"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KTAE 232337"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KTAE.FF.W.0079.261223T2337Z-261224T0430Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T23:30:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.49f9ce2401815a3ed2c0fe0dfb2005d43360682c.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -85.04,
+                            31.52
+                        ],
+                        [
+                            -84.84,
+                            31.66
+                        ],
+                        [
+                            -84.52,
+                            31.92
+                        ],
+                        [
+                            -84.45,
+                            31.92
+                        ],
+                        [
+                            -84.44,
+                            31.96
+                        ],
+                        [
+                            -84.34,
+                            31.87
+                        ],
+                        [
+                            -84.34,
+                            31.92
+                        ],
+                        [
+                            -84.14,
+                            31.91
+                        ],
+                        [
+                            -84.14,
+                            31.37
+                        ],
+                        [
+                            -84.29,
+                            31.31
+                        ],
+                        [
+                            -84.64,
+                            31.32
+                        ],
+                        [
+                            -84.65,
+                            31.43
+                        ],
+                        [
+                            -84.8,
+                            31.44
+                        ],
+                        [
+                            -84.81,
+                            31.49
+                        ],
+                        [
+                            -85.03,
+                            31.49
+                        ],
+                        [
+                            -85.04,
+                            31.52
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.49f9ce2401815a3ed2c0fe0dfb2005d43360682c.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.49f9ce2401815a3ed2c0fe0dfb2005d43360682c.001.1",
+                "areaDesc": "Baker, GA; Calhoun, GA; Clay, GA; Dougherty, GA; Early, GA; Lee, GA; Mitchell, GA; Randolph, GA; Terrell, GA",
+                "geocode": {
+                    "SAME": [
+                        "013007",
+                        "013037",
+                        "013061",
+                        "013095",
+                        "013099",
+                        "013177",
+                        "013205",
+                        "013243",
+                        "013273"
+                    ],
+                    "UGC": [
+                        "GAC007",
+                        "GAC037",
+                        "GAC061",
+                        "GAC095",
+                        "GAC099",
+                        "GAC177",
+                        "GAC205",
+                        "GAC243",
+                        "GAC273"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/GAC007",
+                    "https://api.weather.gov/zones/county/GAC037",
+                    "https://api.weather.gov/zones/county/GAC061",
+                    "https://api.weather.gov/zones/county/GAC095",
+                    "https://api.weather.gov/zones/county/GAC099",
+                    "https://api.weather.gov/zones/county/GAC177",
+                    "https://api.weather.gov/zones/county/GAC205",
+                    "https://api.weather.gov/zones/county/GAC243",
+                    "https://api.weather.gov/zones/county/GAC273"
+                ],
+                "references": [],
+                "sent": "2026-12-23T18:31:00-05:00",
+                "effective": "2026-12-23T18:31:00-05:00",
+                "onset": "2026-12-23T18:31:00-05:00",
+                "expires": "2026-12-23T22:30:00-05:00",
+                "ends": "2026-12-23T22:30:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Tallahassee FL",
+                "headline": "Flash Flood Warning issued December 23 at 6:31PM EST until December 23 at 10:30PM EST by NWS Tallahassee FL",
+                "description": "FFWTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Flash Flood Warning for...\nBaker County in southwestern Georgia...\nCalhoun County in southwestern Georgia...\nSoutheastern Clay County in southwestern Georgia...\nDougherty County in southwestern Georgia...\nNortheastern Early County in southwestern Georgia...\nWestern Lee County in southwestern Georgia...\nNorth Central Mitchell County in southwestern Georgia...\nSoutheastern Randolph County in southwestern Georgia...\nTerrell County in southwestern Georgia...\n\n* Until 1030 PM EST.\n\n* At 631 PM EST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 2 and 4 inches of rain\nhave fallen. Additional rainfall amounts of 1 to 3 inches are\npossible in the warned area. Flash flooding is ongoing or expected\nto begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nNewton, Morgan, Dawson, Albany, Leesburg, Edison, Arlington,\nShellman, Baconton, Leary, Smithville, Walker, Sasser, Bronwood,\nParrott, Bellville, Bluffton, Clarks Mill and Cordrays Mill.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWTAE"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KTAE 232331"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KTAE.FF.W.0078.261223T2331Z-261224T0330Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T22:30:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current Flash Flood Warning events",
+    "updated": "2026-12-24T02:21:38+00:00"
+}

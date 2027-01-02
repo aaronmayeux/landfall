@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","id":1,"geometry":{"type":"Point","coordinates":[-43.278220357783141,26.143280807963038]},"properties":{"objectid":1,"basin":"Atlantic","prob2day":"0%","risk2day":"nearZero","prob7day":"0%","risk7day":"nearZero","idp_source":"gtwo_points_202612281504","idp_filedate":1798470462000,"idp_ingestdate":1798470480000}}]}

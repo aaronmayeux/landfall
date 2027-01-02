@@ -1,0 +1,1912 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.93aa4dc9a4329b4d8276e0164b576b37050d550a.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -87.32,
+                            30.92
+                        ],
+                        [
+                            -87.3,
+                            30.86
+                        ],
+                        [
+                            -87.31,
+                            30.85
+                        ],
+                        [
+                            -87.29,
+                            30.81
+                        ],
+                        [
+                            -87.31,
+                            30.79
+                        ],
+                        [
+                            -87.31,
+                            30.74
+                        ],
+                        [
+                            -87.3,
+                            30.72
+                        ],
+                        [
+                            -87.27,
+                            30.71
+                        ],
+                        [
+                            -87.26,
+                            30.65
+                        ],
+                        [
+                            -87.24,
+                            30.62
+                        ],
+                        [
+                            -87.26,
+                            30.63
+                        ],
+                        [
+                            -87.26,
+                            30.61
+                        ],
+                        [
+                            -87.24,
+                            30.61
+                        ],
+                        [
+                            -87.21,
+                            30.56
+                        ],
+                        [
+                            -87.81,
+                            30.42
+                        ],
+                        [
+                            -87.75,
+                            30.49
+                        ],
+                        [
+                            -87.66,
+                            30.68
+                        ],
+                        [
+                            -87.72,
+                            30.83
+                        ],
+                        [
+                            -87.32,
+                            30.92
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.93aa4dc9a4329b4d8276e0164b576b37050d550a.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.93aa4dc9a4329b4d8276e0164b576b37050d550a.001.1",
+                "areaDesc": "Baldwin, AL; Escambia, FL; Santa Rosa, FL",
+                "geocode": {
+                    "SAME": [
+                        "001003",
+                        "012033",
+                        "012113"
+                    ],
+                    "UGC": [
+                        "ALC003",
+                        "FLC033",
+                        "FLC113"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/ALC003",
+                    "https://api.weather.gov/zones/county/FLC033",
+                    "https://api.weather.gov/zones/county/FLC113"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.92f4e1f29e3af57e249aabae5f60b0fedb707b01.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.92f4e1f29e3af57e249aabae5f60b0fedb707b01.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-23T08:29:00-06:00"
+                    }
+                ],
+                "sent": "2026-12-23T09:40:00-06:00",
+                "effective": "2026-12-23T09:40:00-06:00",
+                "onset": "2026-12-23T09:40:00-06:00",
+                "expires": "2026-12-23T09:50:00-06:00",
+                "ends": "2026-12-23T09:45:00-06:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Mobile AL",
+                "headline": "Flash Flood Warning issued December 23 at 9:40AM CST until December 23 at 9:45AM CST by NWS Mobile AL",
+                "description": "The heavy rain has ended. Flooding is no longer expected to pose a\nthreat. Please continue to heed remaining road closures.\n\nA Flood Watch remains in effect until 1200 AM CST Thursday for\nportions of Alabama and northwest Florida.",
+                "instruction": null,
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFSMOB"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS74 KMOB 231540"
+                    ],
+                    "NWSheadline": [
+                        "FLASH FLOOD WARNING WILL EXPIRE AT 945 AM CST THIS MORNING FOR SOUTHEASTERN BALDWIN, NORTHWESTERN ESCAMBIA AND WEST CENTRAL SANTA ROSA COUNTIES"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXP.KMOB.FF.W.0065.000000T0000Z-261223T1545Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T09:45:00-06:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.82c93c9bae72d379085bc01ce3ad3878a41c2293.001.1,2026-12-23T02:40:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFS"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f82f7f06db3a969b0bd832271bec942a85156bfa.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -84.95,
+                            30.9
+                        ],
+                        [
+                            -84.38,
+                            30.99
+                        ],
+                        [
+                            -84.38,
+                            30.79
+                        ],
+                        [
+                            -84.55,
+                            30.7
+                        ],
+                        [
+                            -84.89,
+                            30.61
+                        ],
+                        [
+                            -84.9,
+                            30.63
+                        ],
+                        [
+                            -84.86,
+                            30.7
+                        ],
+                        [
+                            -84.92,
+                            30.78
+                        ],
+                        [
+                            -84.93,
+                            30.84
+                        ],
+                        [
+                            -84.94,
+                            30.87
+                        ],
+                        [
+                            -84.93,
+                            30.88
+                        ],
+                        [
+                            -84.95,
+                            30.9
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f82f7f06db3a969b0bd832271bec942a85156bfa.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.f82f7f06db3a969b0bd832271bec942a85156bfa.001.1",
+                "areaDesc": "Gadsden, FL; Decatur, GA; Seminole, GA",
+                "geocode": {
+                    "SAME": [
+                        "012039",
+                        "013087",
+                        "013253"
+                    ],
+                    "UGC": [
+                        "FLC039",
+                        "GAC087",
+                        "GAC253"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/FLC039",
+                    "https://api.weather.gov/zones/county/GAC087",
+                    "https://api.weather.gov/zones/county/GAC253"
+                ],
+                "references": [],
+                "sent": "2026-12-23T10:26:00-05:00",
+                "effective": "2026-12-23T10:26:00-05:00",
+                "onset": "2026-12-23T10:26:00-05:00",
+                "expires": "2026-12-23T13:30:00-05:00",
+                "ends": "2026-12-23T13:30:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Tallahassee FL",
+                "headline": "Flash Flood Warning issued December 23 at 10:26AM EST until December 23 at 1:30PM EST by NWS Tallahassee FL",
+                "description": "FFWTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Flash Flood Warning for...\nNorthwestern Gadsden County in Big Bend Florida...\nDecatur County in southwestern Georgia...\nSoutheastern Seminole County in southwestern Georgia...\n\n* Until 130 PM EST.\n\n* At 1026 AM EST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 3 and 4 inches of rain\nhave fallen. Additional rainfall amounts of 2 to 4 inches are\npossible in the warned area. Flash flooding is already occurring.\n\nHAZARD...Life threatening flash flooding. Thunderstorms producing\nflash flooding.\n\nSOURCE...Radar indicated.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nBainbridge, West Bainbridge, Chattahoochee, Attapulgus, Climax,\nFaceville, Recovery, Fowlstown, Hanover, Reynoldsville, Jinks,\nDesser, Rosedale, Seminole State Park, River Junction, Lake\nSeminole, Hardin Heights, Fairchild and Drakes Still.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWTAE"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KTAE 231526"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KTAE.FF.W.0065.261223T1526Z-261223T1830Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T13:30:00-05:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 1:30 PM EST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 1:30 PM EST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a1bc6ec05633276f8fae5b88624d809ceb032f7e.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -87.31,
+                            30.79
+                        ],
+                        [
+                            -87.29,
+                            30.81
+                        ],
+                        [
+                            -87.31,
+                            30.85
+                        ],
+                        [
+                            -87.29,
+                            30.89
+                        ],
+                        [
+                            -87.29,
+                            30.93
+                        ],
+                        [
+                            -87.12,
+                            31
+                        ],
+                        [
+                            -86.39,
+                            30.99
+                        ],
+                        [
+                            -86.39,
+                            30.71
+                        ],
+                        [
+                            -86.98,
+                            30.5
+                        ],
+                        [
+                            -87.22,
+                            30.55
+                        ],
+                        [
+                            -87.23,
+                            30.59
+                        ],
+                        [
+                            -87.26,
+                            30.61
+                        ],
+                        [
+                            -87.26,
+                            30.63
+                        ],
+                        [
+                            -87.23,
+                            30.63
+                        ],
+                        [
+                            -87.26,
+                            30.65
+                        ],
+                        [
+                            -87.27,
+                            30.71
+                        ],
+                        [
+                            -87.31,
+                            30.74
+                        ],
+                        [
+                            -87.31,
+                            30.79
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a1bc6ec05633276f8fae5b88624d809ceb032f7e.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.a1bc6ec05633276f8fae5b88624d809ceb032f7e.001.1",
+                "areaDesc": "Escambia, FL; Okaloosa, FL; Santa Rosa, FL",
+                "geocode": {
+                    "SAME": [
+                        "012033",
+                        "012091",
+                        "012113"
+                    ],
+                    "UGC": [
+                        "FLC033",
+                        "FLC091",
+                        "FLC113"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/FLC033",
+                    "https://api.weather.gov/zones/county/FLC091",
+                    "https://api.weather.gov/zones/county/FLC113"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b6193293da7a28682b39a45e36eb6abdf1cfb40d.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.b6193293da7a28682b39a45e36eb6abdf1cfb40d.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-23T03:48:00-06:00"
+                    }
+                ],
+                "sent": "2026-12-23T09:21:00-06:00",
+                "effective": "2026-12-23T09:21:00-06:00",
+                "onset": "2026-12-23T09:21:00-06:00",
+                "expires": "2026-12-23T11:45:00-06:00",
+                "ends": "2026-12-23T11:45:00-06:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Mobile AL",
+                "headline": "Flash Flood Warning issued December 23 at 9:21AM CST until December 23 at 11:45AM CST by NWS Mobile AL",
+                "description": "FFWMOB\n\nThe National Weather Service in Mobile has extended the\n\n* Flash Flood Warning for...\nNorth Central Escambia County in northwestern Florida...\nOkaloosa County in northwestern Florida...\nSanta Rosa County in northwestern Florida...\n\n* Until 1145 AM CST.\n\n* At 921 AM CST, Doppler radar and automated rain gauges indicated\nthunderstorms producing heavy rain across the warned area. Between\n2 and 4 inches of rain have fallen. Additional rainfall amounts of\n1 to 2 inches are possible in the warned area. Flash flooding is\nongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nCrestview, Pace, Milton, Bagdad, Baker, Jay, Laurel Hill, Roeville,\nPoint Baker, Pea Ridge, Floridatown, Munson, Indian Ford, Kellys\nMill, Floridale, Harold, Holt, Parkerville, Galliver and Allentown.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWMOB"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS54 KMOB 231521"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR AND GAUGE INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KMOB.FF.W.0066.000000T0000Z-261223T1745Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T11:45:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.54058982d6099ee6a472f92fb773b90cc00fa28f.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -85.48,
+                            30.83
+                        ],
+                        [
+                            -84.97,
+                            30.92
+                        ],
+                        [
+                            -84.93,
+                            30.88
+                        ],
+                        [
+                            -84.94,
+                            30.87
+                        ],
+                        [
+                            -84.93,
+                            30.86
+                        ],
+                        [
+                            -84.93,
+                            30.84
+                        ],
+                        [
+                            -84.94,
+                            30.82
+                        ],
+                        [
+                            -84.91,
+                            30.75
+                        ],
+                        [
+                            -84.9,
+                            30.75
+                        ],
+                        [
+                            -84.86,
+                            30.7
+                        ],
+                        [
+                            -84.92,
+                            30.61
+                        ],
+                        [
+                            -85.17,
+                            30.61
+                        ],
+                        [
+                            -85.18,
+                            30.56
+                        ],
+                        [
+                            -85.44,
+                            30.57
+                        ],
+                        [
+                            -85.43,
+                            30.7
+                        ],
+                        [
+                            -85.42,
+                            30.75
+                        ],
+                        [
+                            -85.43,
+                            30.75
+                        ],
+                        [
+                            -85.43,
+                            30.79
+                        ],
+                        [
+                            -85.48,
+                            30.79
+                        ],
+                        [
+                            -85.48,
+                            30.83
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.54058982d6099ee6a472f92fb773b90cc00fa28f.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.54058982d6099ee6a472f92fb773b90cc00fa28f.001.1",
+                "areaDesc": "Jackson, FL",
+                "geocode": {
+                    "SAME": [
+                        "012063"
+                    ],
+                    "UGC": [
+                        "FLC063"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/FLC063"
+                ],
+                "references": [],
+                "sent": "2026-12-23T09:39:00-05:00",
+                "effective": "2026-12-23T09:39:00-05:00",
+                "onset": "2026-12-23T09:39:00-05:00",
+                "expires": "2026-12-23T12:45:00-05:00",
+                "ends": "2026-12-23T12:45:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Tallahassee FL",
+                "headline": "Flash Flood Warning issued December 23 at 9:39AM EST until December 23 at 12:45PM EST by NWS Tallahassee FL",
+                "description": "FFWTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Flash Flood Warning for...\nJackson County in the panhandle of Florida...\n\n* Until 1145 AM CST.\n\n* At 839 AM CST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 3 and 5 inches of rain\nhave fallen. Additional rainfall amounts of 2 to 4 inches are\npossible in the warned area. Flash flooding is already occurring.\n\nHAZARD...Life threatening flash flooding. Thunderstorms producing\nflash flooding.\n\nSOURCE...Radar indicated.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nMarianna, Chattahoochee, Sneads, Cottondale, Grand Ridge,\nGreenwood, Alford, Star, Simsville, Blue Spring, Chipola Terrace,\nCypress, Marianna Municipal A/P, Union City, Sink Creek, Alliance,\nDellwood, Two Egg, Kynesville and Lovedale.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWTAE"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KTAE 231439"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KTAE.FF.W.0064.261223T1439Z-261223T1745Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T12:45:00-05:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 12:45 PM EST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 12:45 PM EST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9dcc237e7f4db6c2a20a9dd67080fb5d0fdb4d72.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -86.73,
+                            30.99
+                        ],
+                        [
+                            -86.72,
+                            31
+                        ],
+                        [
+                            -86.7,
+                            30.99
+                        ],
+                        [
+                            -86.69,
+                            31
+                        ],
+                        [
+                            -86.7,
+                            31
+                        ],
+                        [
+                            -86.7,
+                            31.01
+                        ],
+                        [
+                            -86.2,
+                            31.43
+                        ],
+                        [
+                            -86.19,
+                            31.34
+                        ],
+                        [
+                            -86.19,
+                            30.99
+                        ],
+                        [
+                            -86.39,
+                            30.99
+                        ],
+                        [
+                            -86.39,
+                            30.98
+                        ],
+                        [
+                            -86.73,
+                            30.99
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9dcc237e7f4db6c2a20a9dd67080fb5d0fdb4d72.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.9dcc237e7f4db6c2a20a9dd67080fb5d0fdb4d72.001.1",
+                "areaDesc": "Covington, AL; Okaloosa, FL",
+                "geocode": {
+                    "SAME": [
+                        "001039",
+                        "012091"
+                    ],
+                    "UGC": [
+                        "ALC039",
+                        "FLC091"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/ALC039",
+                    "https://api.weather.gov/zones/county/FLC091"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6fc3cb5872606c069688589c7b2bedd53555f071.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.6fc3cb5872606c069688589c7b2bedd53555f071.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-12-23T05:42:00-06:00"
+                    }
+                ],
+                "sent": "2026-12-23T08:22:00-06:00",
+                "effective": "2026-12-23T08:22:00-06:00",
+                "onset": "2026-12-23T08:22:00-06:00",
+                "expires": "2026-12-23T10:15:00-06:00",
+                "ends": "2026-12-23T10:15:00-06:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Mobile AL",
+                "headline": "Flash Flood Warning issued December 23 at 8:22AM CST until December 23 at 10:15AM CST by NWS Mobile AL",
+                "description": "FFWMOB\n\nThe National Weather Service in Mobile has extended the\n\n* Flash Flood Warning for...\nSouthern Covington County in south central Alabama...\nNortheastern Okaloosa County in northwestern Florida...\n\n* Until 1015 AM CST.\n\n* At 822 AM CST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 3 and 4 inches of rain\nhave fallen. Additional rainfall amounts of 1 to 3 inches are\npossible in the warned area. Flash flooding is ongoing or expected\nto begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nOpp, Florala, Lockhart, Huckaville, Red Oak, Green Bay, Stedman,\nStanley, Onycha, Horn Hill, McRae, Babbie, Beulah, Howells,\nWiggins, Blairs, Estothel, County Line, Beda and Falco.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWMOB"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS54 KMOB 231422"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KMOB.FF.W.0068.000000T0000Z-261223T1615Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T10:15:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.717dd971a53f76c1fb0add94fdbb29255118a84e.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -85.38,
+                            30.57
+                        ],
+                        [
+                            -85.37,
+                            30.9
+                        ],
+                        [
+                            -85.36,
+                            31
+                        ],
+                        [
+                            -85,
+                            31
+                        ],
+                        [
+                            -85,
+                            31.02
+                        ],
+                        [
+                            -85.01,
+                            31.02
+                        ],
+                        [
+                            -85.01,
+                            31.05
+                        ],
+                        [
+                            -85.02,
+                            31.06
+                        ],
+                        [
+                            -85.03,
+                            31.08
+                        ],
+                        [
+                            -84.92,
+                            31.07
+                        ],
+                        [
+                            -84.92,
+                            31.08
+                        ],
+                        [
+                            -84.5,
+                            31.08
+                        ],
+                        [
+                            -84.57,
+                            30.78
+                        ],
+                        [
+                            -84.91,
+                            30.44
+                        ],
+                        [
+                            -85.39,
+                            30.46
+                        ],
+                        [
+                            -85.38,
+                            30.57
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.717dd971a53f76c1fb0add94fdbb29255118a84e.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.717dd971a53f76c1fb0add94fdbb29255118a84e.001.1",
+                "areaDesc": "Calhoun, FL; Gadsden, FL; Jackson, FL; Liberty, FL; Decatur, GA; Miller, GA; Seminole, GA",
+                "geocode": {
+                    "SAME": [
+                        "012013",
+                        "012039",
+                        "012063",
+                        "012077",
+                        "013087",
+                        "013201",
+                        "013253"
+                    ],
+                    "UGC": [
+                        "FLC013",
+                        "FLC039",
+                        "FLC063",
+                        "FLC077",
+                        "GAC087",
+                        "GAC201",
+                        "GAC253"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/FLC013",
+                    "https://api.weather.gov/zones/county/FLC039",
+                    "https://api.weather.gov/zones/county/FLC063",
+                    "https://api.weather.gov/zones/county/FLC077",
+                    "https://api.weather.gov/zones/county/GAC087",
+                    "https://api.weather.gov/zones/county/GAC201",
+                    "https://api.weather.gov/zones/county/GAC253"
+                ],
+                "references": [],
+                "sent": "2026-12-23T09:18:00-05:00",
+                "effective": "2026-12-23T09:18:00-05:00",
+                "onset": "2026-12-23T09:18:00-05:00",
+                "expires": "2026-12-23T15:15:00-05:00",
+                "ends": "2026-12-23T15:15:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Tallahassee FL",
+                "headline": "Flash Flood Warning issued December 23 at 9:18AM EST until December 23 at 3:15PM EST by NWS Tallahassee FL",
+                "description": "FFWTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Flash Flood Warning for...\nNorthwestern Gadsden County in Big Bend Florida...\nNorth Central Liberty County in Big Bend Florida...\nNorthern Calhoun County in the panhandle of Florida...\nJackson County in the panhandle of Florida...\nCentral Decatur County in southwestern Georgia...\nSouthern Miller County in southwestern Georgia...\nSeminole County in southwestern Georgia...\n\n* Until 315 PM EST /215 PM CST/.\n\n* At 918 AM EST /818 AM CST/, Doppler radar indicated thunderstorms\nproducing heavy rain across the warned area. Between 2 and 4 inches\nof rain have fallen. Additional rainfall amounts of 3 to 5 inches\nare possible in the warned area. Flash flooding is ongoing or\nexpected to begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nMarianna, Donalsonville, Blountstown, Bainbridge, Chattahoochee,\nWest Bainbridge, Malone, Sneads, Cottondale, Grand Ridge,\nGreenwood, Altha, Iron City, Brinson, Bascom, Drakes Still,\nDellwood, Fairchild, Haynes and Seminole State Park.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWTAE"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KTAE 231418"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KTAE.FF.W.0063.261223T1418Z-261223T2015Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T15:15:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5de6b8c08cc4db77170732e9b39059b5e67332d7.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -85.44,
+                            30.57
+                        ],
+                        [
+                            -85.49,
+                            30.57
+                        ],
+                        [
+                            -85.49,
+                            30.49
+                        ],
+                        [
+                            -85.86,
+                            30.49
+                        ],
+                        [
+                            -85.88,
+                            30.53
+                        ],
+                        [
+                            -85.88,
+                            30.56
+                        ],
+                        [
+                            -85.89,
+                            30.56
+                        ],
+                        [
+                            -85.89,
+                            30.58
+                        ],
+                        [
+                            -85.9,
+                            30.59
+                        ],
+                        [
+                            -85.91,
+                            30.62
+                        ],
+                        [
+                            -85.91,
+                            30.63
+                        ],
+                        [
+                            -85.92,
+                            30.64
+                        ],
+                        [
+                            -85.91,
+                            30.64
+                        ],
+                        [
+                            -85.87,
+                            30.66
+                        ],
+                        [
+                            -85.86,
+                            30.69
+                        ],
+                        [
+                            -85.85,
+                            30.7
+                        ],
+                        [
+                            -85.43,
+                            30.7
+                        ],
+                        [
+                            -85.44,
+                            30.57
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5de6b8c08cc4db77170732e9b39059b5e67332d7.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.5de6b8c08cc4db77170732e9b39059b5e67332d7.001.1",
+                "areaDesc": "Washington, FL",
+                "geocode": {
+                    "SAME": [
+                        "012133"
+                    ],
+                    "UGC": [
+                        "FLC133"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/FLC133"
+                ],
+                "references": [],
+                "sent": "2026-12-23T09:16:00-05:00",
+                "effective": "2026-12-23T09:16:00-05:00",
+                "onset": "2026-12-23T09:16:00-05:00",
+                "expires": "2026-12-23T12:15:00-05:00",
+                "ends": "2026-12-23T12:15:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Tallahassee FL",
+                "headline": "Flash Flood Warning issued December 23 at 9:16AM EST until December 23 at 12:15PM EST by NWS Tallahassee FL",
+                "description": "FFWTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Flash Flood Warning for...\nCentral Washington County in the panhandle of Florida...\n\n* Until 1115 AM CST.\n\n* At 816 AM CST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 4 and 6 inches of rain\nhave fallen. Additional rainfall amounts of 2 to 3 inches are\npossible in the warned area. Flash flooding is already occurring.\n\nHAZARD...Life threatening flash flooding. Thunderstorms producing\nflash flooding.\n\nSOURCE...Radar indicated.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nVernon, Bradford, Live Oak, Wausau, Smyrna, Sylvania, Spring\nHollow, Holmes Valley, Greenhead, Brock Crossroad, Porter Lake,\nOrange Hill, Sunny Hills, Millers Ferry, Gilberts Mill and Hinsons\nCrossroads.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWTAE"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KTAE 231416"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KTAE.FF.W.0062.261223T1416Z-261223T1715Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T12:15:00-05:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 12:15 PM EST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 12:15 PM EST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c82108e8778381b582db730f310c379bbc734baf.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -86.11,
+                            30.44
+                        ],
+                        [
+                            -86.1,
+                            30.44
+                        ],
+                        [
+                            -86.07,
+                            30.45
+                        ],
+                        [
+                            -86.16,
+                            30.44
+                        ],
+                        [
+                            -86.13,
+                            30.46
+                        ],
+                        [
+                            -86.15,
+                            30.45
+                        ],
+                        [
+                            -86.14,
+                            30.49
+                        ],
+                        [
+                            -86.19,
+                            30.46
+                        ],
+                        [
+                            -86.2,
+                            30.5
+                        ],
+                        [
+                            -86.22,
+                            30.48
+                        ],
+                        [
+                            -86.39,
+                            30.45
+                        ],
+                        [
+                            -86.39,
+                            30.64
+                        ],
+                        [
+                            -86.09,
+                            30.65
+                        ],
+                        [
+                            -85.91,
+                            30.61
+                        ],
+                        [
+                            -85.86,
+                            30.49
+                        ],
+                        [
+                            -85.9,
+                            30.44
+                        ],
+                        [
+                            -86.06,
+                            30.41
+                        ],
+                        [
+                            -86.12,
+                            30.43
+                        ],
+                        [
+                            -86.11,
+                            30.44
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c82108e8778381b582db730f310c379bbc734baf.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.c82108e8778381b582db730f310c379bbc734baf.001.1",
+                "areaDesc": "Walton, FL",
+                "geocode": {
+                    "SAME": [
+                        "012131"
+                    ],
+                    "UGC": [
+                        "FLC131"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/FLC131"
+                ],
+                "references": [],
+                "sent": "2026-12-23T08:47:00-05:00",
+                "effective": "2026-12-23T08:47:00-05:00",
+                "onset": "2026-12-23T08:47:00-05:00",
+                "expires": "2026-12-23T11:45:00-05:00",
+                "ends": "2026-12-23T11:45:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Tallahassee FL",
+                "headline": "Flash Flood Warning issued December 23 at 8:47AM EST until December 23 at 11:45AM EST by NWS Tallahassee FL",
+                "description": "FFWTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Flash Flood Warning for...\nSouthwestern Walton County in the panhandle of Florida...\n\n* Until 1045 AM CST.\n\n* At 747 AM CST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 3 and 5 inches of rain\nhave fallen. Additional rainfall amounts of 1 to 3 inches are\npossible in the warned area. Flash flooding is already occurring.\n\nHAZARD...Life threatening flash flooding. Thunderstorms producing\nflash flooding.\n\nSOURCE...Radar indicated.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nEglin Air Force Base, Freeport, Rock Hill, Portland, New Home,\nBruce, Red Bay and Villa Tasso.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWTAE"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KTAE 231347"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KTAE.FF.W.0061.261223T1347Z-261223T1645Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T11:45:00-05:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 11:45 AM EST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 11:45 AM EST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2d3b9e2cec9b4a359e82348feb3a06b96548d829.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -86.79,
+                            30.38
+                        ],
+                        [
+                            -86.86,
+                            30.42
+                        ],
+                        [
+                            -86.39,
+                            30.59
+                        ],
+                        [
+                            -86.39,
+                            30.45
+                        ],
+                        [
+                            -86.38,
+                            30.46
+                        ],
+                        [
+                            -86.38,
+                            30.45
+                        ],
+                        [
+                            -86.37,
+                            30.47
+                        ],
+                        [
+                            -86.38,
+                            30.39
+                        ],
+                        [
+                            -86.39,
+                            30.4
+                        ],
+                        [
+                            -86.39,
+                            30.37
+                        ],
+                        [
+                            -86.79,
+                            30.38
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2d3b9e2cec9b4a359e82348feb3a06b96548d829.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.2d3b9e2cec9b4a359e82348feb3a06b96548d829.001.1",
+                "areaDesc": "Okaloosa, FL; Santa Rosa, FL",
+                "geocode": {
+                    "SAME": [
+                        "012091",
+                        "012113"
+                    ],
+                    "UGC": [
+                        "FLC091",
+                        "FLC113"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/FLC091",
+                    "https://api.weather.gov/zones/county/FLC113"
+                ],
+                "references": [],
+                "sent": "2026-12-23T06:57:00-06:00",
+                "effective": "2026-12-23T06:57:00-06:00",
+                "onset": "2026-12-23T06:57:00-06:00",
+                "expires": "2026-12-23T12:00:00-06:00",
+                "ends": "2026-12-23T12:00:00-06:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Mobile AL",
+                "headline": "Flash Flood Warning issued December 23 at 6:57AM CST until December 23 at 12:00PM CST by NWS Mobile AL",
+                "description": "FFWMOB\n\nThe National Weather Service in Mobile has issued a\n\n* Flash Flood Warning for...\nSouthern Okaloosa County in northwestern Florida...\nSoutheastern Santa Rosa County in northwestern Florida...\n\n* Until noon CST.\n\n* At 657 AM CST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 3 and 5 inches of rain\nhave fallen. The expected rainfall rate is 4 to 5 inches in 1 hour.\nAdditional rainfall amounts of 2 to 3 inches are possible in the\nwarned area. Flash flooding is ongoing or expected to begin\nshortly.\n\nHAZARD...Life threatening flash flooding. Thunderstorms producing\nflash flooding.\n\nSOURCE...Radar indicated.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nWright, Fort Walton Beach, Niceville, Destin, Eglin AFB,\nValparaiso, Mary Esther, Lake Lorraine, Ocean City, Shalimar, Cinco\nBayou, Eglin Village, Longwood, Postil, Seminole and Wynnehaven\nBeach.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWMOB"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS54 KMOB 231257"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KMOB.FF.W.0069.261223T1257Z-261223T1800Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T12:00:00-06:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 12:00 PM CST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 12:00 PM CST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94066c960c4730800d8cf8a5a537d9e58237cb50.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -85.97,
+                            30.25
+                        ],
+                        [
+                            -85.49,
+                            31
+                        ],
+                        [
+                            -85.36,
+                            31
+                        ],
+                        [
+                            -85.38,
+                            30.57
+                        ],
+                        [
+                            -85.39,
+                            30.27
+                        ],
+                        [
+                            -85.97,
+                            30.25
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94066c960c4730800d8cf8a5a537d9e58237cb50.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.94066c960c4730800d8cf8a5a537d9e58237cb50.001.1",
+                "areaDesc": "Bay, FL; Holmes, FL; Jackson, FL; Washington, FL",
+                "geocode": {
+                    "SAME": [
+                        "012005",
+                        "012059",
+                        "012063",
+                        "012133"
+                    ],
+                    "UGC": [
+                        "FLC005",
+                        "FLC059",
+                        "FLC063",
+                        "FLC133"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/FLC005",
+                    "https://api.weather.gov/zones/county/FLC059",
+                    "https://api.weather.gov/zones/county/FLC063",
+                    "https://api.weather.gov/zones/county/FLC133"
+                ],
+                "references": [],
+                "sent": "2026-12-23T07:40:00-05:00",
+                "effective": "2026-12-23T07:40:00-05:00",
+                "onset": "2026-12-23T07:40:00-05:00",
+                "expires": "2026-12-23T13:45:00-05:00",
+                "ends": "2026-12-23T13:45:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Tallahassee FL",
+                "headline": "Flash Flood Warning issued December 23 at 7:40AM EST until December 23 at 1:45PM EST by NWS Tallahassee FL",
+                "description": "FFWTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Flash Flood Warning for...\nNorthern Bay County in the panhandle of Florida...\nSoutheastern Holmes County in the panhandle of Florida...\nJackson County in the panhandle of Florida...\nWashington County in the panhandle of Florida...\n\n* Until 1245 PM CST Wednesday.\n\n* At 640 AM CST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Flash flooding is ongoing or\nexpected to begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nVernon, Chipley, Graceville, Bradford, Cottondale, Alford, Wausau,\nCampbellton, Spring Hollow, Porter Lake, Greenhead, Smyrna,\nRiverside, Sylvania, Gilberts Mill, Gainer Spring, Singer Road,\nOrange Hill, Brock Crossroad and Sunny Hills.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWTAE"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KTAE 231240"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KTAE.FF.W.0060.261223T1240Z-261223T1845Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T13:45:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f9a608288686a81737410b4f97cb5394b41d4f89.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -85.44,
+                            31.09
+                        ],
+                        [
+                            -85.42,
+                            31.29
+                        ],
+                        [
+                            -85.42,
+                            31.71
+                        ],
+                        [
+                            -85.22,
+                            31.7
+                        ],
+                        [
+                            -85.13,
+                            31.76
+                        ],
+                        [
+                            -85.13,
+                            31.89
+                        ],
+                        [
+                            -85.07,
+                            31.99
+                        ],
+                        [
+                            -84.95,
+                            31.97
+                        ],
+                        [
+                            -84.96,
+                            31.97
+                        ],
+                        [
+                            -84.92,
+                            31.92
+                        ],
+                        [
+                            -84.45,
+                            31.92
+                        ],
+                        [
+                            -84.44,
+                            31.96
+                        ],
+                        [
+                            -84.4,
+                            31.93
+                        ],
+                        [
+                            -84.52,
+                            31.63
+                        ],
+                        [
+                            -84.96,
+                            31.07
+                        ],
+                        [
+                            -85.03,
+                            31.08
+                        ],
+                        [
+                            -85,
+                            31
+                        ],
+                        [
+                            -85.49,
+                            31
+                        ],
+                        [
+                            -85.44,
+                            31.09
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f9a608288686a81737410b4f97cb5394b41d4f89.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.f9a608288686a81737410b4f97cb5394b41d4f89.001.1",
+                "areaDesc": "Henry, AL; Houston, AL; Calhoun, GA; Clay, GA; Early, GA; Miller, GA; Quitman, GA; Randolph, GA; Terrell, GA",
+                "geocode": {
+                    "SAME": [
+                        "001067",
+                        "001069",
+                        "013037",
+                        "013061",
+                        "013099",
+                        "013201",
+                        "013239",
+                        "013243",
+                        "013273"
+                    ],
+                    "UGC": [
+                        "ALC067",
+                        "ALC069",
+                        "GAC037",
+                        "GAC061",
+                        "GAC099",
+                        "GAC201",
+                        "GAC239",
+                        "GAC243",
+                        "GAC273"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/ALC067",
+                    "https://api.weather.gov/zones/county/ALC069",
+                    "https://api.weather.gov/zones/county/GAC037",
+                    "https://api.weather.gov/zones/county/GAC061",
+                    "https://api.weather.gov/zones/county/GAC099",
+                    "https://api.weather.gov/zones/county/GAC201",
+                    "https://api.weather.gov/zones/county/GAC239",
+                    "https://api.weather.gov/zones/county/GAC243",
+                    "https://api.weather.gov/zones/county/GAC273"
+                ],
+                "references": [],
+                "sent": "2026-12-23T06:41:00-05:00",
+                "effective": "2026-12-23T06:41:00-05:00",
+                "onset": "2026-12-23T06:41:00-05:00",
+                "expires": "2026-12-23T12:45:00-05:00",
+                "ends": "2026-12-23T12:45:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Tallahassee FL",
+                "headline": "Flash Flood Warning issued December 23 at 6:41AM EST until December 23 at 12:45PM EST by NWS Tallahassee FL",
+                "description": "FFWTAE\n\nThe National Weather Service in Tallahassee has issued a\n\n* Flash Flood Warning for...\nHenry County in southeastern Alabama...\nHouston County in southeastern Alabama...\nWestern Calhoun County in southwestern Georgia...\nClay County in southwestern Georgia...\nEarly County in southwestern Georgia...\nNorthwestern Miller County in southwestern Georgia...\nQuitman County in southwestern Georgia...\nRandolph County in southwestern Georgia...\nWestern Terrell County in southwestern Georgia...\n\n* Until 1245 PM EST /1145 AM CST/ Wednesday.\n\n* At 641 AM EST /541 AM CST/, Doppler radar indicated thunderstorms\nproducing heavy rain across the warned area. Flash flooding is\nongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nAbbeville, Cottonwood, Fort Gaines, Morgan, Blakely, Cuthbert,\nHeadland, Georgetown, Dothan, Kinsey, Ashford, Cowarts, Edison,\nArlington, Webb, Shellman, Columbia, Centerville and Rehobeth.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWTAE"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS52 KTAE 231141"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KTAE.FF.W.0059.261223T1141Z-261223T1745Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T12:45:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.15f2e4ac20b2290c1833aaf14afd763eda3e3eb8.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -87.02,
+                            30.5
+                        ],
+                        [
+                            -86.39,
+                            30.71
+                        ],
+                        [
+                            -86.39,
+                            30.45
+                        ],
+                        [
+                            -86.38,
+                            30.46
+                        ],
+                        [
+                            -86.38,
+                            30.39
+                        ],
+                        [
+                            -86.39,
+                            30.4
+                        ],
+                        [
+                            -86.39,
+                            30.37
+                        ],
+                        [
+                            -86.62,
+                            30.38
+                        ],
+                        [
+                            -86.79,
+                            30.38
+                        ],
+                        [
+                            -87.02,
+                            30.5
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.15f2e4ac20b2290c1833aaf14afd763eda3e3eb8.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.15f2e4ac20b2290c1833aaf14afd763eda3e3eb8.001.1",
+                "areaDesc": "Okaloosa, FL; Santa Rosa, FL",
+                "geocode": {
+                    "SAME": [
+                        "012091",
+                        "012113"
+                    ],
+                    "UGC": [
+                        "FLC091",
+                        "FLC113"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/FLC091",
+                    "https://api.weather.gov/zones/county/FLC113"
+                ],
+                "references": [],
+                "sent": "2026-12-23T05:30:00-06:00",
+                "effective": "2026-12-23T05:30:00-06:00",
+                "onset": "2026-12-23T05:30:00-06:00",
+                "expires": "2026-12-23T10:30:00-06:00",
+                "ends": "2026-12-23T10:30:00-06:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Mobile AL",
+                "headline": "Flash Flood Warning issued December 23 at 5:30AM CST until December 23 at 10:30AM CST by NWS Mobile AL",
+                "description": "FFWMOB\n\nThe National Weather Service in Mobile has issued a\n\n* Flash Flood Warning for...\nSouthern Okaloosa County in northwestern Florida...\nSoutheastern Santa Rosa County in northwestern Florida...\n\n* Until 1030 AM CST.\n\n* At 530 AM CST, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 2 and 3 inches of rain\nhave fallen. Additional rainfall amounts of 1 to 3 inches are\npossible in the warned area. Flash flooding is ongoing or expected\nto begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nWright, Fort Walton Beach, Niceville, Destin, Eglin AFB,\nValparaiso, Mary Esther, Ocean City, Lake Lorraine, Shalimar, Cinco\nBayou, Longwood, Eglin Village, Postil, Wynnehaven Beach, Seminole,\nHarper and Holley.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWMOB"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS54 KMOB 231130"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KMOB.FF.W.0067.261223T1130Z-261223T1630Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-12-23T10:30:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current Flash Flood Warning events",
+    "updated": "2026-12-23T15:40:34+00:00"
+}

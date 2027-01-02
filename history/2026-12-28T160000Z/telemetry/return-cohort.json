@@ -1,0 +1,20 @@
+[
+  {
+    "kind": "browser tab only",
+    "people": 1069,
+    "came_back": 148,
+    "came_back_5_plus_days": 40,
+    "pct_came_back": 13.8,
+    "earliest_arrival": "2026-08-05",
+    "latest_arrival": "2026-12-20"
+  },
+  {
+    "kind": "installed to home screen",
+    "people": 56,
+    "came_back": 40,
+    "came_back_5_plus_days": 30,
+    "pct_came_back": 71.4,
+    "earliest_arrival": "2026-08-05",
+    "latest_arrival": "2026-12-21"
+  }
+]

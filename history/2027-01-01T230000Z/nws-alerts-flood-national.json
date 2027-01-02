@@ -1,0 +1,2066 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.30b803859542ccffe7dc3b191485d18e906c70dd.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -118.71,
+                            34.82
+                        ],
+                        [
+                            -118.02,
+                            35.31
+                        ],
+                        [
+                            -118.15,
+                            34.82
+                        ],
+                        [
+                            -118.71,
+                            34.82
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.30b803859542ccffe7dc3b191485d18e906c70dd.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.30b803859542ccffe7dc3b191485d18e906c70dd.001.1",
+                "areaDesc": "Kern, CA",
+                "geocode": {
+                    "SAME": [
+                        "006029"
+                    ],
+                    "UGC": [
+                        "CAC029"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC029"
+                ],
+                "references": [],
+                "sent": "2027-01-01T15:09:00-08:00",
+                "effective": "2027-01-01T15:09:00-08:00",
+                "onset": "2027-01-01T15:09:00-08:00",
+                "expires": "2027-01-01T18:15:00-08:00",
+                "ends": "2027-01-01T18:15:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Hanford CA",
+                "headline": "Flash Flood Warning issued January 1 at 3:09PM PST until January 1 at 6:15PM PST by NWS Hanford CA",
+                "description": "FFWHNX\n\nThe National Weather Service in Hanford has issued a\n\n* Flash Flood Warning for...\nSoutheastern Kern County in central California...\n\n* Until 615 PM PST.\n\n* At 309 PM PST, Doppler radar indicated heavy rain across the warned\narea. Between 0.5 and 1.5 inches of rain have fallen. Additional\nrainfall amounts up to 1 inch are possible in the warned area.\nFlash flooding is ongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nRosamond and Mojave.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWHNX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KHNX 012309"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KHNX.FF.W.0005.270101T2309Z-270102T0215Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-01T18:15:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f7abd878f634a72607ebce3577af20d7b6818b9.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -117.63,
+                            35.71
+                        ],
+                        [
+                            -117.65,
+                            35.71
+                        ],
+                        [
+                            -117.65,
+                            35.68
+                        ],
+                        [
+                            -117.62,
+                            35.68
+                        ],
+                        [
+                            -117.63,
+                            35.62
+                        ],
+                        [
+                            -117.63,
+                            34.82
+                        ],
+                        [
+                            -118.16,
+                            34.82
+                        ],
+                        [
+                            -117.89,
+                            35.8
+                        ],
+                        [
+                            -117.63,
+                            35.8
+                        ],
+                        [
+                            -117.63,
+                            35.71
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f7abd878f634a72607ebce3577af20d7b6818b9.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.7f7abd878f634a72607ebce3577af20d7b6818b9.001.1",
+                "areaDesc": "Kern, CA",
+                "geocode": {
+                    "SAME": [
+                        "006029"
+                    ],
+                    "UGC": [
+                        "CAC029"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC029"
+                ],
+                "references": [],
+                "sent": "2027-01-01T14:41:00-08:00",
+                "effective": "2027-01-01T14:41:00-08:00",
+                "onset": "2027-01-01T14:41:00-08:00",
+                "expires": "2027-01-01T18:00:00-08:00",
+                "ends": "2027-01-01T18:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Hanford CA",
+                "headline": "Flash Flood Warning issued January 1 at 2:41PM PST until January 1 at 6:00PM PST by NWS Hanford CA",
+                "description": "FFWHNX\n\nThe National Weather Service in Hanford has issued a\n\n* Flash Flood Warning for...\nEastern Kern County in central California...\n\n* Until 600 PM PST.\n\n* At 241 PM PST, Doppler radar indicated heavy rain across the warned\narea. Between 0.5 and 1.5 inches of rain have fallen. Additional\nrainfall amounts of 0.5 to 1 inch are possible in the warned area.\nFlash flooding is ongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nRidgecrest, California City, Randsburg, Edwards AFB, China Lake\nAcres, Inyokern, Government Peak, North Edwards, Laurel Mountain,\nBoron and Indian Wells Canyon.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWHNX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KHNX 012241"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KHNX.FF.W.0004.270101T2241Z-270102T0200Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-01T18:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.50b7e0ebb8bb4894cfad07d78ecb1b31635f2c32.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -117.66,
+                            34.41
+                        ],
+                        [
+                            -117.65,
+                            34.33
+                        ],
+                        [
+                            -117.5,
+                            34.29
+                        ],
+                        [
+                            -117.5,
+                            34.2
+                        ],
+                        [
+                            -117.43,
+                            34.21
+                        ],
+                        [
+                            -117.37,
+                            34.16
+                        ],
+                        [
+                            -117.29,
+                            34.21
+                        ],
+                        [
+                            -117.14,
+                            34.12
+                        ],
+                        [
+                            -116.98,
+                            34.36
+                        ],
+                        [
+                            -117.16,
+                            34.42
+                        ],
+                        [
+                            -117.3,
+                            34.33
+                        ],
+                        [
+                            -117.51,
+                            34.43
+                        ],
+                        [
+                            -117.66,
+                            34.41
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.50b7e0ebb8bb4894cfad07d78ecb1b31635f2c32.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.50b7e0ebb8bb4894cfad07d78ecb1b31635f2c32.001.1",
+                "areaDesc": "San Bernardino, CA",
+                "geocode": {
+                    "SAME": [
+                        "006071"
+                    ],
+                    "UGC": [
+                        "CAC071"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC071"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c63044acd74726555e535ec7fa756120ee240c9d.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.c63044acd74726555e535ec7fa756120ee240c9d.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2027-01-01T13:23:00-08:00"
+                    }
+                ],
+                "sent": "2027-01-01T14:31:00-08:00",
+                "effective": "2027-01-01T14:31:00-08:00",
+                "onset": "2027-01-01T14:31:00-08:00",
+                "expires": "2027-01-01T16:45:00-08:00",
+                "ends": "2027-01-01T16:45:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Diego CA",
+                "headline": "Flash Flood Warning issued January 1 at 2:31PM PST until January 1 at 4:45PM PST by NWS San Diego CA",
+                "description": "FFWSGX\n\nThe National Weather Service in San Diego has extended the\n\n* Flash Flood Warning for...\nSan Bernardino County in southern California...\n\n* Until 445 PM PST.\n\n* At 231 PM PST, emergency management reported heavy rain in\nCrestline, Arrowbear Lake, and along SR-18 along with multiple rock\nand mud slides. Between 4.5 and 8 inches of rain have fallen. The\nexpected rainfall rate is 0.5 to 0.75 inches in 1 hour. Additional\nrainfall amounts up to 2 inches are possible in the warned area.\nFlash flooding is already occurring.\n\nHAZARD...Life threatening flash flooding. Heavy rain producing\nflash flooding.\n\nSOURCE...Emergency management reported.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nSan Bernardino, Hesperia, Wrightwood, Lake Arrowhead, I-15 Through\nThe Cajon Pass and Hwy 2 Between Phelan And Wrightwood.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nIn hilly terrain there are hundreds of low water crossings which are\npotentially dangerous in heavy rain. Do not attempt to cross flooded\nroads. Find an alternate route.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWSGX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KSGX 012231"
+                    ],
+                    "flashFloodDetection": [
+                        "OBSERVED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KSGX.FF.W.0004.000000T0000Z-270102T0045Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-01T16:45:00-08:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.67e83803174d41ea3d6468e31c08beb06a7721a0.001.1,2027-01-01T11:34:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.18ddce0a176c38535064fe134a800e15e3095e5a.001.1,2027-01-01T11:18:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.4bded82d7cc1074d57cf9d1f01a734b3f804654d.001.1,2027-01-01T08:38:00-08:00"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 4:45 PM PST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 4:45 PM PST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ee8ac4a21568dd31c3389899eccf7d1dafc3adf1.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -115.65,
+                            35.8
+                        ],
+                        [
+                            -115.16,
+                            35.41
+                        ],
+                        [
+                            -115.21,
+                            34.69
+                        ],
+                        [
+                            -115.46,
+                            34.65
+                        ],
+                        [
+                            -117.62,
+                            34.83
+                        ],
+                        [
+                            -117.64,
+                            35.59
+                        ],
+                        [
+                            -117.62,
+                            35.68
+                        ],
+                        [
+                            -117.65,
+                            35.69
+                        ],
+                        [
+                            -117.63,
+                            35.8
+                        ],
+                        [
+                            -115.65,
+                            35.8
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ee8ac4a21568dd31c3389899eccf7d1dafc3adf1.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.ee8ac4a21568dd31c3389899eccf7d1dafc3adf1.001.1",
+                "areaDesc": "San Bernardino, CA",
+                "geocode": {
+                    "SAME": [
+                        "006071"
+                    ],
+                    "UGC": [
+                        "CAC071"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC071"
+                ],
+                "references": [],
+                "sent": "2027-01-01T14:26:00-08:00",
+                "effective": "2027-01-01T14:26:00-08:00",
+                "onset": "2027-01-01T14:26:00-08:00",
+                "expires": "2027-01-01T20:30:00-08:00",
+                "ends": "2027-01-01T20:30:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Las Vegas NV",
+                "headline": "Flash Flood Warning issued January 1 at 2:26PM PST until January 1 at 8:30PM PST by NWS Las Vegas NV",
+                "description": "FFWVEF\n\nThe National Weather Service in Las Vegas has issued a\n\n* Flash Flood Warning for...\nNorthwestern San Bernardino County in southern California...\n\n* Until 830 PM PST Friday.\n\n* At 226 PM PST, the public reported thunderstorms producing heavy\nrain across the warned area. Additional rainfall amounts of 0.5 to\n2 inches are possible in the warned area. Flash flooding is already\noccurring.\n\nHAZARD...Life threatening flash flooding. Thunderstorms producing\nflash flooding.\n\nSOURCE...Public reported.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nBarstow, Fort Irwin, Baker, Daggett, Kelso, Cima, Mitchell Caverns,\nAfton Canyon Campground, Sr 127 Near Dumont Dunes, Dumont Dunes,\nNewberry Springs, Ludlow, Tecopa, Owl Canyon Campground, Mountain\nPass, Mid Hills Campground, Hole In The Wall Campground, Nipton And\nIvanpah Roads, Black Canyon Equestrian Campground and Trona.\n\nThis includes the following highways...\nInterstate 15 in California between mile markers 81 and 186.\nInterstate 40 in California between mile markers 1 and 107.\n\nThis overrides the flood advisory for the Barstow area",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWVEF"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS55 KVEF 012226"
+                    ],
+                    "flashFloodDetection": [
+                        "OBSERVED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KVEF.FF.W.0003.270101T2226Z-270102T0430Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-01T20:30:00-08:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 8:30 PM PST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 8:30 PM PST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1426cb02c42412037e9f09fb2ff0645593fcf25b.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -116.86,
+                            33.97
+                        ],
+                        [
+                            -116.82,
+                            34.12
+                        ],
+                        [
+                            -116.59,
+                            34.12
+                        ],
+                        [
+                            -116.58,
+                            34.1
+                        ],
+                        [
+                            -116.6,
+                            34.1
+                        ],
+                        [
+                            -116.62,
+                            34.03
+                        ],
+                        [
+                            -116.57,
+                            34.03
+                        ],
+                        [
+                            -116.68,
+                            33.95
+                        ],
+                        [
+                            -116.86,
+                            33.97
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1426cb02c42412037e9f09fb2ff0645593fcf25b.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.1426cb02c42412037e9f09fb2ff0645593fcf25b.001.1",
+                "areaDesc": "Riverside, CA; San Bernardino, CA",
+                "geocode": {
+                    "SAME": [
+                        "006065",
+                        "006071"
+                    ],
+                    "UGC": [
+                        "CAC065",
+                        "CAC071"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC065",
+                    "https://api.weather.gov/zones/county/CAC071"
+                ],
+                "references": [],
+                "sent": "2027-01-01T14:15:00-08:00",
+                "effective": "2027-01-01T14:15:00-08:00",
+                "onset": "2027-01-01T14:15:00-08:00",
+                "expires": "2027-01-01T17:15:00-08:00",
+                "ends": "2027-01-01T17:15:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Diego CA",
+                "headline": "Flash Flood Warning issued January 1 at 2:15PM PST until January 1 at 5:15PM PST by NWS San Diego CA",
+                "description": "FFWSGX\n\nThe National Weather Service in San Diego has issued a\n\n* Flash Flood Warning for...\nRiverside County in southern California...\nSan Bernardino County in southern California...\n\n* Until 515 PM PST.\n\n* At 215 PM PST, Doppler radar and automated rain gauges indicated\nheavy rain falling across the warned area. Between 0.5 and 1.5\ninches of rain have fallen. The expected rainfall rate is 1 inch in\n1 hour. Flash flooding is ongoing or expected to begin shortly.\n\nHAZARD...Life threatening flash flooding. Heavy rain producing\nflash flooding.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nEastern Mount San Gorgonio and Morongo Indian Reservation.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nRemain alert for flooding even in locations not receiving rain.\nArroyos, streams, and rivers can become raging killer currents in a\nmatter of minutes, even from distant rainfall.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWSGX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KSGX 012215"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR AND GAUGE INDICATED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KSGX.FF.W.0014.270101T2215Z-270102T0115Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-01T17:15:00-08:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 5:15 PM PST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 5:15 PM PST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0617bb1ab30cea272aa3c04faceb479fc1e6bf79.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -115.95,
+                            35.82
+                        ],
+                        [
+                            -116.2,
+                            35.8
+                        ],
+                        [
+                            -117.5,
+                            35.81
+                        ],
+                        [
+                            -117.66,
+                            36.42
+                        ],
+                        [
+                            -117.51,
+                            36.78
+                        ],
+                        [
+                            -117.61,
+                            37.09
+                        ],
+                        [
+                            -117.47,
+                            37.17
+                        ],
+                        [
+                            -115.74,
+                            35.86
+                        ],
+                        [
+                            -115.82,
+                            35.85
+                        ],
+                        [
+                            -115.82,
+                            35.84
+                        ],
+                        [
+                            -115.95,
+                            35.82
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0617bb1ab30cea272aa3c04faceb479fc1e6bf79.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.0617bb1ab30cea272aa3c04faceb479fc1e6bf79.001.1",
+                "areaDesc": "Inyo, CA",
+                "geocode": {
+                    "SAME": [
+                        "006027"
+                    ],
+                    "UGC": [
+                        "CAC027"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC027"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c4ec1becd80a1feac82d6437bf744f44e2c485ca.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.c4ec1becd80a1feac82d6437bf744f44e2c485ca.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2027-01-01T11:34:00-08:00"
+                    }
+                ],
+                "sent": "2027-01-01T14:01:00-08:00",
+                "effective": "2027-01-01T14:01:00-08:00",
+                "onset": "2027-01-01T14:01:00-08:00",
+                "expires": "2027-01-01T16:30:00-08:00",
+                "ends": "2027-01-01T16:30:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Las Vegas NV",
+                "headline": "Flash Flood Warning issued January 1 at 2:01PM PST until January 1 at 4:30PM PST by NWS Las Vegas NV",
+                "description": "FFWVEF\n\nThe National Weather Service in Las Vegas has extended the\n\n* Flash Flood Warning for...\nEastern Inyo County in south central California...\n\n* Until 430 PM PST.\n\n* At 201 PM PST, Doppler radar indicated heavy rain across the warned\narea. Between 0.25 and 0.75 inches of rain have fallen. Additional\nrainfall amounts of 0.5 to 2 inches are possible in the warned\narea. Flash flooding is ongoing or expected to begin shortly.\n\nHAZARD...Heavy rain producing flash flooding.\n\nSOURCE...Radar indicated.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nFurnace Creek, Stovepipe Wells, Shoshone, Texas Springs Campground,\nPanamint Springs, Death Valley Junction, Homewood Canyon-Valley\nWells, Darwin, Mesquite Springs Campground, Scottys Castle and\nTecopa.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nIn hilly terrain there are hundreds of low water crossings which are\npotentially dangerous in heavy rain. Do not attempt to cross flooded\nroads. Find an alternate route.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWVEF"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS55 KVEF 012201"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KVEF.FF.W.0001.000000T0000Z-270102T0030Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-01T16:30:00-08:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.60cff9035c862f95462692d2072c333186727e0b.001.1,2027-01-01T09:29:00-08:00"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 4:30 PM PST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 4:30 PM PST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c81d09e32ddbbfecc9e1d7c976cad48e54064c8.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -117.45,
+                            34.39
+                        ],
+                        [
+                            -117.29,
+                            34.32
+                        ],
+                        [
+                            -117.19,
+                            34.38
+                        ],
+                        [
+                            -117.19,
+                            34.57
+                        ],
+                        [
+                            -117.43,
+                            34.64
+                        ],
+                        [
+                            -117.45,
+                            34.39
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c81d09e32ddbbfecc9e1d7c976cad48e54064c8.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.1c81d09e32ddbbfecc9e1d7c976cad48e54064c8.001.1",
+                "areaDesc": "San Bernardino, CA",
+                "geocode": {
+                    "SAME": [
+                        "006071"
+                    ],
+                    "UGC": [
+                        "CAC071"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC071"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1857a674a0d74628f9bc9ce980a04eebd699348b.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.1857a674a0d74628f9bc9ce980a04eebd699348b.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2027-01-01T12:37:00-08:00"
+                    }
+                ],
+                "sent": "2027-01-01T13:59:00-08:00",
+                "effective": "2027-01-01T13:59:00-08:00",
+                "onset": "2027-01-01T13:59:00-08:00",
+                "expires": "2027-01-01T16:15:00-08:00",
+                "ends": "2027-01-01T16:15:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Diego CA",
+                "headline": "Flash Flood Warning issued January 1 at 1:59PM PST until January 1 at 4:15PM PST by NWS San Diego CA",
+                "description": "FFWSGX\n\nThe National Weather Service in San Diego has extended the\n\n* Flash Flood Warning for...\nSan Bernardino County in southern California...\n\n* Until 415 PM PST.\n\n* At 159 PM PST, trained weather spotters reported heavy rain in\nHesperia near Lugo. Spotter reported multiple impassible and\neroding roads, overflowing creeks, and ongoing flood rescues.\nBetween 1 and 2.5 inches of rain have fallen. The expected rainfall\nrate is 0.5 to 0.75 inches in 1 hour. Flash flooding is already\noccurring.\n\nHAZARD...Life threatening flash flooding. Heavy rain producing\nflash flooding.\n\nSOURCE...Trained spotters reported.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nVictorville, Hesperia, Apple Valley, Adelanto and Mountain View\nAcres.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nRemain alert for flooding even in locations not receiving rain.\nArroyos, streams, and rivers can become raging killer currents in a\nmatter of minutes, even from distant rainfall.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWSGX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KSGX 012159"
+                    ],
+                    "flashFloodDetection": [
+                        "OBSERVED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KSGX.FF.W.0007.000000T0000Z-270102T0015Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-01T16:15:00-08:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.406bef0fc43e16fbd9bb6e17134074ca41d2572f.001.1,2027-01-01T10:42:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.7f8953939ca555f14684c06ae113ccce950d01b1.001.1,2027-01-01T09:50:00-08:00"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 4:15 PM PST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 4:15 PM PST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4519b6ef9f4bce8d55b3f868f95225be55780376.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -117.65,
+                            34.34
+                        ],
+                        [
+                            -117.58,
+                            34.31
+                        ],
+                        [
+                            -117.49,
+                            34.3
+                        ],
+                        [
+                            -117.48,
+                            34.23
+                        ],
+                        [
+                            -117.5,
+                            34.18
+                        ],
+                        [
+                            -117.68,
+                            34.16
+                        ],
+                        [
+                            -117.65,
+                            34.29
+                        ],
+                        [
+                            -117.65,
+                            34.34
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4519b6ef9f4bce8d55b3f868f95225be55780376.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.4519b6ef9f4bce8d55b3f868f95225be55780376.001.1",
+                "areaDesc": "San Bernardino, CA",
+                "geocode": {
+                    "SAME": [
+                        "006071"
+                    ],
+                    "UGC": [
+                        "CAC071"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC071"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4895f3c7c911f4b17c5c50edab9e2cbd41cccc49.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.4895f3c7c911f4b17c5c50edab9e2cbd41cccc49.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2027-01-01T12:29:00-08:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14fee1393c6fdd3942ce6701505a60fa65058dab.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.14fee1393c6fdd3942ce6701505a60fa65058dab.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2027-01-01T12:48:00-08:00"
+                    }
+                ],
+                "sent": "2027-01-01T13:55:00-08:00",
+                "effective": "2027-01-01T13:55:00-08:00",
+                "onset": "2027-01-01T13:55:00-08:00",
+                "expires": "2027-01-01T16:15:00-08:00",
+                "ends": "2027-01-01T16:15:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Diego CA",
+                "headline": "Flash Flood Warning issued January 1 at 1:55PM PST until January 1 at 4:15PM PST by NWS San Diego CA",
+                "description": "FFWSGX\n\nThe National Weather Service in San Diego has extended the\n\n* Flash Flood Warning for...\nSan Bernardino County in southern California...\n\n* Until 415 PM PST.\n\n* At 155 PM PST, emergency management reported flooding along parts\nof Lytle Creek Rd, which is impassible in areas. Between 4 and 8\ninches of rain have fallen. The expected rainfall rate is 0.5 to\n0.75 inches in 1 hour. Additional rainfall amounts up to 2.5 inches\nare possible in the warned area. Flash flooding is already\noccurring.\n\nHAZARD...Life threatening flash flooding. Heavy rain producing\nflash flooding.\n\nSOURCE...Emergency management reported.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nSan Antonio Heights, Lytle Creek.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nIn hilly terrain there are hundreds of low water crossings which are\npotentially dangerous in heavy rain. Do not attempt to cross flooded\nroads. Find an alternate route.\n\nMove away from recently burned areas. Life-threatening flooding of\ncreeks, roads and normally dry arroyos is likely. The heavy rains\nwill likely trigger rockslides, mudslides and debris flows in steep\nterrain, especially in and around these areas.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWSGX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KSGX 012155"
+                    ],
+                    "flashFloodDetection": [
+                        "OBSERVED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KSGX.FF.W.0002.000000T0000Z-270102T0015Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-01T16:15:00-08:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.fd146f70c56c7f9b83f839ceddf8b7ed7e0e8fee.001.1,2027-01-01T10:46:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.7e50119dc10c7b8cd9fb0c999c5ce4dc01ad82d6.001.1,2027-01-01T08:11:00-08:00"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 4:15 PM PST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 4:15 PM PST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.070cfa9150b199dd29b353bb6c74f5977d1fc3c0.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -116.71,
+                            33.43
+                        ],
+                        [
+                            -116.55,
+                            32.58
+                        ],
+                        [
+                            -116.9,
+                            32.55
+                        ],
+                        [
+                            -116.9,
+                            33.43
+                        ],
+                        [
+                            -116.71,
+                            33.43
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.070cfa9150b199dd29b353bb6c74f5977d1fc3c0.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.070cfa9150b199dd29b353bb6c74f5977d1fc3c0.001.1",
+                "areaDesc": "San Diego, CA",
+                "geocode": {
+                    "SAME": [
+                        "006073"
+                    ],
+                    "UGC": [
+                        "CAC073"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC073"
+                ],
+                "references": [],
+                "sent": "2027-01-01T13:53:00-08:00",
+                "effective": "2027-01-01T13:53:00-08:00",
+                "onset": "2027-01-01T13:53:00-08:00",
+                "expires": "2027-01-01T17:00:00-08:00",
+                "ends": "2027-01-01T17:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Diego CA",
+                "headline": "Flash Flood Warning issued January 1 at 1:53PM PST until January 1 at 5:00PM PST by NWS San Diego CA",
+                "description": "FFWSGX\n\nThe National Weather Service in San Diego has issued a\n\n* Flash Flood Warning for...\nCentral San Diego County in southwestern California...\n\n* Until 500 PM PST.\n\n* At 153 PM PST, Doppler radar and automated rain gauges indicated\nheavy rain falling across the warned area. Between 0.25 and 0.75\ninches of rain have fallen. The expected rainfall rate is 0.5 to\n0.75 inches in 1 hour. Flash flooding is ongoing or expected to\nbegin shortly.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nEl Cajon, Ramona, Alpine, San Diego Country Estates, Hwy 78 Between\nRamona And Santa Ysabel, Descanso and Lakeside.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nIn hilly terrain there are hundreds of low water crossings which are\npotentially dangerous in heavy rain. Do not attempt to cross flooded\nroads. Find an alternate route.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWSGX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KSGX 012153"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR AND GAUGE INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KSGX.FF.W.0013.270101T2153Z-270102T0100Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-01T17:00:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.07058dcd1ae9c0c4522e5c6c7b10bc7917a67ac4.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -118.51,
+                            34.09
+                        ],
+                        [
+                            -118.44,
+                            34.33
+                        ],
+                        [
+                            -117.82,
+                            34.34
+                        ],
+                        [
+                            -117.77,
+                            34.15
+                        ],
+                        [
+                            -118,
+                            34.02
+                        ],
+                        [
+                            -118.2,
+                            33.86
+                        ],
+                        [
+                            -118.32,
+                            33.67
+                        ],
+                        [
+                            -118.46,
+                            33.69
+                        ],
+                        [
+                            -118.48,
+                            33.7
+                        ],
+                        [
+                            -118.48,
+                            33.71
+                        ],
+                        [
+                            -118.5,
+                            33.75
+                        ],
+                        [
+                            -118.5,
+                            33.8
+                        ],
+                        [
+                            -118.48,
+                            33.84
+                        ],
+                        [
+                            -118.5,
+                            33.88
+                        ],
+                        [
+                            -118.51,
+                            34.09
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.07058dcd1ae9c0c4522e5c6c7b10bc7917a67ac4.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.07058dcd1ae9c0c4522e5c6c7b10bc7917a67ac4.001.1",
+                "areaDesc": "Los Angeles, CA",
+                "geocode": {
+                    "SAME": [
+                        "006037"
+                    ],
+                    "UGC": [
+                        "CAC037"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC037"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0c03b5070651e51c71af4f66f01b0e53d49b0683.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.0c03b5070651e51c71af4f66f01b0e53d49b0683.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2027-01-01T11:49:00-08:00"
+                    }
+                ],
+                "sent": "2027-01-01T13:51:00-08:00",
+                "effective": "2027-01-01T13:51:00-08:00",
+                "onset": "2027-01-01T13:51:00-08:00",
+                "expires": "2027-01-01T15:45:00-08:00",
+                "ends": "2027-01-01T15:45:00-08:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Los Angeles/Oxnard CA",
+                "headline": "Flash Flood Warning issued January 1 at 1:51PM PST until January 1 at 3:45PM PST by NWS Los Angeles/Oxnard CA",
+                "description": "FFWLOX\n\nThe National Weather Service in Los Angeles/Oxnard has extended the\n\n* Flash Flood Warning for...\nSouthern Los Angeles County in southwestern California...\n\n* Until 345 PM PST.\n\n* At 151 PM PST, Doppler radar indicated heavy rain across the warned\narea. The expected rainfall rate is 0.5 to 1 inch in 1 hour. Flash\nflooding is ongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by continuous heavy rain. Rock\nslides, mud slides, and debris flows. Significant urban\nroadway flooding. Minor debris flows in and around the\nEaton Burn Scar possible.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas. Landslides and mudslides\npossible.\n\n* Some locations that will experience flash flooding include...\nDowntown Los Angeles, Alhambra, Griffith Park and Pasadena. Eaton\nBurn Scar.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWLOX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KLOX 012151"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KLOX.FF.W.0005.000000T0000Z-270101T2345Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-01T15:45:00-08:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.916096e3f96b9ca8fa6624d19ff39d8c74ab9e76.001.1,2027-01-01T09:36:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.45d0aff4f5a9927e9cbf5a7a7310973e75958d46.001.1,2027-01-01T06:10:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9560f544150705f695d4711e7e4fba16e6f26342.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -116.42,
+                            34.74
+                        ],
+                        [
+                            -115.43,
+                            34.65
+                        ],
+                        [
+                            -115.47,
+                            34.11
+                        ],
+                        [
+                            -115.52,
+                            34.12
+                        ],
+                        [
+                            -115.55,
+                            34.07
+                        ],
+                        [
+                            -115.6,
+                            34.09
+                        ],
+                        [
+                            -115.6,
+                            34.04
+                        ],
+                        [
+                            -116,
+                            34.03
+                        ],
+                        [
+                            -116,
+                            34.08
+                        ],
+                        [
+                            -116.05,
+                            34.12
+                        ],
+                        [
+                            -116.26,
+                            34.12
+                        ],
+                        [
+                            -116.26,
+                            34.08
+                        ],
+                        [
+                            -116.62,
+                            34.03
+                        ],
+                        [
+                            -116.6,
+                            34.1
+                        ],
+                        [
+                            -116.47,
+                            34.14
+                        ],
+                        [
+                            -116.44,
+                            34.21
+                        ],
+                        [
+                            -116.48,
+                            34.32
+                        ],
+                        [
+                            -116.4,
+                            34.36
+                        ],
+                        [
+                            -116.4,
+                            34.47
+                        ],
+                        [
+                            -116.47,
+                            34.58
+                        ],
+                        [
+                            -116.42,
+                            34.74
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9560f544150705f695d4711e7e4fba16e6f26342.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.9560f544150705f695d4711e7e4fba16e6f26342.001.1",
+                "areaDesc": "San Bernardino, CA",
+                "geocode": {
+                    "SAME": [
+                        "006071"
+                    ],
+                    "UGC": [
+                        "CAC071"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC071"
+                ],
+                "references": [],
+                "sent": "2027-01-01T13:40:00-08:00",
+                "effective": "2027-01-01T13:40:00-08:00",
+                "onset": "2027-01-01T13:40:00-08:00",
+                "expires": "2027-01-01T19:45:00-08:00",
+                "ends": "2027-01-01T19:45:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Las Vegas NV",
+                "headline": "Flash Flood Warning issued January 1 at 1:40PM PST until January 1 at 7:45PM PST by NWS Las Vegas NV",
+                "description": "FFWVEF\n\nThe National Weather Service in Las Vegas has issued a\n\n* Flash Flood Warning for...\nSoutheastern San Bernardino County in southern California...\n\n* Until 745 PM PST Friday.\n\n* At 140 PM PST, Doppler radar indicated heavy rain across the warned\narea. The expected rainfall rate is 0.5 to 2 inches in 6 hours.\nFlash flooding is ongoing or expected to begin shortly.\n\nHAZARD...Life threatening flash flooding. Heavy rain producing\nflash flooding.\n\nSOURCE...Radar indicated.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nTwentynine Palms, Yucca Valley, Twentynine Palms Base, Twentynine\nPalms Airport, Amboy, Joshua Tree Lake Campground, Ludlow, Joshua\nTree and Morongo Valley.\n\nThis includes Interstate 40 in California between mile markers 43 and\n58.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWVEF"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS55 KVEF 012140"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KVEF.FF.W.0002.270101T2140Z-270102T0345Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-01T19:45:00-08:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 7:45 PM PST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 7:45 PM PST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b28e194a4a8fd54d1e0030839fe396643df1476f.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -117.41,
+                            34.42
+                        ],
+                        [
+                            -117.46,
+                            34.35
+                        ],
+                        [
+                            -117.29,
+                            34.32
+                        ],
+                        [
+                            -117.19,
+                            34.38
+                        ],
+                        [
+                            -117.19,
+                            34.45
+                        ],
+                        [
+                            -117.4,
+                            34.45
+                        ],
+                        [
+                            -117.41,
+                            34.42
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b28e194a4a8fd54d1e0030839fe396643df1476f.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.b28e194a4a8fd54d1e0030839fe396643df1476f.001.1",
+                "areaDesc": "San Bernardino, CA",
+                "geocode": {
+                    "SAME": [
+                        "006071"
+                    ],
+                    "UGC": [
+                        "CAC071"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC071"
+                ],
+                "references": [],
+                "sent": "2027-01-01T13:00:00-08:00",
+                "effective": "2027-01-01T13:00:00-08:00",
+                "onset": "2027-01-01T13:00:00-08:00",
+                "expires": "2027-01-01T16:00:00-08:00",
+                "ends": "2027-01-01T16:00:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Diego CA",
+                "headline": "Flash Flood Warning issued January 1 at 1:00PM PST until January 1 at 4:00PM PST by NWS San Diego CA",
+                "description": "FFWSGX\n\nThe National Weather Service in San Diego has issued a\n\n* Flash Flood Warning for...\nSan Bernardino County in southern California...\n\n* Until 400 PM PST.\n\n* At 100 PM PST, local law enforcement reported heavy rain across the\nwarned area. Between 1 and 4 inches of rain have fallen. The\nexpected rainfall rate is 0.5 to 1 inch in 1 hour. Additional\nrainfall amounts of 0.5 to 2.5 inches are possible in the warned\narea. Flash flooding is already occurring.\n\nFLASH FLOOD EMERGENCY for Hesperia and Lugo. This is a PARTICULARLY\nDANGEROUS SITUATION. SEEK HIGHER GROUND NOW!\n\nHAZARD...Life threatening flash flooding. Heavy rain producing\nflash flooding.\n\nSOURCE...Law enforcement reported.\n\nIMPACT...This is a PARTICULARLY DANGEROUS SITUATION. SEEK HIGHER\nGROUND NOW! Life threatening flash flooding of low water\ncrossings, small creeks and streams, urban areas,\nhighways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nHesperia.",
+                "instruction": "Move to higher ground now! This is an extremely dangerous and\nlife-threatening situation. Do not attempt to travel unless you are\nfleeing an area subject to flooding or under an evacuation order.\n\nTurn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWSGX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KSGX 012100"
+                    ],
+                    "NWSheadline": [
+                        "FLASH FLOOD EMERGENCY FOR HESPERIA AND LUGO"
+                    ],
+                    "flashFloodDetection": [
+                        "OBSERVED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CATASTROPHIC"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KSGX.FF.W.0012.270101T2100Z-270102T0000Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-01T16:00:00-08:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD EMERGENCY this area til 4:00 PM PST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD EMERGENCY is in effect for this area until 4:00 PM PST. This is an extremely dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c4e96faebf29adc654f09d7e462032065321d8c6.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -117.68,
+                            34.16
+                        ],
+                        [
+                            -117.78,
+                            34.16
+                        ],
+                        [
+                            -117.85,
+                            34.43
+                        ],
+                        [
+                            -117.66,
+                            34.46
+                        ],
+                        [
+                            -117.65,
+                            34.29
+                        ],
+                        [
+                            -117.68,
+                            34.16
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c4e96faebf29adc654f09d7e462032065321d8c6.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.c4e96faebf29adc654f09d7e462032065321d8c6.001.1",
+                "areaDesc": "Los Angeles, CA",
+                "geocode": {
+                    "SAME": [
+                        "006037"
+                    ],
+                    "UGC": [
+                        "CAC037"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC037"
+                ],
+                "references": [],
+                "sent": "2027-01-01T12:55:00-08:00",
+                "effective": "2027-01-01T12:55:00-08:00",
+                "onset": "2027-01-01T12:55:00-08:00",
+                "expires": "2027-01-01T15:45:00-08:00",
+                "ends": "2027-01-01T15:45:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Los Angeles/Oxnard CA",
+                "headline": "Flash Flood Warning issued January 1 at 12:55PM PST until January 1 at 3:45PM PST by NWS Los Angeles/Oxnard CA",
+                "description": "FFWLOX\n\nThe National Weather Service in Los Angeles/Oxnard has issued a\n\n* Flash Flood Warning for...\nEast Central Los Angeles County in southwestern California...\n\n* Until 345 PM PST.\n\n* At 1255 PM PST, Doppler radar and automated rain gauges indicated\nheavy rain falling across the warned area. The expected rainfall\nrate is up to 1 inch in 1 hour. Flash flooding is ongoing or\nexpected to begin shortly.\n\nHAZARD...Flash flooding caused by heavy rain. Significant rock\nslides, mud slides, and debris flows possible.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas. Landslides and mudslides\npossible. Significant debris flows in recent burn areas\npossible.\n\n* Some locations that will experience flash flooding include...\nWrightwood, Angeles Crest Highway between Mount Waterman and\nWrightwood and Big Pines. The Bridge and Summit Burn Scars.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nIn hilly terrain there are hundreds of low water crossings which are\npotentially dangerous in heavy rain. Do not attempt to cross flooded\nroads. Find an alternate route.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWLOX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KLOX 012055 RRA"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR AND GAUGE INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KLOX.FF.W.0013.270101T2055Z-270101T2345Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-01T15:45:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ece2808d06f3aca6fcda11fc99846cbb602eca85.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -118.31,
+                            33.7
+                        ],
+                        [
+                            -118.22,
+                            33.87
+                        ],
+                        [
+                            -118.03,
+                            34.02
+                        ],
+                        [
+                            -117.79,
+                            34.17
+                        ],
+                        [
+                            -117.68,
+                            34.18
+                        ],
+                        [
+                            -117.73,
+                            34.02
+                        ],
+                        [
+                            -117.77,
+                            34.02
+                        ],
+                        [
+                            -117.8,
+                            33.98
+                        ],
+                        [
+                            -117.79,
+                            33.95
+                        ],
+                        [
+                            -117.98,
+                            33.95
+                        ],
+                        [
+                            -117.98,
+                            33.9
+                        ],
+                        [
+                            -118.05,
+                            33.86
+                        ],
+                        [
+                            -118.1,
+                            33.78
+                        ],
+                        [
+                            -118.09,
+                            33.76
+                        ],
+                        [
+                            -118.11,
+                            33.74
+                        ],
+                        [
+                            -118.1,
+                            33.73
+                        ],
+                        [
+                            -118.09,
+                            33.73
+                        ],
+                        [
+                            -118.18,
+                            33.68
+                        ],
+                        [
+                            -118.31,
+                            33.7
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ece2808d06f3aca6fcda11fc99846cbb602eca85.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.ece2808d06f3aca6fcda11fc99846cbb602eca85.001.1",
+                "areaDesc": "Los Angeles, CA",
+                "geocode": {
+                    "SAME": [
+                        "006037"
+                    ],
+                    "UGC": [
+                        "CAC037"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC037"
+                ],
+                "references": [],
+                "sent": "2027-01-01T12:55:00-08:00",
+                "effective": "2027-01-01T12:55:00-08:00",
+                "onset": "2027-01-01T12:55:00-08:00",
+                "expires": "2027-01-01T15:45:00-08:00",
+                "ends": "2027-01-01T15:45:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Los Angeles/Oxnard CA",
+                "headline": "Flash Flood Warning issued January 1 at 12:55PM PST until January 1 at 3:45PM PST by NWS Los Angeles/Oxnard CA",
+                "description": "FFWLOX\n\nThe National Weather Service in Los Angeles/Oxnard has issued a\n\n* Flash Flood Warning for...\nSoutheastern Los Angeles County in southwestern California...\n\n* Until 345 PM PST.\n\n* At 1255 PM PST, Doppler radar and automated rain gauges indicated\nheavy rain falling across the warned area. The expected rainfall\nrate is up to 1 inch in 1 hour. Flash flooding is ongoing or\nexpected to begin shortly.\n\nHAZARD...Flash flooding caused by heavy rain.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas. Landslides and mudslides\npossible.\n\n* Some locations that will experience flash flooding include...\nLong Beach, Whittier, West Covina, San Dimas and Glendora.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nIn hilly terrain there are hundreds of low water crossings which are\npotentially dangerous in heavy rain. Do not attempt to cross flooded\nroads. Find an alternate route.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWLOX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KLOX 012055"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR AND GAUGE INDICATED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KLOX.FF.W.0014.270101T2055Z-270101T2345Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-01T15:45:00-08:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e724f0cc530c2052cb1a6541b112772e0a5ab18.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -117.34,
+                            33.06
+                        ],
+                        [
+                            -116.99,
+                            33.81
+                        ],
+                        [
+                            -116.84,
+                            33.78
+                        ],
+                        [
+                            -116.86,
+                            33.64
+                        ],
+                        [
+                            -116.89,
+                            32.55
+                        ],
+                        [
+                            -117.13,
+                            32.54
+                        ],
+                        [
+                            -117.12,
+                            32.53
+                        ],
+                        [
+                            -117.21,
+                            32.53
+                        ],
+                        [
+                            -117.34,
+                            33.06
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e724f0cc530c2052cb1a6541b112772e0a5ab18.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.7e724f0cc530c2052cb1a6541b112772e0a5ab18.001.1",
+                "areaDesc": "Riverside, CA; San Diego, CA",
+                "geocode": {
+                    "SAME": [
+                        "006065",
+                        "006073"
+                    ],
+                    "UGC": [
+                        "CAC065",
+                        "CAC073"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/CAC065",
+                    "https://api.weather.gov/zones/county/CAC073"
+                ],
+                "references": [],
+                "sent": "2027-01-01T12:13:00-08:00",
+                "effective": "2027-01-01T12:13:00-08:00",
+                "onset": "2027-01-01T12:13:00-08:00",
+                "expires": "2027-01-01T16:15:00-08:00",
+                "ends": "2027-01-01T16:15:00-08:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS San Diego CA",
+                "headline": "Flash Flood Warning issued January 1 at 12:13PM PST until January 1 at 4:15PM PST by NWS San Diego CA",
+                "description": "FFWSGX\n\nThe National Weather Service in San Diego has issued a\n\n* Flash Flood Warning for...\nRiverside County in southern California...\nWestern San Diego County in southwestern California...\n\n* Until 415 PM PST.\n\n* At 1213 PM PST, Doppler radar indicated heavy rain across the\nwarned area. The expected rainfall rate is 0.75 to 1 inch in 1\nhour. Additional rainfall amounts of 1 to 2.5 inches are possible\nin the warned area. Flash flooding is ongoing or expected to begin\nshortly.\n\nHAZARD...Life threatening flash flooding. Heavy rain producing\nflash flooding.\n\nSOURCE...Radar indicated.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nChula Vista, Carlsbad, Temecula, El Cajon, Vista, Encinitas,\nNational City, La Mesa and Poway.\n\nA training line of heavy showers is approaching the region and will\nbring high rain rates leading to urban and flash flooding within the\nnext hour.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWSGX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS56 KSGX 012013"
+                    ],
+                    "flashFloodDetection": [
+                        "RADAR INDICATED"
+                    ],
+                    "flashFloodDamageThreat": [
+                        "CONSIDERABLE"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KSGX.FF.W.0011.270101T2013Z-270102T0015Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2027-01-01T16:15:00-08:00"
+                    ],
+                    "WEAHandling": [
+                        "Imminent Threat"
+                    ],
+                    "CMAMtext": [
+                        "NWS: FLASH FLOOD WARNING this area til 4:15 PM PST. Avoid flooded areas."
+                    ],
+                    "CMAMlongtext": [
+                        "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 4:15 PM PST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current Flash Flood Warning events",
+    "updated": "2027-01-01T23:26:15+00:00"
+}
