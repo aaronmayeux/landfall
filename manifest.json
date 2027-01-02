@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-27T20:47:51.838Z",
+  "runAt": "2027-01-02T15:30:58.596Z",
   "sources": {
     "btk": {
       "status": "ok",
@@ -52,12 +52,13 @@
       }
     },
     "jtwc": {
-      "status": "unavailable",
-      "storms": 0,
-      "linesAdded": 0,
-      "files": {},
-      "faults": [],
-      "reason": "relay reported state \"clear\""
+      "status": "ok",
+      "storms": 1,
+      "linesAdded": 1,
+      "files": {
+        "jtwc/2027/sh0927.jsonl": "+1"
+      },
+      "faults": []
     }
   }
 }
